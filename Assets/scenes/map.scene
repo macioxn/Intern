@@ -35094,6 +35094,65 @@
                 }
               ],
               "Children": []
+            },
+            {
+              "__guid": "3f9f45af-cdfc-42c3-84bf-39c4b29cedb9",
+              "__version": 2,
+              "Flags": 0,
+              "Name": "Wall Front East Lobby Facing",
+              "Position": "378,304.149994,60",
+              "Rotation": "0,0,0,1",
+              "Scale": "1,1,1",
+              "Tags": "world",
+              "Enabled": true,
+              "NetworkMode": 2,
+              "NetworkFlags": 0,
+              "NetworkOrphaned": 0,
+              "NetworkTransmit": true,
+              "OwnerTransfer": 1,
+              "Components": [
+                {
+                  "__type": "Sandbox.MeshComponent",
+                  "__guid": "d42f0741-6031-4d09-abe4-ac68acc5ed4c",
+                  "__enabled": true,
+                  "Flags": 0,
+                  "ColliderFlags": 0,
+                  "Collision": "None",
+                  "Color": "1,0.94,0.85,1",
+                  "DisabledInLowQuality": false,
+                  "Elasticity": null,
+                  "Friction": null,
+                  "HideInGame": false,
+                  "IsTrigger": false,
+                  "LightmapOffset": null,
+                  "Mesh": {
+                    "Data": {
+                      "$blob": "e7afed86-b065-8f19-976f-044c378488a8"
+                    },
+                    "Materials": [
+                      "materials/generic/wall_brick_paint.vmat"
+                    ]
+                  },
+                  "OnComponentDestroy": null,
+                  "OnComponentDisabled": null,
+                  "OnComponentEnabled": null,
+                  "OnComponentFixedUpdate": null,
+                  "OnComponentStart": null,
+                  "OnComponentUpdate": null,
+                  "OnObjectTriggerEnter": null,
+                  "OnObjectTriggerExit": null,
+                  "OnTriggerEnter": null,
+                  "OnTriggerExit": null,
+                  "RenderOrder": 0,
+                  "RenderType": "On",
+                  "RollingResistance": null,
+                  "SmoothingAngle": 0,
+                  "Static": true,
+                  "Surface": null,
+                  "SurfaceVelocity": "0,0,0"
+                }
+              ],
+              "Children": []
             }
           ]
         },
@@ -48968,7 +49027,7 @@
                       "LightmapOffset": null,
                       "Mesh": {
                         "Data": {
-                          "$blob": "e30e7a21-c28d-876f-9d69-dff45f89f016"
+                          "$blob": "e203668a-183c-81d9-8582-44edadaabde9"
                         },
                         "Materials": [
                           "materials/concrete/floor/concrete_polished_01.vmat",
@@ -49030,12 +49089,13 @@
                       "LightmapOffset": null,
                       "Mesh": {
                         "Data": {
-                          "$blob": "a2dcc890-0ea9-871e-adb9-0f1e5676a55f"
+                          "$blob": "98cdcca1-a0c2-803c-a9e3-cf24df64973c"
                         },
                         "Materials": [
                           "materials/concrete/floor/concrete_polished_01.vmat",
                           "materials/plaster/wall/plaster_d.vmat",
-                          "materials/generic/wall_brick_new.vmat"
+                          "materials/generic/wall_brick_new.vmat",
+                          "materials/generic/wall_brick_paint.vmat"
                         ]
                       },
                       "OnComponentDestroy": null,
@@ -49091,12 +49151,13 @@
                       "LightmapOffset": null,
                       "Mesh": {
                         "Data": {
-                          "$blob": "e075c79f-4362-8239-b23d-a075093a67ea"
+                          "$blob": "8523ff88-9a8d-8b68-b79f-4f0efdca69c5"
                         },
                         "Materials": [
                           "materials/concrete/floor/concrete_polished_01.vmat",
                           "materials/plaster/wall/plaster_d.vmat",
-                          "materials/generic/wall_brick_new.vmat"
+                          "materials/generic/wall_brick_new.vmat",
+                          "materials/generic/wall_brick_paint.vmat"
                         ]
                       },
                       "OnComponentDestroy": null,
@@ -49284,12 +49345,13 @@
                       "LightmapOffset": null,
                       "Mesh": {
                         "Data": {
-                          "$blob": "07951371-cf1b-82b3-974c-68cb8e7853a1"
+                          "$blob": "3fdaae4c-dc73-8b7b-a45b-faa163f76038"
                         },
                         "Materials": [
                           "materials/concrete/floor/concrete_polished_01.vmat",
                           "materials/plaster/wall/plaster_d.vmat",
-                          "materials/generic/wall_brick_new.vmat"
+                          "materials/generic/wall_brick_new.vmat",
+                          "materials/generic/wall_brick_paint.vmat"
                         ]
                       },
                       "OnComponentDestroy": null,
@@ -49345,12 +49407,13 @@
                       "LightmapOffset": null,
                       "Mesh": {
                         "Data": {
-                          "$blob": "70f7dab1-35e8-86bd-a283-51134a75eb31"
+                          "$blob": "dfddc947-c77d-8d90-bd34-a485ad86d877"
                         },
                         "Materials": [
                           "materials/concrete/floor/concrete_polished_01.vmat",
                           "materials/plaster/wall/plaster_d.vmat",
-                          "materials/generic/wall_brick_new.vmat"
+                          "materials/generic/wall_brick_new.vmat",
+                          "materials/generic/wall_brick_paint.vmat"
                         ]
                       },
                       "OnComponentDestroy": null,
@@ -49406,12 +49469,13 @@
                       "LightmapOffset": null,
                       "Mesh": {
                         "Data": {
-                          "$blob": "d68026d8-125e-87d9-ba98-b2c24dbeeef3"
+                          "$blob": "5f7eb310-cafe-89d1-b7c1-982977901ecc"
                         },
                         "Materials": [
                           "materials/concrete/floor/concrete_polished_01.vmat",
                           "materials/plaster/wall/plaster_d.vmat",
-                          "materials/generic/wall_brick_new.vmat"
+                          "materials/generic/wall_brick_new.vmat",
+                          "materials/generic/wall_brick_paint.vmat"
                         ]
                       },
                       "OnComponentDestroy": null,
@@ -49599,12 +49663,13 @@
                       "LightmapOffset": null,
                       "Mesh": {
                         "Data": {
-                          "$blob": "2197d43c-3e6c-847d-8d33-0e76811fc3c7"
+                          "$blob": "80307e24-685d-8f27-93c3-3e265a22e854"
                         },
                         "Materials": [
                           "materials/concrete/floor/concrete_polished_01.vmat",
                           "materials/plaster/wall/plaster_d.vmat",
-                          "materials/generic/wall_brick_new.vmat"
+                          "materials/generic/wall_brick_new.vmat",
+                          "materials/generic/wall_brick_paint.vmat"
                         ]
                       },
                       "OnComponentDestroy": null,
