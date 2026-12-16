@@ -42995,6 +42995,65 @@
                     }
                   ],
                   "Children": []
+                },
+                {
+                  "__guid": "a3c7eb78-ce85-4740-9e3f-2cdc8c178543",
+                  "__version": 2,
+                  "Flags": 0,
+                  "Name": "Pier 3 Hall Facing",
+                  "Position": "-495.850006,12,60",
+                  "Rotation": "0,0,0,1",
+                  "Scale": "1,1,1",
+                  "Tags": "world",
+                  "Enabled": true,
+                  "NetworkMode": 2,
+                  "NetworkFlags": 0,
+                  "NetworkOrphaned": 0,
+                  "NetworkTransmit": true,
+                  "OwnerTransfer": 1,
+                  "Components": [
+                    {
+                      "__type": "Sandbox.MeshComponent",
+                      "__guid": "3b5f949a-e5e6-404a-a827-0f0d8d18a55c",
+                      "__enabled": true,
+                      "Flags": 0,
+                      "ColliderFlags": 0,
+                      "Collision": "None",
+                      "Color": "1,0.94,0.85,1",
+                      "DisabledInLowQuality": false,
+                      "Elasticity": null,
+                      "Friction": null,
+                      "HideInGame": false,
+                      "IsTrigger": false,
+                      "LightmapOffset": null,
+                      "Mesh": {
+                        "Data": {
+                          "$blob": "40c09a1f-662d-8997-8eb9-e7ea7f57d3cd"
+                        },
+                        "Materials": [
+                          "materials/generic/wall_brick_paint.vmat"
+                        ]
+                      },
+                      "OnComponentDestroy": null,
+                      "OnComponentDisabled": null,
+                      "OnComponentEnabled": null,
+                      "OnComponentFixedUpdate": null,
+                      "OnComponentStart": null,
+                      "OnComponentUpdate": null,
+                      "OnObjectTriggerEnter": null,
+                      "OnObjectTriggerExit": null,
+                      "OnTriggerEnter": null,
+                      "OnTriggerExit": null,
+                      "RenderOrder": 0,
+                      "RenderType": "On",
+                      "RollingResistance": null,
+                      "SmoothingAngle": 0,
+                      "Static": true,
+                      "Surface": null,
+                      "SurfaceVelocity": "0,0,0"
+                    }
+                  ],
+                  "Children": []
                 }
               ]
             },
@@ -63745,7 +63804,7 @@
               "__version": 2,
               "Flags": 0,
               "Name": "Kitchen Table",
-              "Position": "750,-130,0",
+              "Position": "700,-455,0",
               "Rotation": "0,0,0,1",
               "Scale": "1,1,1",
               "Tags": "",
@@ -63823,7 +63882,7 @@
               "__version": 2,
               "Flags": 0,
               "Name": "Kitchen Chair 1",
-              "Position": "750,-95,0",
+              "Position": "700,-420,0",
               "Rotation": "0,0,-0.707106769,0.707106769",
               "Scale": "1,1,1",
               "Tags": "",
@@ -63873,7 +63932,7 @@
               "__version": 2,
               "Flags": 0,
               "Name": "Kitchen Chair 2",
-              "Position": "715,-140,0",
+              "Position": "665,-465,0",
               "Rotation": "0,0,0,1",
               "Scale": "1,1,1",
               "Tags": "",
@@ -63923,7 +63982,7 @@
               "__version": 2,
               "Flags": 0,
               "Name": "Kitchen Chair 3",
-              "Position": "785,-140,0",
+              "Position": "735,-465,0",
               "Rotation": "0,0,1,-4.37113883E-08",
               "Scale": "1,1,1",
               "Tags": "",
@@ -63999,56 +64058,6 @@
                   "Model": {
                     "Id": "02080108-0000-0000-d0e7-de11fc000000",
                     "Path": "models/props/microwave/microwave.vmdl"
-                  },
-                  "OnComponentDestroy": null,
-                  "OnComponentDisabled": null,
-                  "OnComponentEnabled": null,
-                  "OnComponentFixedUpdate": null,
-                  "OnComponentStart": null,
-                  "OnComponentUpdate": null,
-                  "RenderOptions": {
-                    "GameLayer": true,
-                    "OverlayLayer": false,
-                    "BloomLayer": false,
-                    "AfterUILayer": false
-                  },
-                  "RenderType": "On",
-                  "Tint": "1,1,1,1"
-                }
-              ],
-              "Children": []
-            },
-            {
-              "__guid": "07eb63dc-e9b2-4ec6-9959-632528ab2ea3",
-              "__version": 2,
-              "Flags": 0,
-              "Name": "Kitchen Plant",
-              "Position": "625,-30,0",
-              "Rotation": "0,0,0,1",
-              "Scale": "1,1,1",
-              "Tags": "",
-              "Enabled": true,
-              "NetworkMode": 2,
-              "NetworkFlags": 0,
-              "NetworkOrphaned": 0,
-              "NetworkTransmit": true,
-              "OwnerTransfer": 1,
-              "Components": [
-                {
-                  "__type": "Sandbox.ModelRenderer",
-                  "__guid": "e7948dd7-1a69-4b51-9be5-4c54b01efe4d",
-                  "__enabled": true,
-                  "Flags": 0,
-                  "BodyGroups": 18446744073709551615,
-                  "CreateAttachments": false,
-                  "LightmapOffset": null,
-                  "LodOverride": null,
-                  "MaterialGroup": null,
-                  "MaterialOverride": null,
-                  "Materials": null,
-                  "Model": {
-                    "Id": "17e00db8-5043-49a0-a445-fc738177d10d",
-                    "Path": "models/rust_props/office_furniture/potted_plant_a.vmdl"
                   },
                   "OnComponentDestroy": null,
                   "OnComponentDisabled": null,
@@ -64353,106 +64362,6 @@
               "Children": []
             },
             {
-              "__guid": "20c6c090-3f80-48b8-870a-bb5d304633fa",
-              "__version": 2,
-              "Flags": 0,
-              "Name": "Office Plant 2",
-              "Position": "-170,-30,0",
-              "Rotation": "0,0,0,1",
-              "Scale": "1,1,1",
-              "Tags": "",
-              "Enabled": true,
-              "NetworkMode": 2,
-              "NetworkFlags": 0,
-              "NetworkOrphaned": 0,
-              "NetworkTransmit": true,
-              "OwnerTransfer": 1,
-              "Components": [
-                {
-                  "__type": "Sandbox.ModelRenderer",
-                  "__guid": "bfcf173d-bccc-4b11-9899-5be9e6b381f5",
-                  "__enabled": true,
-                  "Flags": 0,
-                  "BodyGroups": 18446744073709551615,
-                  "CreateAttachments": false,
-                  "LightmapOffset": null,
-                  "LodOverride": null,
-                  "MaterialGroup": null,
-                  "MaterialOverride": null,
-                  "Materials": null,
-                  "Model": {
-                    "Id": "17e00db8-5043-49a0-a445-fc738177d10d",
-                    "Path": "models/rust_props/office_furniture/potted_plant_a.vmdl"
-                  },
-                  "OnComponentDestroy": null,
-                  "OnComponentDisabled": null,
-                  "OnComponentEnabled": null,
-                  "OnComponentFixedUpdate": null,
-                  "OnComponentStart": null,
-                  "OnComponentUpdate": null,
-                  "RenderOptions": {
-                    "GameLayer": true,
-                    "OverlayLayer": false,
-                    "BloomLayer": false,
-                    "AfterUILayer": false
-                  },
-                  "RenderType": "On",
-                  "Tint": "1,1,1,1"
-                }
-              ],
-              "Children": []
-            },
-            {
-              "__guid": "65705137-06cc-470f-9c2c-4dc5247391ee",
-              "__version": 2,
-              "Flags": 0,
-              "Name": "Office Plant 3",
-              "Position": "300,-475,0",
-              "Rotation": "0,0,0,1",
-              "Scale": "1,1,1",
-              "Tags": "",
-              "Enabled": true,
-              "NetworkMode": 2,
-              "NetworkFlags": 0,
-              "NetworkOrphaned": 0,
-              "NetworkTransmit": true,
-              "OwnerTransfer": 1,
-              "Components": [
-                {
-                  "__type": "Sandbox.ModelRenderer",
-                  "__guid": "e2787a21-22b6-41f7-b632-401a24484928",
-                  "__enabled": true,
-                  "Flags": 0,
-                  "BodyGroups": 18446744073709551615,
-                  "CreateAttachments": false,
-                  "LightmapOffset": null,
-                  "LodOverride": null,
-                  "MaterialGroup": null,
-                  "MaterialOverride": null,
-                  "Materials": null,
-                  "Model": {
-                    "Id": "17e00db8-5043-49a0-a445-fc738177d10d",
-                    "Path": "models/rust_props/office_furniture/potted_plant_a.vmdl"
-                  },
-                  "OnComponentDestroy": null,
-                  "OnComponentDisabled": null,
-                  "OnComponentEnabled": null,
-                  "OnComponentFixedUpdate": null,
-                  "OnComponentStart": null,
-                  "OnComponentUpdate": null,
-                  "RenderOptions": {
-                    "GameLayer": true,
-                    "OverlayLayer": false,
-                    "BloomLayer": false,
-                    "AfterUILayer": false
-                  },
-                  "RenderType": "On",
-                  "Tint": "1,1,1,1"
-                }
-              ],
-              "Children": []
-            },
-            {
               "__guid": "60f59f8a-4d79-403d-baf6-e61b5a14a1a5",
               "__version": 2,
               "Flags": 0,
@@ -64521,56 +64430,6 @@
                 {
                   "__type": "Sandbox.ModelRenderer",
                   "__guid": "3a1b6ae6-75d0-44fd-8dd8-dead4c64af8f",
-                  "__enabled": true,
-                  "Flags": 0,
-                  "BodyGroups": 18446744073709551615,
-                  "CreateAttachments": false,
-                  "LightmapOffset": null,
-                  "LodOverride": null,
-                  "MaterialGroup": null,
-                  "MaterialOverride": null,
-                  "Materials": null,
-                  "Model": {
-                    "Id": "17e00db8-5043-49a0-a445-fc738177d10d",
-                    "Path": "models/rust_props/office_furniture/potted_plant_a.vmdl"
-                  },
-                  "OnComponentDestroy": null,
-                  "OnComponentDisabled": null,
-                  "OnComponentEnabled": null,
-                  "OnComponentFixedUpdate": null,
-                  "OnComponentStart": null,
-                  "OnComponentUpdate": null,
-                  "RenderOptions": {
-                    "GameLayer": true,
-                    "OverlayLayer": false,
-                    "BloomLayer": false,
-                    "AfterUILayer": false
-                  },
-                  "RenderType": "On",
-                  "Tint": "1,1,1,1"
-                }
-              ],
-              "Children": []
-            },
-            {
-              "__guid": "b67eda01-c732-40b7-8325-1d2ca4e96625",
-              "__version": 2,
-              "Flags": 0,
-              "Name": "Floor 2 Corridor Plant 2",
-              "Position": "520,200,128",
-              "Rotation": "0,0,0,1",
-              "Scale": "1,1,1",
-              "Tags": "",
-              "Enabled": true,
-              "NetworkMode": 2,
-              "NetworkFlags": 0,
-              "NetworkOrphaned": 0,
-              "NetworkTransmit": true,
-              "OwnerTransfer": 1,
-              "Components": [
-                {
-                  "__type": "Sandbox.ModelRenderer",
-                  "__guid": "975c451b-741c-4080-92a8-76f3e0c67532",
                   "__enabled": true,
                   "Flags": 0,
                   "BodyGroups": 18446744073709551615,
