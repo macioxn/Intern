@@ -202,8 +202,8 @@
       "__version": 2,
       "Flags": 0,
       "Name": "Camera",
-      "Position": "-267.451996,-379.653015,297.790314",
-      "Rotation": "-0.144858196,0.286023915,0.427963108,0.845017076",
+      "Position": "834.938354,-249.797195,68.5721207",
+      "Rotation": "-0.00335741672,0.170761257,0.0275043827,0.984922767",
       "Scale": "1,1,1",
       "Tags": "",
       "Enabled": true,
@@ -222,8 +222,8 @@
           "ClearFlags": "All",
           "DisableAntiAliasing": false,
           "EnablePostProcessing": true,
-          "FieldOfView": 60,
-          "FovAxis": "Horizontal",
+          "FieldOfView": 59.381832,
+          "FovAxis": "Vertical",
           "IsMainCamera": true,
           "OnComponentDestroy": null,
           "OnComponentDisabled": null,
@@ -235,7 +235,7 @@
           "OrthographicHeight": 1204,
           "PostProcessAnchor": null,
           "Priority": 1,
-          "RenderExcludeTags": "",
+          "RenderExcludeTags": "viewer",
           "RenderTags": "",
           "RenderTexture": null,
           "TargetEye": "None",
@@ -321,8 +321,8 @@
       "__version": 2,
       "Flags": 0,
       "Name": "Player",
-      "Position": "200,240,0",
-      "Rotation": "0,0,-0.707106769,0.707106769",
+      "Position": "836.872559,-249.578568,0.03125",
+      "Rotation": "0,0,0,1",
       "Scale": "1,1,1",
       "Tags": "",
       "Enabled": true,
@@ -371,7 +371,7 @@
           "DuckedSpeed": 70,
           "EnableFootstepSounds": true,
           "EnableJumpBoost": false,
-          "EnablePressing": true,
+          "EnablePressing": false,
           "EyeDistanceFromTop": 8,
           "FootstepMixer": {
             "Name": "unknown",
@@ -410,11 +410,11 @@
           "UnduckDuration": 0.2,
           "UseAnimatorControls": true,
           "UseButton": "use",
-          "UseCameraControls": true,
+          "UseCameraControls": false,
           "UseFirstPersonAnimation": true,
           "UseFovFromPreferences": true,
-          "UseInputControls": true,
-          "UseLookControls": true,
+          "UseInputControls": false,
+          "UseLookControls": false,
           "WalkSpeed": 110
         },
         {
@@ -438,7 +438,7 @@
             "Yaw": true,
             "Roll": true
           },
-          "MassCenterOverride": "0,0,36",
+          "MassCenterOverride": "0,0,0",
           "MassOverride": 500,
           "MinImpactDamageSpeed": 500,
           "MotionEnabled": true,
@@ -523,6 +523,45 @@
           "SpillAt": 0.75,
           "SpillShare": 0.33333334,
           "TurnSlosh": 0.7
+        },
+        {
+          "__type": "NavObstacle",
+          "__guid": "2a4142d4-f8b5-4959-8819-3f76e2d4f5c6",
+          "__enabled": true,
+          "Flags": 0,
+          "Height": 72,
+          "OnComponentDestroy": null,
+          "OnComponentDisabled": null,
+          "OnComponentEnabled": null,
+          "OnComponentFixedUpdate": null,
+          "OnComponentStart": null,
+          "OnComponentUpdate": null,
+          "Radius": 16
+        },
+        {
+          "__type": "Sandbox.NavMeshAgent",
+          "__guid": "c569869e-a8cc-476e-a78d-4870c6f95aea",
+          "__enabled": true,
+          "Flags": 0,
+          "Acceleration": 120,
+          "AllowAllLinkTypes": true,
+          "AllowDefaultArea": true,
+          "AllowedAreas": [],
+          "AllowedLinkTypes": [],
+          "AutoTraverseLinks": true,
+          "ForbiddenAreas": [],
+          "Height": 72,
+          "MaxSpeed": 0,
+          "OnComponentDestroy": null,
+          "OnComponentDisabled": null,
+          "OnComponentEnabled": null,
+          "OnComponentFixedUpdate": null,
+          "OnComponentStart": null,
+          "OnComponentUpdate": null,
+          "Radius": 16,
+          "Separation": 0.25,
+          "UpdatePosition": false,
+          "UpdateRotation": false
         }
       ],
       "Children": [
@@ -574,7 +613,7 @@
               "__guid": "b48183fb-fa7f-4254-a376-aff7fec23949",
               "__enabled": true,
               "Flags": 1,
-              "Center": "0,0,18",
+              "Center": "0,0,18.5",
               "ColliderFlags": 0,
               "Elasticity": 0,
               "Friction": 0,
@@ -590,7 +629,7 @@
               "OnTriggerEnter": null,
               "OnTriggerExit": null,
               "RollingResistance": null,
-              "Scale": "16,16,36",
+              "Scale": "16,16,35",
               "Static": false,
               "Surface": null,
               "SurfaceVelocity": "0,0,0"
@@ -604,7 +643,7 @@
           "Flags": 0,
           "Name": "Body",
           "Position": "0,0,0",
-          "Rotation": "0,0,0,1",
+          "Rotation": "0,0,-0.179559574,0.983747363",
           "Scale": "1,1,1",
           "Tags": "",
           "Enabled": true,
@@ -649,7 +688,35 @@
               "Parameters": {
                 "floats": {
                   "scale_height": 1.092,
-                  "scale_heel": 0
+                  "scale_heel": 0,
+                  "move_rotationspeed": 0,
+                  "skid_x": 0,
+                  "skid_y": 0,
+                  "move_groundspeed": 0,
+                  "move_x": 0,
+                  "move_y": 0,
+                  "move_z": 0,
+                  "wish_groundspeed": 0,
+                  "wish_x": 0,
+                  "wish_y": 0,
+                  "wish_z": 0,
+                  "duck": 0,
+                  "aim_eyes_weight": 1,
+                  "aim_head_weight": 1,
+                  "aim_body_weight": 1
+                },
+                "ints": {
+                  "sit": 0
+                },
+                "bools": {
+                  "b_swim": false,
+                  "b_climb": false,
+                  "b_grounded": true
+                },
+                "vectors": {
+                  "aim_eyes": "0.862688065,0.444862604,-0.240552306",
+                  "aim_head": "0.862688065,0.444862604,-0.240552306",
+                  "aim_body": "0.862688065,0.444862604,-0.240552306"
                 }
               },
               "PlaybackRate": 1,
@@ -696,7 +763,7 @@
           ],
           "Children": [
             {
-              "__guid": "2be3390d-e53c-4f82-afc8-ffbcee998f42",
+              "__guid": "94e4f8cf-cb4d-4bc2-99ae-79f2eee0bc2a",
               "__version": 2,
               "Flags": 0,
               "Name": "Clothing - rubber_gloves_black",
@@ -713,7 +780,7 @@
               "Components": [
                 {
                   "__type": "Sandbox.SkinnedModelRenderer",
-                  "__guid": "792126b3-0b8a-49d8-b2ea-3a2cf14a421c",
+                  "__guid": "85b27f2c-5062-40c3-bbba-bec1a05affde",
                   "__enabled": true,
                   "Flags": 0,
                   "Animation": {
@@ -769,7 +836,7 @@
               "Children": []
             },
             {
-              "__guid": "63b350aa-7a23-42b7-97ed-8bb168c33242",
+              "__guid": "94f25dfd-5a4e-4941-8180-50a7194f4503",
               "__version": 2,
               "Flags": 0,
               "Name": "Clothing - hair_tied_braids",
@@ -786,7 +853,7 @@
               "Components": [
                 {
                   "__type": "Sandbox.SkinnedModelRenderer",
-                  "__guid": "126c4106-2cb4-4f71-b107-a18ea7b53893",
+                  "__guid": "a092b766-8c03-426e-92d5-daf38bf5f5c8",
                   "__enabled": true,
                   "Flags": 0,
                   "Animation": {
@@ -842,7 +909,7 @@
               "Children": []
             },
             {
-              "__guid": "fbf986da-2f19-46b0-96b0-85fa930fc419",
+              "__guid": "6a63e4e0-53df-4ca6-b49d-568dc70ebb6c",
               "__version": 2,
               "Flags": 0,
               "Name": "Clothing - patchy_beard",
@@ -859,7 +926,7 @@
               "Components": [
                 {
                   "__type": "Sandbox.SkinnedModelRenderer",
-                  "__guid": "dcf1db36-878d-42ac-b427-0f4916e9ec4b",
+                  "__guid": "365c3474-dbbb-405a-a9bf-66071a6b91f3",
                   "__enabled": true,
                   "Flags": 0,
                   "Animation": {
@@ -915,7 +982,7 @@
               "Children": []
             },
             {
-              "__guid": "4ad52bb0-9dd9-4eed-b4d7-51cd4bfebc25",
+              "__guid": "45b2751c-ecb9-4032-a21d-09ea4013aa0b",
               "__version": 2,
               "Flags": 0,
               "Name": "Clothing - biker_jacket",
@@ -932,7 +999,7 @@
               "Components": [
                 {
                   "__type": "Sandbox.SkinnedModelRenderer",
-                  "__guid": "496ee6eb-0fb8-4d97-a087-920cef74491b",
+                  "__guid": "92fe6163-1b60-4361-92b5-d08b34fb7977",
                   "__enabled": true,
                   "Flags": 0,
                   "Animation": {
@@ -988,7 +1055,7 @@
               "Children": []
             },
             {
-              "__guid": "2af915f8-5fec-4d36-9482-377f060e114c",
+              "__guid": "8646f5ac-14c8-423b-9ca3-c8ff1d23635a",
               "__version": 2,
               "Flags": 0,
               "Name": "Clothing - blue_jumpsuit",
@@ -1005,7 +1072,7 @@
               "Components": [
                 {
                   "__type": "Sandbox.SkinnedModelRenderer",
-                  "__guid": "b8b6ffdb-8fe8-45ca-8998-e2c3ba9d3446",
+                  "__guid": "2fd67c04-4b1b-4ba7-8514-f72a3e8f44d4",
                   "__enabled": true,
                   "Flags": 0,
                   "Animation": {
@@ -1061,7 +1128,7 @@
               "Children": []
             },
             {
-              "__guid": "e88001f2-e860-4419-a98d-3101587202be",
+              "__guid": "bf159ffb-bd60-4232-9a08-acb207ed8dc2",
               "__version": 2,
               "Flags": 0,
               "Name": "Clothing - clogs_and_socks",
@@ -1078,7 +1145,7 @@
               "Components": [
                 {
                   "__type": "Sandbox.SkinnedModelRenderer",
-                  "__guid": "3b61ffea-75d8-42f9-a024-b0a4eee7a5aa",
+                  "__guid": "cef1f6d1-de7a-4079-a09d-94b24df4463d",
                   "__enabled": true,
                   "Flags": 0,
                   "Animation": {
@@ -1134,7 +1201,7 @@
               "Children": []
             },
             {
-              "__guid": "60122c77-6362-454d-9962-450bbfc9c888",
+              "__guid": "7a010d73-c50d-429d-b54d-d2906818a8b5",
               "__version": 2,
               "Flags": 0,
               "Name": "Clothing - modern_watch",
@@ -1151,7 +1218,7 @@
               "Components": [
                 {
                   "__type": "Sandbox.SkinnedModelRenderer",
-                  "__guid": "db618c3b-f971-41b2-8ae9-495ad13fd041",
+                  "__guid": "05e0ad10-f7ef-4540-a01a-fa03bec7d843",
                   "__enabled": true,
                   "Flags": 0,
                   "Animation": {
@@ -1473,7 +1540,12 @@
             "go": "c400f546-2bbb-4216-9ce7-5730b70bfe96",
             "component_type": "SupplyContainer"
           },
-          "CupSocket": null,
+          "CupSocket": {
+            "_type": "component",
+            "component_id": "739a14df-773e-4690-a9b9-744027533bf2",
+            "go": "96b621d2-c56c-415f-87d3-d272110b57d0",
+            "component_type": "SnapSocket"
+          },
           "OnComponentDestroy": null,
           "OnComponentDisabled": null,
           "OnComponentEnabled": null,
@@ -1481,7 +1553,10 @@
           "OnComponentStart": null,
           "OnComponentUpdate": null,
           "Speed": 1,
-          "Stream": null
+          "Stream": {
+            "_type": "gameobject",
+            "go": "0771b3e2-cc7e-4faa-b9e5-843c0dca1933"
+          }
         }
       ],
       "Children": [
@@ -1989,7 +2064,7 @@
               "__guid": "52054f00-8be6-4c80-a58e-2f005dae0b99",
               "__enabled": true,
               "Flags": 0,
-              "Amount": 10,
+              "Amount": 9,
               "Capacity": 10,
               "FillVisual": {
                 "_type": "gameobject",
@@ -2028,6 +2103,18 @@
               "Static": true,
               "Surface": null,
               "SurfaceVelocity": "0,0,0"
+            },
+            {
+              "__type": "Highlighter",
+              "__guid": "69ba8179-22ed-4cf0-82a3-6cec4d6782fe",
+              "__enabled": true,
+              "Flags": 0,
+              "OnComponentDestroy": null,
+              "OnComponentDisabled": null,
+              "OnComponentEnabled": null,
+              "OnComponentFixedUpdate": null,
+              "OnComponentStart": null,
+              "OnComponentUpdate": null
             }
           ],
           "Children": [
@@ -2089,9 +2176,9 @@
               "__version": 2,
               "Flags": 0,
               "Name": "Stack",
-              "Position": "0,0,3.5999999",
+              "Position": "0,0,3.24999976",
               "Rotation": "0,0,0,1",
-              "Scale": "0.0839999989,0.0839999989,0.140000001",
+              "Scale": "0.0839999989,0.0839999989,0.126000002",
               "Tags": "",
               "Enabled": true,
               "NetworkMode": 2,
@@ -2476,7 +2563,7 @@
               "__guid": "d1e67fef-072e-42ea-a68d-cbd2923de737",
               "__enabled": true,
               "Flags": 0,
-              "Amount": 20,
+              "Amount": 17,
               "Capacity": 20,
               "FillVisual": {
                 "_type": "gameobject",
@@ -2515,6 +2602,18 @@
               "Static": true,
               "Surface": null,
               "SurfaceVelocity": "0,0,0"
+            },
+            {
+              "__type": "Highlighter",
+              "__guid": "425da2fb-cbd5-41e1-a7ad-e0a6be8959e3",
+              "__enabled": true,
+              "Flags": 0,
+              "OnComponentDestroy": null,
+              "OnComponentDisabled": null,
+              "OnComponentEnabled": null,
+              "OnComponentFixedUpdate": null,
+              "OnComponentStart": null,
+              "OnComponentUpdate": null
             }
           ],
           "Children": [
@@ -2576,9 +2675,9 @@
               "__version": 2,
               "Flags": 0,
               "Name": "Sugar",
-              "Position": "0,0,2.79999995",
+              "Position": "0,0,2.47000003",
               "Rotation": "0,0,0,1",
-              "Scale": "0.0920000002,0.0920000002,0.0879999995",
+              "Scale": "0.0920000002,0.0920000002,0.0747999996",
               "Tags": "",
               "Enabled": true,
               "NetworkMode": 2,
@@ -2631,7 +2730,7 @@
           "__version": 2,
           "Flags": 0,
           "Name": "Milk Jug",
-          "Position": "-4.05265808,-18.0739689,0",
+          "Position": "-4.05267334,-18.0739746,0",
           "Rotation": "0,0,0,1",
           "Scale": "1,1,1",
           "Tags": "",
@@ -2663,7 +2762,7 @@
               "__guid": "4de521b3-d59d-4ebd-b7e2-ef066c809209",
               "__enabled": true,
               "Flags": 0,
-              "Amount": 6,
+              "Amount": 4,
               "Capacity": 6,
               "FillVisual": null,
               "OnComponentDestroy": null,
@@ -2713,10 +2812,25 @@
               "OnComponentUpdate": null,
               "PourTime": 1.6,
               "SpoutTip": "-2.5,0,5.9000001",
-              "Stream": null,
+              "Stream": {
+                "_type": "gameobject",
+                "go": "38b35c6a-3aef-4e55-b7c9-2512c438d6cc"
+              },
               "StreamWidth": 0.55,
               "TiltAngle": 70,
               "TiltTime": 0.7
+            },
+            {
+              "__type": "Highlighter",
+              "__guid": "fb37ee89-a30f-463d-82f8-199bad3639f6",
+              "__enabled": true,
+              "Flags": 0,
+              "OnComponentDestroy": null,
+              "OnComponentDisabled": null,
+              "OnComponentEnabled": null,
+              "OnComponentFixedUpdate": null,
+              "OnComponentStart": null,
+              "OnComponentUpdate": null
             }
           ],
           "Children": [
@@ -2884,9 +2998,9 @@
               "__version": 2,
               "Flags": 0,
               "Name": "Milk Stream",
-              "Position": "-2.5,0,3",
-              "Rotation": "0,0,0,1",
-              "Scale": "0.00700000022,0.00700000022,0.100000001",
+              "Position": "-3.869277,0,5.40117931",
+              "Rotation": "0.405498058,0.405498058,0.579285264,0.579285264",
+              "Scale": "0.0109999999,0.0109999999,0.0582923144",
               "Tags": "no_highlight",
               "Enabled": false,
               "NetworkMode": 2,
@@ -2980,7 +3094,12 @@
               "__guid": "d4c3d0d0-730e-4fd7-9f8b-4e857a2b07c7",
               "__enabled": true,
               "Flags": 0,
-              "Machine": null,
+              "Machine": {
+                "_type": "component",
+                "component_id": "84fd049b-af3b-4b97-8385-2633e11f0237",
+                "go": "9b17ef2a-59bf-4374-8798-9db67fff81d9",
+                "component_type": "CoffeeMachine"
+              },
               "OnComponentDestroy": null,
               "OnComponentDisabled": null,
               "OnComponentEnabled": null,
@@ -3038,7 +3157,7 @@
               "__guid": "e6296ac0-8429-4b51-9dcf-2b6d765749ec",
               "__enabled": true,
               "Flags": 0,
-              "Amount": 10,
+              "Amount": 9,
               "Capacity": 10,
               "FillVisual": {
                 "_type": "gameobject",
@@ -3324,9 +3443,9 @@
               "__version": 2,
               "Flags": 0,
               "Name": "Beans",
-              "Position": "0,0,4.5",
+              "Position": "0,0,4.25",
               "Rotation": "0,0,0,1",
-              "Scale": "0.180000007,0.180000007,0.100000001",
+              "Scale": "0.180000007,0.180000007,0.0899999961",
               "Tags": "",
               "Enabled": true,
               "NetworkMode": 2,
@@ -3702,7 +3821,30 @@
           "Parameters": {
             "floats": {
               "scale_heel": 0,
-              "scale_height": 1
+              "scale_height": 1,
+              "aim_eyes_weight": 1,
+              "aim_head_weight": 0.8,
+              "aim_body_weight": 0.25,
+              "move_direction": 0,
+              "move_speed": 0,
+              "move_groundspeed": 0,
+              "move_x": 0,
+              "move_y": 0,
+              "move_z": 0,
+              "wish_direction": 0,
+              "wish_speed": 0,
+              "wish_groundspeed": 0,
+              "wish_x": 0,
+              "wish_y": 0,
+              "wish_z": 0
+            },
+            "bools": {
+              "b_grounded": true
+            },
+            "vectors": {
+              "aim_eyes": "1.00000012,0,0",
+              "aim_head": "1.00000012,0,0",
+              "aim_body": "1.00000012,0,0"
             }
           },
           "PlaybackRate": 1,
@@ -3855,6 +3997,31 @@
             "_type": "gameobject",
             "go": "2b7fcfd4-00a2-44cc-89ef-e3ca6a53c1a7"
           }
+        },
+        {
+          "__type": "Sandbox.NavMeshAgent",
+          "__guid": "107c1642-5991-4908-95af-abf274ca305d",
+          "__enabled": true,
+          "Flags": 0,
+          "Acceleration": 400,
+          "AllowAllLinkTypes": true,
+          "AllowDefaultArea": true,
+          "AllowedAreas": [],
+          "AllowedLinkTypes": [],
+          "AutoTraverseLinks": true,
+          "ForbiddenAreas": [],
+          "Height": 72,
+          "MaxSpeed": 0,
+          "OnComponentDestroy": null,
+          "OnComponentDisabled": null,
+          "OnComponentEnabled": null,
+          "OnComponentFixedUpdate": null,
+          "OnComponentStart": null,
+          "OnComponentUpdate": null,
+          "Radius": 12,
+          "Separation": 0.25,
+          "UpdatePosition": false,
+          "UpdateRotation": false
         }
       ],
       "Children": [
@@ -3921,7 +4088,7 @@
           "Children": []
         },
         {
-          "__guid": "9d6cd34e-69e5-4d88-9676-5f27f9a672e9",
+          "__guid": "f342e5fd-8aef-475d-9549-73e685ebface",
           "__version": 2,
           "Flags": 0,
           "Name": "Clothing - blue_shirt",
@@ -3938,7 +4105,7 @@
           "Components": [
             {
               "__type": "Sandbox.SkinnedModelRenderer",
-              "__guid": "623bbd21-5e14-4627-970c-61a2a8e79fe1",
+              "__guid": "9432f56b-f423-4c90-9e74-f00db82b6dea",
               "__enabled": true,
               "Flags": 0,
               "Animation": {
@@ -3994,7 +4161,7 @@
           "Children": []
         },
         {
-          "__guid": "635c9b2c-cdbe-42cc-8ed0-185d3b636333",
+          "__guid": "589ac4ae-5079-46fb-93aa-b6bc03bcf19f",
           "__version": 2,
           "Flags": 0,
           "Name": "Clothing - trousers.smart",
@@ -4011,7 +4178,7 @@
           "Components": [
             {
               "__type": "Sandbox.SkinnedModelRenderer",
-              "__guid": "19cf6c94-18db-4760-96ed-0d0e330cd25e",
+              "__guid": "417337cf-2b1c-4bcc-89e9-f093d3b6e437",
               "__enabled": true,
               "Flags": 0,
               "Animation": {
@@ -4067,7 +4234,7 @@
           "Children": []
         },
         {
-          "__guid": "e52e42c6-eb27-4d58-a68c-7dd8df3d2c3d",
+          "__guid": "ff12974d-2787-41a3-b3f9-53086d8fa0bc",
           "__version": 2,
           "Flags": 0,
           "Name": "Clothing - flat_shoes",
@@ -4084,7 +4251,7 @@
           "Components": [
             {
               "__type": "Sandbox.SkinnedModelRenderer",
-              "__guid": "f6f17bb8-0dc2-40f1-b1d6-584d2d14badd",
+              "__guid": "bc3c8a8c-4044-4508-9b5d-a409e1ccdfd8",
               "__enabled": true,
               "Flags": 0,
               "Animation": {
@@ -4140,7 +4307,7 @@
           "Children": []
         },
         {
-          "__guid": "2d2527e4-8e60-4eb9-bd3a-0bd99d7d1893",
+          "__guid": "1de48a49-c74d-450c-a630-c130264fc7c2",
           "__version": 2,
           "Flags": 0,
           "Name": "Clothing - hair_shortscruffy_brown",
@@ -4157,7 +4324,7 @@
           "Components": [
             {
               "__type": "Sandbox.SkinnedModelRenderer",
-              "__guid": "91b98c95-b90c-438a-be6a-925769afd9f5",
+              "__guid": "772fad9e-64c8-43c2-885b-35a3f514e8fc",
               "__enabled": true,
               "Flags": 0,
               "Animation": {
@@ -4213,7 +4380,7 @@
           "Children": []
         },
         {
-          "__guid": "bda1d554-bdba-4430-ae73-5dab55d222df",
+          "__guid": "11b100d0-6c13-40db-8262-6c9eec2cab7e",
           "__version": 2,
           "Flags": 0,
           "Name": "Clothing - nerdy_glasses",
@@ -4230,7 +4397,7 @@
           "Components": [
             {
               "__type": "Sandbox.SkinnedModelRenderer",
-              "__guid": "92857538-52e8-44ac-b9d3-3be4ba17bfe7",
+              "__guid": "59d6cb1c-0dcf-4f24-add3-01f0fa64b5c8",
               "__enabled": true,
               "Flags": 0,
               "Animation": {
@@ -4870,7 +5037,30 @@
           "Parameters": {
             "floats": {
               "scale_heel": 0,
-              "scale_height": 0.96000004
+              "scale_height": 0.96000004,
+              "aim_eyes_weight": 1,
+              "aim_head_weight": 0.8,
+              "aim_body_weight": 0.25,
+              "move_direction": 0,
+              "move_speed": 0,
+              "move_groundspeed": 0,
+              "move_x": 0,
+              "move_y": 0,
+              "move_z": 0,
+              "wish_direction": 0,
+              "wish_speed": 0,
+              "wish_groundspeed": 0,
+              "wish_x": 0,
+              "wish_y": 0,
+              "wish_z": 0
+            },
+            "bools": {
+              "b_grounded": true
+            },
+            "vectors": {
+              "aim_eyes": "1.00000012,0,0",
+              "aim_head": "1.00000012,0,0",
+              "aim_body": "1.00000012,0,0"
             }
           },
           "PlaybackRate": 1,
@@ -5030,6 +5220,31 @@
             "_type": "gameobject",
             "go": "c62c2e76-fe21-4043-b547-aa6bb042441a"
           }
+        },
+        {
+          "__type": "Sandbox.NavMeshAgent",
+          "__guid": "723a9117-68fa-4570-81a1-ec896457a619",
+          "__enabled": true,
+          "Flags": 0,
+          "Acceleration": 400,
+          "AllowAllLinkTypes": true,
+          "AllowDefaultArea": true,
+          "AllowedAreas": [],
+          "AllowedLinkTypes": [],
+          "AutoTraverseLinks": true,
+          "ForbiddenAreas": [],
+          "Height": 72,
+          "MaxSpeed": 0,
+          "OnComponentDestroy": null,
+          "OnComponentDisabled": null,
+          "OnComponentEnabled": null,
+          "OnComponentFixedUpdate": null,
+          "OnComponentStart": null,
+          "OnComponentUpdate": null,
+          "Radius": 12,
+          "Separation": 0.25,
+          "UpdatePosition": false,
+          "UpdateRotation": false
         }
       ],
       "Children": [
@@ -5096,7 +5311,7 @@
           "Children": []
         },
         {
-          "__guid": "0bee5718-e85d-475d-9ce4-fd7b2432ad63",
+          "__guid": "4b1f3cea-9f66-4736-8a46-a827939c47ec",
           "__version": 2,
           "Flags": 0,
           "Name": "Clothing - polo_shirt_white",
@@ -5113,7 +5328,7 @@
           "Components": [
             {
               "__type": "Sandbox.SkinnedModelRenderer",
-              "__guid": "b70a6e4a-cbad-431b-b40a-96ce18aafa85",
+              "__guid": "dccfe6c7-9a0d-4597-b813-168ff92e7350",
               "__enabled": true,
               "Flags": 0,
               "Animation": {
@@ -5169,7 +5384,7 @@
           "Children": []
         },
         {
-          "__guid": "79d244d9-405a-4bc3-8d83-2bf2d93cf438",
+          "__guid": "8c2e242d-a8ff-45ff-b024-1c58e36f7d5b",
           "__version": 2,
           "Flags": 0,
           "Name": "Clothing - cardigan_colored",
@@ -5186,7 +5401,7 @@
           "Components": [
             {
               "__type": "Sandbox.SkinnedModelRenderer",
-              "__guid": "0209097b-68ec-4d6b-abe0-5be886830bee",
+              "__guid": "45340cdc-b38b-49b7-b24c-1d53f67debb5",
               "__enabled": true,
               "Flags": 0,
               "Animation": {
@@ -5242,7 +5457,7 @@
           "Children": []
         },
         {
-          "__guid": "046ca173-76e6-4ba1-a6dc-d1c6cb737717",
+          "__guid": "205fb5bb-5632-4f43-9ec1-5cb9402ad07d",
           "__version": 2,
           "Flags": 0,
           "Name": "Clothing - trousers.smart",
@@ -5259,7 +5474,7 @@
           "Components": [
             {
               "__type": "Sandbox.SkinnedModelRenderer",
-              "__guid": "3a0b43c4-0065-4009-866b-da409ed92ce5",
+              "__guid": "2db8ec68-c5ca-4bc2-8f08-99d17f535a70",
               "__enabled": true,
               "Flags": 0,
               "Animation": {
@@ -5315,7 +5530,7 @@
           "Children": []
         },
         {
-          "__guid": "87e97c1e-fb30-4ff9-908a-dcbc0a70eb47",
+          "__guid": "ac730ce4-2f42-46fd-8226-b1f3b62dee43",
           "__version": 2,
           "Flags": 0,
           "Name": "Clothing - flat_shoes",
@@ -5332,7 +5547,7 @@
           "Components": [
             {
               "__type": "Sandbox.SkinnedModelRenderer",
-              "__guid": "9b19b3c6-95ea-4393-9d7d-3041b5cabd34",
+              "__guid": "d255e14c-b6f8-487d-8e1e-3da6eca2f184",
               "__enabled": true,
               "Flags": 0,
               "Animation": {
@@ -5388,7 +5603,7 @@
           "Children": []
         },
         {
-          "__guid": "2dcd3373-f592-4968-b9d6-78e866ac0b9e",
+          "__guid": "23dbab0e-5802-44a9-ac4f-34d6f924ee08",
           "__version": 2,
           "Flags": 0,
           "Name": "Clothing - hair_bobcut",
@@ -5405,7 +5620,7 @@
           "Components": [
             {
               "__type": "Sandbox.SkinnedModelRenderer",
-              "__guid": "74f5e864-e143-423b-be98-988c24a00854",
+              "__guid": "01c668a2-9901-4fc9-b3cc-dfe69e0eaa5e",
               "__enabled": true,
               "Flags": 0,
               "Animation": {
@@ -5461,7 +5676,7 @@
           "Children": []
         },
         {
-          "__guid": "0c775c6f-bca5-47be-b18e-3751aaf1b3db",
+          "__guid": "ce88beb2-d16f-431b-baf1-21429806334d",
           "__version": 2,
           "Flags": 0,
           "Name": "Clothing - pearl_necklace",
@@ -5478,7 +5693,7 @@
           "Components": [
             {
               "__type": "Sandbox.SkinnedModelRenderer",
-              "__guid": "3ff27c80-0ae1-451f-947e-56cdcabeb8f6",
+              "__guid": "aab77e81-9c53-47cd-9457-76e795f64d98",
               "__enabled": true,
               "Flags": 0,
               "Animation": {
@@ -5861,7 +6076,30 @@
           "Parameters": {
             "floats": {
               "scale_heel": 0,
-              "scale_height": 0.94000006
+              "scale_height": 0.94000006,
+              "aim_eyes_weight": 1,
+              "aim_head_weight": 0.8,
+              "aim_body_weight": 0.25,
+              "move_direction": 0,
+              "move_speed": 0,
+              "move_groundspeed": 0,
+              "move_x": 0,
+              "move_y": 0,
+              "move_z": 0,
+              "wish_direction": 0,
+              "wish_speed": 0,
+              "wish_groundspeed": 0,
+              "wish_x": 0,
+              "wish_y": 0,
+              "wish_z": 0
+            },
+            "bools": {
+              "b_grounded": true
+            },
+            "vectors": {
+              "aim_eyes": "1.00000012,0,0",
+              "aim_head": "1.00000012,0,0",
+              "aim_body": "1.00000012,0,0"
             }
           },
           "PlaybackRate": 1,
@@ -6015,6 +6253,31 @@
             "_type": "gameobject",
             "go": "9886d568-6f6c-4e34-a368-9b72bbac67cb"
           }
+        },
+        {
+          "__type": "Sandbox.NavMeshAgent",
+          "__guid": "b5c10cd8-4e06-4f91-a767-3bfd3b6e5756",
+          "__enabled": true,
+          "Flags": 0,
+          "Acceleration": 400,
+          "AllowAllLinkTypes": true,
+          "AllowDefaultArea": true,
+          "AllowedAreas": [],
+          "AllowedLinkTypes": [],
+          "AutoTraverseLinks": true,
+          "ForbiddenAreas": [],
+          "Height": 72,
+          "MaxSpeed": 0,
+          "OnComponentDestroy": null,
+          "OnComponentDisabled": null,
+          "OnComponentEnabled": null,
+          "OnComponentFixedUpdate": null,
+          "OnComponentStart": null,
+          "OnComponentUpdate": null,
+          "Radius": 12,
+          "Separation": 0.25,
+          "UpdatePosition": false,
+          "UpdateRotation": false
         }
       ],
       "Children": [
@@ -6081,7 +6344,7 @@
           "Children": []
         },
         {
-          "__guid": "87cc6d6c-93f0-40d3-9a42-2f3eb772f616",
+          "__guid": "763bd399-cf86-4c83-8ff2-5f80bf79c9b4",
           "__version": 2,
           "Flags": 0,
           "Name": "Clothing - loose_jumper",
@@ -6098,7 +6361,7 @@
           "Components": [
             {
               "__type": "Sandbox.SkinnedModelRenderer",
-              "__guid": "b551be70-6875-4fa4-9edc-7f4e00c7412c",
+              "__guid": "bb7d46ac-cd1e-406a-9e0e-42f08f19c7dc",
               "__enabled": true,
               "Flags": 0,
               "Animation": {
@@ -6154,7 +6417,7 @@
           "Children": []
         },
         {
-          "__guid": "c31bc2c9-9de8-485b-a7cc-200f2d3f6cb1",
+          "__guid": "2d11bd14-cf39-4bf6-9046-f3227b2b4ac7",
           "__version": 2,
           "Flags": 0,
           "Name": "Clothing - trousers.smart",
@@ -6171,7 +6434,7 @@
           "Components": [
             {
               "__type": "Sandbox.SkinnedModelRenderer",
-              "__guid": "029e71f4-3544-44bc-b3c9-70cbde044557",
+              "__guid": "eca61798-29e0-4436-b149-92ad37a60290",
               "__enabled": true,
               "Flags": 0,
               "Animation": {
@@ -6227,7 +6490,7 @@
           "Children": []
         },
         {
-          "__guid": "6eec37dc-b880-4042-a4e2-f37a650823f6",
+          "__guid": "69858de9-ee3a-47a7-b9af-1f986c5a19bb",
           "__version": 2,
           "Flags": 0,
           "Name": "Clothing - flat_shoes",
@@ -6244,7 +6507,7 @@
           "Components": [
             {
               "__type": "Sandbox.SkinnedModelRenderer",
-              "__guid": "9bd8187b-00dc-45dd-85b0-5d8df7737c1f",
+              "__guid": "e32d7878-94c6-4163-90eb-985c5f6b389b",
               "__enabled": true,
               "Flags": 0,
               "Animation": {
@@ -6300,7 +6563,7 @@
           "Children": []
         },
         {
-          "__guid": "5a4a0c3c-c443-4405-8dc7-f5bdf6d47eae",
+          "__guid": "6af3f373-45a3-4f20-a57a-5b137516d2e9",
           "__version": 2,
           "Flags": 0,
           "Name": "Clothing - hair_tight_ponytail_brown",
@@ -6317,7 +6580,7 @@
           "Components": [
             {
               "__type": "Sandbox.SkinnedModelRenderer",
-              "__guid": "642b4e7a-79ad-460a-9765-6bbf8f5a2d3c",
+              "__guid": "f91101dc-8d5a-4697-b5e0-50def5a98eb3",
               "__enabled": true,
               "Flags": 0,
               "Animation": {
@@ -6373,7 +6636,7 @@
           "Children": []
         },
         {
-          "__guid": "b762f633-e965-4fae-b975-49d32f08924d",
+          "__guid": "2f4e1fd4-b359-44a1-b45a-744554654f1e",
           "__version": 2,
           "Flags": 0,
           "Name": "Clothing - vintage_necklace",
@@ -6390,7 +6653,7 @@
           "Components": [
             {
               "__type": "Sandbox.SkinnedModelRenderer",
-              "__guid": "48288a81-7100-4644-b85c-b018a3693cc3",
+              "__guid": "565731f7-b9d3-41ca-96f5-84211f1f3302",
               "__enabled": true,
               "Flags": 0,
               "Animation": {
@@ -7030,7 +7293,30 @@
           "Parameters": {
             "floats": {
               "scale_heel": 0,
-              "scale_height": 1.0600001
+              "scale_height": 1.0600001,
+              "aim_eyes_weight": 1,
+              "aim_head_weight": 0.8,
+              "aim_body_weight": 0.25,
+              "move_direction": 0,
+              "move_speed": 0,
+              "move_groundspeed": 0,
+              "move_x": 0,
+              "move_y": 0,
+              "move_z": 0,
+              "wish_direction": 0,
+              "wish_speed": 0,
+              "wish_groundspeed": 0,
+              "wish_x": 0,
+              "wish_y": 0,
+              "wish_z": 0
+            },
+            "bools": {
+              "b_grounded": true
+            },
+            "vectors": {
+              "aim_eyes": "1.00000012,0,0",
+              "aim_head": "1.00000012,0,0",
+              "aim_body": "1.00000012,0,0"
             }
           },
           "PlaybackRate": 1,
@@ -7192,6 +7478,31 @@
             "_type": "gameobject",
             "go": "f252ba54-e9d6-442e-b2e4-51b9f537def4"
           }
+        },
+        {
+          "__type": "Sandbox.NavMeshAgent",
+          "__guid": "20a00f2d-803a-49aa-b88a-ea528c86bed5",
+          "__enabled": true,
+          "Flags": 0,
+          "Acceleration": 400,
+          "AllowAllLinkTypes": true,
+          "AllowDefaultArea": true,
+          "AllowedAreas": [],
+          "AllowedLinkTypes": [],
+          "AutoTraverseLinks": true,
+          "ForbiddenAreas": [],
+          "Height": 72,
+          "MaxSpeed": 0,
+          "OnComponentDestroy": null,
+          "OnComponentDisabled": null,
+          "OnComponentEnabled": null,
+          "OnComponentFixedUpdate": null,
+          "OnComponentStart": null,
+          "OnComponentUpdate": null,
+          "Radius": 12,
+          "Separation": 0.25,
+          "UpdatePosition": false,
+          "UpdateRotation": false
         }
       ],
       "Children": [
@@ -7258,7 +7569,7 @@
           "Children": []
         },
         {
-          "__guid": "5e1cb3cb-2fd0-437a-b5e3-ca929cfe423a",
+          "__guid": "ab5eb9a0-cd3f-4fc1-b96b-57464575d523",
           "__version": 2,
           "Flags": 0,
           "Name": "Clothing - polo_shirt_white",
@@ -7275,7 +7586,7 @@
           "Components": [
             {
               "__type": "Sandbox.SkinnedModelRenderer",
-              "__guid": "cb6a53a1-94d0-4d17-8776-698689ed7d3b",
+              "__guid": "343b0f6b-b7a6-4d02-8cb5-e2e1389295cd",
               "__enabled": true,
               "Flags": 0,
               "Animation": {
@@ -7331,7 +7642,7 @@
           "Children": []
         },
         {
-          "__guid": "361d78fe-4a60-45ae-a194-1605de127a56",
+          "__guid": "76ba6ef8-6b06-4d18-8988-f0f39f38a332",
           "__version": 2,
           "Flags": 0,
           "Name": "Clothing - jeans_black",
@@ -7348,7 +7659,7 @@
           "Components": [
             {
               "__type": "Sandbox.SkinnedModelRenderer",
-              "__guid": "d55e3fc5-8917-4e93-a4cf-5def7ad8529d",
+              "__guid": "643b6c2d-a547-42e0-81fa-96c26c203b3a",
               "__enabled": true,
               "Flags": 0,
               "Animation": {
@@ -7404,7 +7715,7 @@
           "Children": []
         },
         {
-          "__guid": "72ed2a85-7b40-4403-8c58-f8e598e56d60",
+          "__guid": "7edec382-2e03-4978-91b5-edbc1bab4a6a",
           "__version": 2,
           "Flags": 0,
           "Name": "Clothing - sneakers",
@@ -7421,7 +7732,7 @@
           "Components": [
             {
               "__type": "Sandbox.SkinnedModelRenderer",
-              "__guid": "f1ae5399-ab99-4bf6-9446-9114ded075d1",
+              "__guid": "80a9daa6-b9ed-4246-bcfe-028757c01e0e",
               "__enabled": true,
               "Flags": 0,
               "Animation": {
@@ -7477,7 +7788,7 @@
           "Children": []
         },
         {
-          "__guid": "941d8f1c-c680-4079-acda-889e5ad1bda5",
+          "__guid": "3fd82ea9-c196-43a2-99f4-febb752ab6be",
           "__version": 2,
           "Flags": 0,
           "Name": "Clothing - short_dreadlocks",
@@ -7494,7 +7805,7 @@
           "Components": [
             {
               "__type": "Sandbox.SkinnedModelRenderer",
-              "__guid": "6aa66d8d-2e5b-4cd0-b49b-5feaf380f1c7",
+              "__guid": "ee2d1522-c38d-4cdc-82fd-ab8e825d9187",
               "__enabled": true,
               "Flags": 0,
               "Animation": {
@@ -7550,7 +7861,7 @@
           "Children": []
         },
         {
-          "__guid": "46bc9c7c-f501-4b7b-a88a-44a9c3ac431a",
+          "__guid": "ba2efb38-9d2c-44d0-a0ef-71fb66b8b760",
           "__version": 2,
           "Flags": 0,
           "Name": "Clothing - goatee",
@@ -7567,7 +7878,7 @@
           "Components": [
             {
               "__type": "Sandbox.SkinnedModelRenderer",
-              "__guid": "dd50ef3a-9b42-4be2-b796-279a9fe736c3",
+              "__guid": "df0155e5-d5be-4a95-8841-76b0a215c9bc",
               "__enabled": true,
               "Flags": 0,
               "Animation": {
@@ -7623,7 +7934,7 @@
           "Children": []
         },
         {
-          "__guid": "df17c644-4888-4462-ad1a-59f460860a0e",
+          "__guid": "ef01d12f-9a28-4f28-884c-2423f78a1bd2",
           "__version": 2,
           "Flags": 0,
           "Name": "Clothing - modern_watch_black",
@@ -7640,7 +7951,7 @@
           "Components": [
             {
               "__type": "Sandbox.SkinnedModelRenderer",
-              "__guid": "68ab5d4b-428f-4464-866a-d6270954b7de",
+              "__guid": "185b6bcb-bc00-452c-afef-37f807987db8",
               "__enabled": true,
               "Flags": 0,
               "Animation": {
@@ -8023,7 +8334,30 @@
           "Parameters": {
             "floats": {
               "scale_heel": 0,
-              "scale_height": 0.98
+              "scale_height": 0.98,
+              "aim_eyes_weight": 1,
+              "aim_head_weight": 0.8,
+              "aim_body_weight": 0.25,
+              "move_direction": 0,
+              "move_speed": 0,
+              "move_groundspeed": 0,
+              "move_x": 0,
+              "move_y": 0,
+              "move_z": 0,
+              "wish_direction": 0,
+              "wish_speed": 0,
+              "wish_groundspeed": 0,
+              "wish_x": 0,
+              "wish_y": 0,
+              "wish_z": 0
+            },
+            "bools": {
+              "b_grounded": true
+            },
+            "vectors": {
+              "aim_eyes": "1.00000012,0,0",
+              "aim_head": "1.00000012,0,0",
+              "aim_body": "1.00000012,0,0"
             }
           },
           "PlaybackRate": 1,
@@ -8171,6 +8505,31 @@
             "_type": "gameobject",
             "go": "2e5e41d5-e301-44e5-af55-6f9736d16dcb"
           }
+        },
+        {
+          "__type": "Sandbox.NavMeshAgent",
+          "__guid": "e34bfb07-1d09-4649-b011-802c753d2631",
+          "__enabled": true,
+          "Flags": 0,
+          "Acceleration": 400,
+          "AllowAllLinkTypes": true,
+          "AllowDefaultArea": true,
+          "AllowedAreas": [],
+          "AllowedLinkTypes": [],
+          "AutoTraverseLinks": true,
+          "ForbiddenAreas": [],
+          "Height": 72,
+          "MaxSpeed": 0,
+          "OnComponentDestroy": null,
+          "OnComponentDisabled": null,
+          "OnComponentEnabled": null,
+          "OnComponentFixedUpdate": null,
+          "OnComponentStart": null,
+          "OnComponentUpdate": null,
+          "Radius": 12,
+          "Separation": 0.25,
+          "UpdatePosition": false,
+          "UpdateRotation": false
         }
       ],
       "Children": [
@@ -8237,7 +8596,7 @@
           "Children": []
         },
         {
-          "__guid": "7f3bb4b6-442a-48e6-ad88-d823926fa1e5",
+          "__guid": "ac3643d2-ca25-4772-9e0a-2d8c82fd7825",
           "__version": 2,
           "Flags": 0,
           "Name": "Clothing - flannel_shirt",
@@ -8254,7 +8613,7 @@
           "Components": [
             {
               "__type": "Sandbox.SkinnedModelRenderer",
-              "__guid": "600f3eb8-c409-4ccf-b0d4-ab83e25c14e6",
+              "__guid": "b5453a86-7894-44b1-80d1-ec5d2809c7a6",
               "__enabled": true,
               "Flags": 0,
               "Animation": {
@@ -8310,7 +8669,7 @@
           "Children": []
         },
         {
-          "__guid": "8d9e43df-cd32-4a82-8d19-036dead29da8",
+          "__guid": "61553cea-f17e-43ad-8e74-6f9623ca6c7b",
           "__version": 2,
           "Flags": 0,
           "Name": "Clothing - jeans",
@@ -8327,7 +8686,7 @@
           "Components": [
             {
               "__type": "Sandbox.SkinnedModelRenderer",
-              "__guid": "4316d54c-e4b8-4fa0-bdc7-8e4d2a3dc447",
+              "__guid": "3ac1cbfb-5d3b-446b-b661-20aa7f78b3a3",
               "__enabled": true,
               "Flags": 0,
               "Animation": {
@@ -8383,7 +8742,7 @@
           "Children": []
         },
         {
-          "__guid": "46677369-0056-4314-828c-b6d12594800a",
+          "__guid": "290fab99-f2a5-4688-8810-9dfcc3634c17",
           "__version": 2,
           "Flags": 0,
           "Name": "Clothing - trainers",
@@ -8400,7 +8759,7 @@
           "Components": [
             {
               "__type": "Sandbox.SkinnedModelRenderer",
-              "__guid": "9a4306cf-690a-4105-adda-1d80661d2b2f",
+              "__guid": "49ecce45-5f52-40c9-a22f-c19051bac6bd",
               "__enabled": true,
               "Flags": 0,
               "Animation": {
@@ -8456,7 +8815,7 @@
           "Children": []
         },
         {
-          "__guid": "a905d6bc-20bc-4c38-8fae-32ff955ffe89",
+          "__guid": "34cd00fd-6643-4bf0-8467-0a22ea840758",
           "__version": 2,
           "Flags": 0,
           "Name": "Clothing - hair_messy_bun",
@@ -8473,7 +8832,7 @@
           "Components": [
             {
               "__type": "Sandbox.SkinnedModelRenderer",
-              "__guid": "286df302-4a49-4d16-8366-d5f6e31d6c65",
+              "__guid": "fd341bb2-02dc-494f-9b4c-81cfc9ce1429",
               "__enabled": true,
               "Flags": 0,
               "Animation": {
@@ -9113,7 +9472,30 @@
           "Parameters": {
             "floats": {
               "scale_heel": 0,
-              "scale_height": 0.98
+              "scale_height": 0.98,
+              "aim_eyes_weight": 1,
+              "aim_head_weight": 0.8,
+              "aim_body_weight": 0.25,
+              "move_direction": 0,
+              "move_speed": 0,
+              "move_groundspeed": 0,
+              "move_x": 0,
+              "move_y": 0,
+              "move_z": 0,
+              "wish_direction": 0,
+              "wish_speed": 0,
+              "wish_groundspeed": 0,
+              "wish_x": 0,
+              "wish_y": 0,
+              "wish_z": 0
+            },
+            "bools": {
+              "b_grounded": true
+            },
+            "vectors": {
+              "aim_eyes": "1.00000012,0,0",
+              "aim_head": "1.00000012,0,0",
+              "aim_body": "1.00000012,0,0"
             }
           },
           "PlaybackRate": 1,
@@ -9273,6 +9655,31 @@
             "_type": "gameobject",
             "go": "61538828-11b8-482d-8cb7-6b49758fabd5"
           }
+        },
+        {
+          "__type": "Sandbox.NavMeshAgent",
+          "__guid": "b1f2a676-46ac-4ff2-a076-72763112d7f7",
+          "__enabled": true,
+          "Flags": 0,
+          "Acceleration": 400,
+          "AllowAllLinkTypes": true,
+          "AllowDefaultArea": true,
+          "AllowedAreas": [],
+          "AllowedLinkTypes": [],
+          "AutoTraverseLinks": true,
+          "ForbiddenAreas": [],
+          "Height": 72,
+          "MaxSpeed": 0,
+          "OnComponentDestroy": null,
+          "OnComponentDisabled": null,
+          "OnComponentEnabled": null,
+          "OnComponentFixedUpdate": null,
+          "OnComponentStart": null,
+          "OnComponentUpdate": null,
+          "Radius": 12,
+          "Separation": 0.25,
+          "UpdatePosition": false,
+          "UpdateRotation": false
         }
       ],
       "Children": [
@@ -9339,7 +9746,7 @@
           "Children": []
         },
         {
-          "__guid": "7ca5f97d-25ea-429b-a2a5-457092144191",
+          "__guid": "68cdf950-c24f-4282-9ca0-a20a7a7c8c1f",
           "__version": 2,
           "Flags": 0,
           "Name": "Clothing - waistcoat_and_shirt",
@@ -9356,7 +9763,7 @@
           "Components": [
             {
               "__type": "Sandbox.SkinnedModelRenderer",
-              "__guid": "12b592a7-5250-4431-8041-46dc7990804f",
+              "__guid": "48427997-d57b-4ab7-8499-46d7570aaebc",
               "__enabled": true,
               "Flags": 0,
               "Animation": {
@@ -9412,7 +9819,7 @@
           "Children": []
         },
         {
-          "__guid": "11826024-e54b-4f7e-8a1f-515600f0bd57",
+          "__guid": "c571077c-f4a8-4fd9-8cda-ca9f96277513",
           "__version": 2,
           "Flags": 0,
           "Name": "Clothing - trousers.smart",
@@ -9429,7 +9836,7 @@
           "Components": [
             {
               "__type": "Sandbox.SkinnedModelRenderer",
-              "__guid": "3d8be757-8602-4aea-834d-098bf93a70e3",
+              "__guid": "4d8445b6-6972-43bd-ba73-d830fb59505b",
               "__enabled": true,
               "Flags": 0,
               "Animation": {
@@ -9485,7 +9892,7 @@
           "Children": []
         },
         {
-          "__guid": "2f899132-e843-4c98-ae9b-e8b58e2c1b96",
+          "__guid": "b364638e-3320-4786-b153-ea92e18e38e0",
           "__version": 2,
           "Flags": 0,
           "Name": "Clothing - flat_shoes",
@@ -9502,7 +9909,7 @@
           "Components": [
             {
               "__type": "Sandbox.SkinnedModelRenderer",
-              "__guid": "f4115713-6128-4e76-abc9-42456205ee64",
+              "__guid": "a28a13bb-02a2-4984-9975-f0d46b4624c2",
               "__enabled": true,
               "Flags": 0,
               "Animation": {
@@ -9558,7 +9965,7 @@
           "Children": []
         },
         {
-          "__guid": "5e7f33f1-d3df-4520-8227-4c7abc24ee73",
+          "__guid": "c931107e-38f8-4ffd-a598-087f743f11d2",
           "__version": 2,
           "Flags": 0,
           "Name": "Clothing - hair_slicked_back_balding",
@@ -9575,7 +9982,7 @@
           "Components": [
             {
               "__type": "Sandbox.SkinnedModelRenderer",
-              "__guid": "c5153347-bc65-4700-9c65-eacd59cf13cf",
+              "__guid": "8f06fa8a-415b-45c3-ae32-e04dfb0d2fa5",
               "__enabled": true,
               "Flags": 0,
               "Animation": {
@@ -9631,7 +10038,7 @@
           "Children": []
         },
         {
-          "__guid": "e7e5daf3-ef9a-40b9-9e10-e42876ea4957",
+          "__guid": "2711ef7a-9ff6-4a3d-81b7-61a3ed87854b",
           "__version": 2,
           "Flags": 0,
           "Name": "Clothing - moustache",
@@ -9648,7 +10055,7 @@
           "Components": [
             {
               "__type": "Sandbox.SkinnedModelRenderer",
-              "__guid": "5ee53451-a6b3-42ef-9598-b938165ae616",
+              "__guid": "faf8b16a-9981-4651-90cd-1b5000fa00cb",
               "__enabled": true,
               "Flags": 0,
               "Animation": {
@@ -9704,7 +10111,7 @@
           "Children": []
         },
         {
-          "__guid": "ceff386a-28d6-4ccb-b88c-d5573daddbea",
+          "__guid": "df07cee1-1dd6-4ed1-a790-82a70c90e7a4",
           "__version": 2,
           "Flags": 0,
           "Name": "Clothing - modern_watch",
@@ -9721,7 +10128,7 @@
           "Components": [
             {
               "__type": "Sandbox.SkinnedModelRenderer",
-              "__guid": "f575d306-f796-4ee1-b976-fc9570a086cf",
+              "__guid": "54298803-7979-414c-b40d-511ece8daaeb",
               "__enabled": true,
               "Flags": 0,
               "Animation": {
@@ -35186,6 +35593,164 @@
                 }
               ],
               "Children": []
+            },
+            {
+              "__guid": "7153585d-870d-46e5-8c58-215e516b684c",
+              "__version": 2,
+              "Flags": 0,
+              "Name": "Wall Closet West (expandable)",
+              "Position": "-330,-65,60",
+              "Rotation": "0,0,0,1",
+              "Scale": "0.159999996,2.5999999,2.4000001",
+              "Tags": "",
+              "Enabled": true,
+              "NetworkMode": 2,
+              "NetworkFlags": 0,
+              "NetworkOrphaned": 0,
+              "NetworkTransmit": true,
+              "OwnerTransfer": 1,
+              "Components": [
+                {
+                  "__type": "Sandbox.ModelRenderer",
+                  "__guid": "7febe0c1-45df-42d6-8c3a-bed23cd1a49c",
+                  "__enabled": true,
+                  "Flags": 0,
+                  "BodyGroups": 18446744073709551615,
+                  "CreateAttachments": false,
+                  "LightmapOffset": null,
+                  "LodOverride": null,
+                  "MaterialGroup": null,
+                  "MaterialOverride": {
+                    "Id": "eaa543a0-3df1-48b8-9cfd-1a27c5fc3dc7",
+                    "Path": "materials/default.vmat"
+                  },
+                  "Materials": null,
+                  "Model": {
+                    "Id": "8a84e5a0-01f8-0000-f0db-b088f8010000",
+                    "Path": "models/dev/box.vmdl"
+                  },
+                  "OnComponentDestroy": null,
+                  "OnComponentDisabled": null,
+                  "OnComponentEnabled": null,
+                  "OnComponentFixedUpdate": null,
+                  "OnComponentStart": null,
+                  "OnComponentUpdate": null,
+                  "RenderOptions": {
+                    "GameLayer": true,
+                    "OverlayLayer": false,
+                    "BloomLayer": false,
+                    "AfterUILayer": false
+                  },
+                  "RenderType": "On",
+                  "Tint": "0.8,0.79,0.76,1"
+                },
+                {
+                  "__type": "Sandbox.BoxCollider",
+                  "__guid": "1cf04316-bfee-475f-8755-4add644d971c",
+                  "__enabled": true,
+                  "Flags": 0,
+                  "Center": "0,0,0",
+                  "ColliderFlags": 0,
+                  "Elasticity": null,
+                  "Friction": null,
+                  "IsTrigger": false,
+                  "OnComponentDestroy": null,
+                  "OnComponentDisabled": null,
+                  "OnComponentEnabled": null,
+                  "OnComponentFixedUpdate": null,
+                  "OnComponentStart": null,
+                  "OnComponentUpdate": null,
+                  "OnObjectTriggerEnter": null,
+                  "OnObjectTriggerExit": null,
+                  "OnTriggerEnter": null,
+                  "OnTriggerExit": null,
+                  "RollingResistance": null,
+                  "Scale": "50,50,50",
+                  "Static": true,
+                  "Surface": null,
+                  "SurfaceVelocity": "0,0,0"
+                }
+              ],
+              "Children": []
+            },
+            {
+              "__guid": "636850ed-1d10-48c4-9aa5-22d5acb1772f",
+              "__version": 2,
+              "Flags": 0,
+              "Name": "Wall Closet Back (expandable)",
+              "Position": "-265,-130,60",
+              "Rotation": "0,0,0,1",
+              "Scale": "2.75999999,0.159999996,2.4000001",
+              "Tags": "",
+              "Enabled": true,
+              "NetworkMode": 2,
+              "NetworkFlags": 0,
+              "NetworkOrphaned": 0,
+              "NetworkTransmit": true,
+              "OwnerTransfer": 1,
+              "Components": [
+                {
+                  "__type": "Sandbox.ModelRenderer",
+                  "__guid": "caeb617c-2e2e-47b1-9574-b8e46b1ee153",
+                  "__enabled": true,
+                  "Flags": 0,
+                  "BodyGroups": 18446744073709551615,
+                  "CreateAttachments": false,
+                  "LightmapOffset": null,
+                  "LodOverride": null,
+                  "MaterialGroup": null,
+                  "MaterialOverride": {
+                    "Id": "eaa543a0-3df1-48b8-9cfd-1a27c5fc3dc7",
+                    "Path": "materials/default.vmat"
+                  },
+                  "Materials": null,
+                  "Model": {
+                    "Id": "8a84e5a0-01f8-0000-f0db-b088f8010000",
+                    "Path": "models/dev/box.vmdl"
+                  },
+                  "OnComponentDestroy": null,
+                  "OnComponentDisabled": null,
+                  "OnComponentEnabled": null,
+                  "OnComponentFixedUpdate": null,
+                  "OnComponentStart": null,
+                  "OnComponentUpdate": null,
+                  "RenderOptions": {
+                    "GameLayer": true,
+                    "OverlayLayer": false,
+                    "BloomLayer": false,
+                    "AfterUILayer": false
+                  },
+                  "RenderType": "On",
+                  "Tint": "0.8,0.79,0.76,1"
+                },
+                {
+                  "__type": "Sandbox.BoxCollider",
+                  "__guid": "e6b004da-d2aa-4a0f-bf75-64c58cbf51b8",
+                  "__enabled": true,
+                  "Flags": 0,
+                  "Center": "0,0,0",
+                  "ColliderFlags": 0,
+                  "Elasticity": null,
+                  "Friction": null,
+                  "IsTrigger": false,
+                  "OnComponentDestroy": null,
+                  "OnComponentDisabled": null,
+                  "OnComponentEnabled": null,
+                  "OnComponentFixedUpdate": null,
+                  "OnComponentStart": null,
+                  "OnComponentUpdate": null,
+                  "OnObjectTriggerEnter": null,
+                  "OnObjectTriggerExit": null,
+                  "OnTriggerEnter": null,
+                  "OnTriggerExit": null,
+                  "RollingResistance": null,
+                  "Scale": "50,50,50",
+                  "Static": true,
+                  "Surface": null,
+                  "SurfaceVelocity": "0,0,0"
+                }
+              ],
+              "Children": []
             }
           ]
         },
@@ -35369,10 +35934,10 @@
               "__guid": "912ab2b9-3755-441c-aab2-0fa6cd176c58",
               "__version": 2,
               "Flags": 0,
-              "Name": "Floor Intern Office",
-              "Position": "-350,-252,0.150000006",
+              "Name": "Floor Intern Closet",
+              "Position": "-265,-65,0.150000006",
               "Rotation": "0,0,0,1",
-              "Scale": "5.84000015,9.92000008,0.00400000019",
+              "Scale": "2.44000006,2.44000006,0.00400000019",
               "Tags": "",
               "Enabled": true,
               "NetworkMode": 2,
@@ -35490,6 +36055,85 @@
                 {
                   "__type": "Sandbox.BoxCollider",
                   "__guid": "bea29ed4-3348-4a1c-bcc0-1263bb515f85",
+                  "__enabled": true,
+                  "Flags": 0,
+                  "Center": "0,0,0",
+                  "ColliderFlags": 0,
+                  "Elasticity": null,
+                  "Friction": null,
+                  "IsTrigger": false,
+                  "OnComponentDestroy": null,
+                  "OnComponentDisabled": null,
+                  "OnComponentEnabled": null,
+                  "OnComponentFixedUpdate": null,
+                  "OnComponentStart": null,
+                  "OnComponentUpdate": null,
+                  "OnObjectTriggerEnter": null,
+                  "OnObjectTriggerExit": null,
+                  "OnTriggerEnter": null,
+                  "OnTriggerExit": null,
+                  "RollingResistance": null,
+                  "Scale": "50,50,50",
+                  "Static": true,
+                  "Surface": null,
+                  "SurfaceVelocity": "0,0,0"
+                }
+              ],
+              "Children": []
+            },
+            {
+              "__guid": "c634731f-8c85-4410-8d0d-2c920ed55c12",
+              "__version": 2,
+              "Flags": 0,
+              "Name": "Intern Closet Desk",
+              "Position": "-265,-110,15",
+              "Rotation": "0,0,0,1",
+              "Scale": "1,0.479999989,0.600000024",
+              "Tags": "",
+              "Enabled": true,
+              "NetworkMode": 2,
+              "NetworkFlags": 0,
+              "NetworkOrphaned": 0,
+              "NetworkTransmit": true,
+              "OwnerTransfer": 1,
+              "Components": [
+                {
+                  "__type": "Sandbox.ModelRenderer",
+                  "__guid": "82457ab3-69b9-4ee5-aed8-e27f7150d67b",
+                  "__enabled": true,
+                  "Flags": 0,
+                  "BodyGroups": 18446744073709551615,
+                  "CreateAttachments": false,
+                  "LightmapOffset": null,
+                  "LodOverride": null,
+                  "MaterialGroup": null,
+                  "MaterialOverride": {
+                    "Id": "eaa543a0-3df1-48b8-9cfd-1a27c5fc3dc7",
+                    "Path": "materials/default.vmat"
+                  },
+                  "Materials": null,
+                  "Model": {
+                    "Id": "8a84e5a0-01f8-0000-f0db-b088f8010000",
+                    "Path": "models/dev/box.vmdl"
+                  },
+                  "OnComponentDestroy": null,
+                  "OnComponentDisabled": null,
+                  "OnComponentEnabled": null,
+                  "OnComponentFixedUpdate": null,
+                  "OnComponentStart": null,
+                  "OnComponentUpdate": null,
+                  "RenderOptions": {
+                    "GameLayer": true,
+                    "OverlayLayer": false,
+                    "BloomLayer": false,
+                    "AfterUILayer": false
+                  },
+                  "RenderType": "On",
+                  "Tint": "0.54,0.44,0.32,1"
+                },
+                {
+                  "__type": "Sandbox.BoxCollider",
+                  "__guid": "c4ced81f-6707-472a-8e6f-1cae1159b71c",
                   "__enabled": true,
                   "Flags": 0,
                   "Center": "0,0,0",
@@ -35648,8 +36292,8 @@
               "__version": 2,
               "Flags": 0,
               "Name": "Intern Office Desk Spot",
-              "Position": "-350,-430,0",
-              "Rotation": "0,0,0,1",
+              "Position": "-265,-80,0",
+              "Rotation": "0,0,-0.707106769,0.707106769",
               "Scale": "1,1,1",
               "Tags": "",
               "Enabled": true,
@@ -35666,7 +36310,7 @@
               "__version": 2,
               "Flags": 0,
               "Name": "Intern Office Upgrade Slot 1",
-              "Position": "-460,-320,0",
+              "Position": "-310,-30,0",
               "Rotation": "0,0,0,1",
               "Scale": "1,1,1",
               "Tags": "",
@@ -35683,8 +36327,8 @@
               "__guid": "69a58af1-c8c3-4f6c-bd81-ea91d08754c0",
               "__version": 2,
               "Flags": 0,
-              "Name": "Intern Office Upgrade Slot 2",
-              "Position": "-460,-160,0",
+              "Name": "Intern Office Expansion 1",
+              "Position": "-420,-65,0",
               "Rotation": "0,0,0,1",
               "Scale": "1,1,1",
               "Tags": "",
@@ -35701,8 +36345,8 @@
               "__guid": "99e4dd64-ecf4-424d-b22c-60a28e536e73",
               "__version": 2,
               "Flags": 0,
-              "Name": "Intern Office Upgrade Slot 3",
-              "Position": "-260,-460,0",
+              "Name": "Intern Office Expansion 2",
+              "Position": "-350,-320,0",
               "Rotation": "0,0,0,1",
               "Scale": "1,1,1",
               "Tags": "",
@@ -35734,8 +36378,735 @@
               "Children": []
             }
           ]
+        },
+        {
+          "__guid": "1dd5ecbe-57a7-4fd6-a3e9-8035c9f8abc2",
+          "__version": 2,
+          "Flags": 0,
+          "Name": "Intern Office Expansion Area (sealed, x -500..-200, y -504..0)",
+          "Position": "-350,-252,0",
+          "Rotation": "0,0,0,1",
+          "Scale": "1,1,1",
+          "Tags": "",
+          "Enabled": true,
+          "NetworkMode": 2,
+          "NetworkFlags": 0,
+          "NetworkOrphaned": 0,
+          "NetworkTransmit": true,
+          "OwnerTransfer": 1,
+          "Components": [],
+          "Children": []
         }
       ]
+    },
+    {
+      "__guid": "d77d7396-a51f-4459-bf4a-c9598d9d96d1",
+      "__version": 2,
+      "__Prefab": {
+        "Id": "bb0b5bc4-ee48-4a1d-b9bd-9ee53ea439a3",
+        "Path": "prefabs/cup.prefab"
+      },
+      "__PrefabInstancePatch": {
+        "AddedObjects": [
+          {
+            "Id": {
+              "Type": "Component",
+              "IdValue": "80cf547b-e33e-4633-b01c-8e3cc687dbf8"
+            },
+            "Parent": {
+              "Type": "GameObject",
+              "IdValue": "2f31945b-c74c-43d0-8c74-6386307d2a54"
+            },
+            "PreviousElement": {
+              "Type": "Component",
+              "IdValue": "0666a278-4816-4108-b8f0-5e56e2074657"
+            },
+            "ContainerProperty": "Components",
+            "IsContainerArray": true,
+            "Data": {
+              "__type": "Highlighter",
+              "__guid": "80cf547b-e33e-4633-b01c-8e3cc687dbf8",
+              "__enabled": true,
+              "Flags": 0,
+              "OnComponentDestroy": null,
+              "OnComponentDisabled": null,
+              "OnComponentEnabled": null,
+              "OnComponentFixedUpdate": null,
+              "OnComponentStart": null,
+              "OnComponentUpdate": null
+            }
+          }
+        ],
+        "RemovedObjects": [],
+        "PropertyOverrides": [
+          {
+            "Target": {
+              "Type": "GameObject",
+              "IdValue": "2f31945b-c74c-43d0-8c74-6386307d2a54"
+            },
+            "Property": "Position",
+            "Value": "869.002136,-250.456543,36"
+          },
+          {
+            "Target": {
+              "Type": "Component",
+              "IdValue": "08daed92-de0f-49f4-b5e7-396f2c65f9aa"
+            },
+            "Property": "Lid",
+            "Value": {
+              "_type": "gameobject",
+              "go": "477c77b4-1834-42bc-b074-f53b5ff9fc7e"
+            }
+          },
+          {
+            "Target": {
+              "Type": "Component",
+              "IdValue": "08daed92-de0f-49f4-b5e7-396f2c65f9aa"
+            },
+            "Property": "Liquid",
+            "Value": {
+              "_type": "gameobject",
+              "go": "b9fb65c6-a123-47dc-85df-8d03aae4aa9d"
+            }
+          },
+          {
+            "Target": {
+              "Type": "GameObject",
+              "IdValue": "b9fb65c6-a123-47dc-85df-8d03aae4aa9d"
+            },
+            "Property": "Position",
+            "Value": "0,0,1.74354637"
+          },
+          {
+            "Target": {
+              "Type": "GameObject",
+              "IdValue": "b9fb65c6-a123-47dc-85df-8d03aae4aa9d"
+            },
+            "Property": "Scale",
+            "Value": "0.064000003,0.064000003,0.0537418574"
+          },
+          {
+            "Target": {
+              "Type": "GameObject",
+              "IdValue": "b9fb65c6-a123-47dc-85df-8d03aae4aa9d"
+            },
+            "Property": "Enabled",
+            "Value": true
+          }
+        ],
+        "MovedObjects": []
+      },
+      "__PrefabIdToInstanceId": {
+        "2f31945b-c74c-43d0-8c74-6386307d2a54": "d77d7396-a51f-4459-bf4a-c9598d9d96d1",
+        "9f73af7b-11a0-4e51-bd4e-86c239c6ce9a": "385bb789-0b77-4ead-a2b0-ab1f5b0aebb7",
+        "881870f4-951b-4d48-b79b-f14695a0de81": "6e10656a-2e81-439d-a97b-44d1c1151dda",
+        "a8803370-94b8-4f3c-ac54-4a4b10e92b9b": "33aeb2b3-da61-4390-ac4f-16ac02ab8962",
+        "d7e3f734-4e2f-4961-8cb6-2608017ba1b3": "ba635211-5a4c-43e6-af22-fd96a890fb76",
+        "d130f770-a5eb-481f-a970-97a36e09cefc": "6835c5e7-e8f6-4e16-b397-28d297dcbced",
+        "b9fb65c6-a123-47dc-85df-8d03aae4aa9d": "2207d880-359d-412c-a965-8ad3363a2515",
+        "477c77b4-1834-42bc-b074-f53b5ff9fc7e": "7c1e92d0-e154-4c76-a056-d57c1121713d",
+        "c409879f-a181-49ab-a186-72f9a9d7abe1": "ef2c19c2-8512-4feb-af5c-266f75f4031e",
+        "08daed92-de0f-49f4-b5e7-396f2c65f9aa": "d648ca9a-eb92-46ae-ae1c-a485d640c536",
+        "0666a278-4816-4108-b8f0-5e56e2074657": "8a757ffd-72f0-4585-a127-fd7fd49f76dc",
+        "6fe51414-1308-4df5-abdc-25e20e5e2baf": "0e052339-b067-4285-9c35-31e29dce58c6",
+        "dcde50fe-f4ec-4176-982a-35beb88c3a51": "d2663dfa-b492-455c-8009-758f76bbafde",
+        "f7f5f1c2-1ccc-4463-acbe-167fa586640e": "0bda592a-0a02-478a-9c3d-8263b6ed08b7",
+        "c4485736-53d7-477a-ba4d-9aeb24d0dba9": "02538cb6-7c50-4a09-a7e3-603ac2ff930d",
+        "285e3057-22af-41de-bdf0-c76f2ece78fc": "208a2ad7-0f33-41b8-9619-f8a2e889e608",
+        "91e4e6f3-328e-4414-81fd-11888313b9ee": "d204697d-bf9d-459c-85ea-a614b51aeb7a",
+        "f4124ffd-d2fd-452c-9630-1d33f109c0e9": "cec979b1-e02c-4ef6-89bf-94d6987bd2c9"
+      }
+    },
+    {
+      "__guid": "f83f94fe-351d-484b-8b6f-f0c5799f17d4",
+      "__version": 2,
+      "__Prefab": {
+        "Id": "90a90d21-e38d-41cc-8330-48ac24393713",
+        "Path": "prefabs/parcel.prefab"
+      },
+      "__PrefabInstancePatch": {
+        "AddedObjects": [],
+        "RemovedObjects": [],
+        "PropertyOverrides": [
+          {
+            "Target": {
+              "Type": "GameObject",
+              "IdValue": "1694410a-2595-4bb1-88eb-743350667f7b"
+            },
+            "Property": "Name",
+            "Value": "Parcel E2"
+          },
+          {
+            "Target": {
+              "Type": "GameObject",
+              "IdValue": "1694410a-2595-4bb1-88eb-743350667f7b"
+            },
+            "Property": "Position",
+            "Value": "200,-1103.53174,8"
+          },
+          {
+            "Target": {
+              "Type": "GameObject",
+              "IdValue": "1694410a-2595-4bb1-88eb-743350667f7b"
+            },
+            "Property": "Rotation",
+            "Value": "0,0,0.0226813629,0.999742746"
+          },
+          {
+            "Target": {
+              "Type": "Component",
+              "IdValue": "0401f630-9790-4803-acac-07bd0c653de7"
+            },
+            "Property": "Tint",
+            "Value": "0.98,0.55,0.15,1"
+          },
+          {
+            "Target": {
+              "Type": "Component",
+              "IdValue": "1419b890-e581-46d1-b242-e426e24403f1"
+            },
+            "Property": "TextScope",
+            "Value": {
+              "Text": "E2",
+              "TextColor": "0.1,0.1,0.12,1",
+              "FontName": "Poppins",
+              "FontSize": 64,
+              "FontWeight": 800,
+              "FontItalic": false,
+              "FontVariantNumeric": "Normal",
+              "LineHeight": 1,
+              "LetterSpacing": 0,
+              "WordSpacing": 0,
+              "FilterMode": "Bilinear",
+              "FontSmooth": "Auto",
+              "Outline": {
+                "Enabled": false,
+                "Size": 4,
+                "Color": "0,0,1,1"
+              },
+              "Shadow": {
+                "Enabled": false,
+                "Size": 4,
+                "Color": "0,0,0,1",
+                "Offset": "4,4"
+              },
+              "OutlineUnder": {
+                "Enabled": false,
+                "Size": 4,
+                "Color": "0,1,0,1"
+              },
+              "ShadowUnder": {
+                "Enabled": false,
+                "Size": 4,
+                "Color": "0,0,0,1",
+                "Offset": "4,4"
+              }
+            }
+          },
+          {
+            "Target": {
+              "Type": "Component",
+              "IdValue": "7998857f-cbda-4a18-8139-4be31cdef877"
+            },
+            "Property": "TextScope",
+            "Value": {
+              "Text": "E2",
+              "TextColor": "0.1,0.1,0.12,1",
+              "FontName": "Poppins",
+              "FontSize": 64,
+              "FontWeight": 800,
+              "FontItalic": false,
+              "FontVariantNumeric": "Normal",
+              "LineHeight": 1,
+              "LetterSpacing": 0,
+              "WordSpacing": 0,
+              "FilterMode": "Bilinear",
+              "FontSmooth": "Auto",
+              "Outline": {
+                "Enabled": false,
+                "Size": 4,
+                "Color": "0,0,1,1"
+              },
+              "Shadow": {
+                "Enabled": false,
+                "Size": 4,
+                "Color": "0,0,0,1",
+                "Offset": "4,4"
+              },
+              "OutlineUnder": {
+                "Enabled": false,
+                "Size": 4,
+                "Color": "0,1,0,1"
+              },
+              "ShadowUnder": {
+                "Enabled": false,
+                "Size": 4,
+                "Color": "0,0,0,1",
+                "Offset": "4,4"
+              }
+            }
+          },
+          {
+            "Target": {
+              "Type": "Component",
+              "IdValue": "9885e415-1b46-4423-87ef-5b482d3b59e4"
+            },
+            "Property": "TextScope",
+            "Value": {
+              "Text": "E2",
+              "TextColor": "0.1,0.1,0.12,1",
+              "FontName": "Poppins",
+              "FontSize": 64,
+              "FontWeight": 800,
+              "FontItalic": false,
+              "FontVariantNumeric": "Normal",
+              "LineHeight": 1,
+              "LetterSpacing": 0,
+              "WordSpacing": 0,
+              "FilterMode": "Bilinear",
+              "FontSmooth": "Auto",
+              "Outline": {
+                "Enabled": false,
+                "Size": 4,
+                "Color": "0,0,1,1"
+              },
+              "Shadow": {
+                "Enabled": false,
+                "Size": 4,
+                "Color": "0,0,0,1",
+                "Offset": "4,4"
+              },
+              "OutlineUnder": {
+                "Enabled": false,
+                "Size": 4,
+                "Color": "0,1,0,1"
+              },
+              "ShadowUnder": {
+                "Enabled": false,
+                "Size": 4,
+                "Color": "0,0,0,1",
+                "Offset": "4,4"
+              }
+            }
+          }
+        ],
+        "MovedObjects": []
+      },
+      "__PrefabIdToInstanceId": {
+        "1694410a-2595-4bb1-88eb-743350667f7b": "f83f94fe-351d-484b-8b6f-f0c5799f17d4",
+        "c12a82bb-fb63-46a1-b39a-c7ad4b578f47": "36f5de73-dc65-4908-8acc-2fc0063c083b",
+        "c676d9cf-6a8f-4c2e-a06c-dddb4caeb3cf": "9a25a209-f338-4058-a389-38482987182f",
+        "cbce81ab-1c86-4157-9cc0-6ba55b0023e1": "9ba81b42-db48-4512-ac08-c4e0473371a1",
+        "d780f381-9347-4b4b-8026-316c525527b7": "2ab2b288-27ed-4cb6-a6e8-daa0dd825ea3",
+        "9142aa6e-eaf9-4bab-bba7-462f144cf35d": "e4a732a6-a2c6-48cb-be43-15b7fa36f93b",
+        "c7965ab4-459e-4475-a2f8-2bb4feb03241": "b85c213a-6ff3-4045-a535-c73973907e71",
+        "ae57f82b-e79d-4fe1-8048-66924e825f48": "ce91d5ac-ac38-4b34-869d-1bdcd7c2b828",
+        "3b01c6b2-746f-4b3a-9c36-8ac25d08bfc2": "05a7b65f-1b5f-4dfd-a74b-ae06fac00889",
+        "322ae3f4-3930-480f-a499-b8aad3935cab": "fe427319-1928-485f-942c-7cad0ae7d2fd",
+        "25f054fe-4720-487f-8001-19192757dd7d": "74ebc473-1eb9-4150-a359-9da18ceb5854",
+        "0fcc5608-73ea-47ef-bff2-7e8c838a9125": "8d303080-5b1d-4376-a733-d0c9aaa08b1b",
+        "0401f630-9790-4803-acac-07bd0c653de7": "652cd5dd-e909-4303-b6f3-943dfd662f32",
+        "f1382ce4-a85e-418f-a841-7c98af19b7cc": "b0ecfdde-005a-455b-a4a5-fed8fcf3ffbd",
+        "59a13a64-8aa4-40d6-8471-ac89022b0d79": "8d81d083-f450-4384-b4ee-a19bc6a92f80",
+        "5cd216bb-3500-4b94-8ecf-c05e91bbf499": "01bd3016-7a10-494f-b77f-7a7744cb3154",
+        "1419b890-e581-46d1-b242-e426e24403f1": "6a04768c-0ebe-4d89-af65-69e1e0044d31",
+        "7998857f-cbda-4a18-8139-4be31cdef877": "7c9a9f32-1a29-48c6-ac3d-0b616b503143",
+        "9885e415-1b46-4423-87ef-5b482d3b59e4": "104c94d8-a1b8-4055-8e09-7bb0a1604aed"
+      }
+    },
+    {
+      "__guid": "83363b7f-9793-481a-bfd9-f68b216fbc77",
+      "__version": 2,
+      "__Prefab": {
+        "Id": "90a90d21-e38d-41cc-8330-48ac24393713",
+        "Path": "prefabs/parcel.prefab"
+      },
+      "__PrefabInstancePatch": {
+        "AddedObjects": [],
+        "RemovedObjects": [],
+        "PropertyOverrides": [
+          {
+            "Target": {
+              "Type": "GameObject",
+              "IdValue": "1694410a-2595-4bb1-88eb-743350667f7b"
+            },
+            "Property": "Name",
+            "Value": "Parcel E4"
+          },
+          {
+            "Target": {
+              "Type": "GameObject",
+              "IdValue": "1694410a-2595-4bb1-88eb-743350667f7b"
+            },
+            "Property": "Position",
+            "Value": "219,-1103.53174,8"
+          },
+          {
+            "Target": {
+              "Type": "GameObject",
+              "IdValue": "1694410a-2595-4bb1-88eb-743350667f7b"
+            },
+            "Property": "Rotation",
+            "Value": "0,0,-0.0380042642,0.999277592"
+          },
+          {
+            "Target": {
+              "Type": "Component",
+              "IdValue": "0401f630-9790-4803-acac-07bd0c653de7"
+            },
+            "Property": "Tint",
+            "Value": "0.98,0.55,0.15,1"
+          },
+          {
+            "Target": {
+              "Type": "Component",
+              "IdValue": "1419b890-e581-46d1-b242-e426e24403f1"
+            },
+            "Property": "TextScope",
+            "Value": {
+              "Text": "E4",
+              "TextColor": "0.1,0.1,0.12,1",
+              "FontName": "Poppins",
+              "FontSize": 64,
+              "FontWeight": 800,
+              "FontItalic": false,
+              "FontVariantNumeric": "Normal",
+              "LineHeight": 1,
+              "LetterSpacing": 0,
+              "WordSpacing": 0,
+              "FilterMode": "Bilinear",
+              "FontSmooth": "Auto",
+              "Outline": {
+                "Enabled": false,
+                "Size": 4,
+                "Color": "0,0,1,1"
+              },
+              "Shadow": {
+                "Enabled": false,
+                "Size": 4,
+                "Color": "0,0,0,1",
+                "Offset": "4,4"
+              },
+              "OutlineUnder": {
+                "Enabled": false,
+                "Size": 4,
+                "Color": "0,1,0,1"
+              },
+              "ShadowUnder": {
+                "Enabled": false,
+                "Size": 4,
+                "Color": "0,0,0,1",
+                "Offset": "4,4"
+              }
+            }
+          },
+          {
+            "Target": {
+              "Type": "Component",
+              "IdValue": "7998857f-cbda-4a18-8139-4be31cdef877"
+            },
+            "Property": "TextScope",
+            "Value": {
+              "Text": "E4",
+              "TextColor": "0.1,0.1,0.12,1",
+              "FontName": "Poppins",
+              "FontSize": 64,
+              "FontWeight": 800,
+              "FontItalic": false,
+              "FontVariantNumeric": "Normal",
+              "LineHeight": 1,
+              "LetterSpacing": 0,
+              "WordSpacing": 0,
+              "FilterMode": "Bilinear",
+              "FontSmooth": "Auto",
+              "Outline": {
+                "Enabled": false,
+                "Size": 4,
+                "Color": "0,0,1,1"
+              },
+              "Shadow": {
+                "Enabled": false,
+                "Size": 4,
+                "Color": "0,0,0,1",
+                "Offset": "4,4"
+              },
+              "OutlineUnder": {
+                "Enabled": false,
+                "Size": 4,
+                "Color": "0,1,0,1"
+              },
+              "ShadowUnder": {
+                "Enabled": false,
+                "Size": 4,
+                "Color": "0,0,0,1",
+                "Offset": "4,4"
+              }
+            }
+          },
+          {
+            "Target": {
+              "Type": "Component",
+              "IdValue": "9885e415-1b46-4423-87ef-5b482d3b59e4"
+            },
+            "Property": "TextScope",
+            "Value": {
+              "Text": "E4",
+              "TextColor": "0.1,0.1,0.12,1",
+              "FontName": "Poppins",
+              "FontSize": 64,
+              "FontWeight": 800,
+              "FontItalic": false,
+              "FontVariantNumeric": "Normal",
+              "LineHeight": 1,
+              "LetterSpacing": 0,
+              "WordSpacing": 0,
+              "FilterMode": "Bilinear",
+              "FontSmooth": "Auto",
+              "Outline": {
+                "Enabled": false,
+                "Size": 4,
+                "Color": "0,0,1,1"
+              },
+              "Shadow": {
+                "Enabled": false,
+                "Size": 4,
+                "Color": "0,0,0,1",
+                "Offset": "4,4"
+              },
+              "OutlineUnder": {
+                "Enabled": false,
+                "Size": 4,
+                "Color": "0,1,0,1"
+              },
+              "ShadowUnder": {
+                "Enabled": false,
+                "Size": 4,
+                "Color": "0,0,0,1",
+                "Offset": "4,4"
+              }
+            }
+          }
+        ],
+        "MovedObjects": []
+      },
+      "__PrefabIdToInstanceId": {
+        "1694410a-2595-4bb1-88eb-743350667f7b": "83363b7f-9793-481a-bfd9-f68b216fbc77",
+        "c12a82bb-fb63-46a1-b39a-c7ad4b578f47": "fb689674-8f37-4787-b725-3f0a875dcebe",
+        "c676d9cf-6a8f-4c2e-a06c-dddb4caeb3cf": "d709406f-aa93-4543-82c4-42186557e84c",
+        "cbce81ab-1c86-4157-9cc0-6ba55b0023e1": "e5a38820-1b0b-457a-a80a-a3056db5d375",
+        "d780f381-9347-4b4b-8026-316c525527b7": "c0f5b45e-23fc-4e5f-9dc8-cae37ba07db1",
+        "9142aa6e-eaf9-4bab-bba7-462f144cf35d": "55357050-fdb0-4496-876b-9ec1347b6fde",
+        "c7965ab4-459e-4475-a2f8-2bb4feb03241": "496a24a0-5617-4838-af09-e4003e291e1b",
+        "ae57f82b-e79d-4fe1-8048-66924e825f48": "7452cb55-fd04-4dd9-8dbd-3ef93bedd74c",
+        "3b01c6b2-746f-4b3a-9c36-8ac25d08bfc2": "305b76ef-4360-4f1e-a731-842fc8a3437a",
+        "322ae3f4-3930-480f-a499-b8aad3935cab": "2070d6ed-ee36-4f9a-aef8-b7f9d71a5328",
+        "25f054fe-4720-487f-8001-19192757dd7d": "742b3689-a26c-45f3-85d8-6ea92a3c3376",
+        "0fcc5608-73ea-47ef-bff2-7e8c838a9125": "7ac18ca0-c316-4263-8f82-0d6418a1587c",
+        "0401f630-9790-4803-acac-07bd0c653de7": "32c9caf3-e98b-48bd-9c22-c79c9575eca8",
+        "f1382ce4-a85e-418f-a841-7c98af19b7cc": "620dded7-c8fe-4234-837e-9e36931f7ae5",
+        "59a13a64-8aa4-40d6-8471-ac89022b0d79": "c6202093-946e-4ade-8f93-1cb0f7124ef0",
+        "5cd216bb-3500-4b94-8ecf-c05e91bbf499": "a22b3a34-bd1d-45b6-8c37-5b14041a8a56",
+        "1419b890-e581-46d1-b242-e426e24403f1": "d6a1d5ef-63c9-404c-937c-11c598c15f79",
+        "7998857f-cbda-4a18-8139-4be31cdef877": "213b3d01-5372-42df-802a-68b81327c0c5",
+        "9885e415-1b46-4423-87ef-5b482d3b59e4": "ca588fb3-e2c5-44e9-b383-9cca263b2bff"
+      }
+    },
+    {
+      "__guid": "cb072557-8ef4-4785-ab48-596a0d527425",
+      "__version": 2,
+      "__Prefab": {
+        "Id": "90a90d21-e38d-41cc-8330-48ac24393713",
+        "Path": "prefabs/parcel.prefab"
+      },
+      "__PrefabInstancePatch": {
+        "AddedObjects": [],
+        "RemovedObjects": [],
+        "PropertyOverrides": [
+          {
+            "Target": {
+              "Type": "GameObject",
+              "IdValue": "1694410a-2595-4bb1-88eb-743350667f7b"
+            },
+            "Property": "Name",
+            "Value": "Parcel D"
+          },
+          {
+            "Target": {
+              "Type": "GameObject",
+              "IdValue": "1694410a-2595-4bb1-88eb-743350667f7b"
+            },
+            "Property": "Position",
+            "Value": "181,-1103.53174,8"
+          },
+          {
+            "Target": {
+              "Type": "GameObject",
+              "IdValue": "1694410a-2595-4bb1-88eb-743350667f7b"
+            },
+            "Property": "Rotation",
+            "Value": "0,0,-0.0566571429,0.998393714"
+          },
+          {
+            "Target": {
+              "Type": "Component",
+              "IdValue": "0401f630-9790-4803-acac-07bd0c653de7"
+            },
+            "Property": "Tint",
+            "Value": "0.25,0.68,0.35,1"
+          },
+          {
+            "Target": {
+              "Type": "Component",
+              "IdValue": "1419b890-e581-46d1-b242-e426e24403f1"
+            },
+            "Property": "TextScope",
+            "Value": {
+              "Text": "D",
+              "TextColor": "0.1,0.1,0.12,1",
+              "FontName": "Poppins",
+              "FontSize": 64,
+              "FontWeight": 800,
+              "FontItalic": false,
+              "FontVariantNumeric": "Normal",
+              "LineHeight": 1,
+              "LetterSpacing": 0,
+              "WordSpacing": 0,
+              "FilterMode": "Bilinear",
+              "FontSmooth": "Auto",
+              "Outline": {
+                "Enabled": false,
+                "Size": 4,
+                "Color": "0,0,1,1"
+              },
+              "Shadow": {
+                "Enabled": false,
+                "Size": 4,
+                "Color": "0,0,0,1",
+                "Offset": "4,4"
+              },
+              "OutlineUnder": {
+                "Enabled": false,
+                "Size": 4,
+                "Color": "0,1,0,1"
+              },
+              "ShadowUnder": {
+                "Enabled": false,
+                "Size": 4,
+                "Color": "0,0,0,1",
+                "Offset": "4,4"
+              }
+            }
+          },
+          {
+            "Target": {
+              "Type": "Component",
+              "IdValue": "7998857f-cbda-4a18-8139-4be31cdef877"
+            },
+            "Property": "TextScope",
+            "Value": {
+              "Text": "D",
+              "TextColor": "0.1,0.1,0.12,1",
+              "FontName": "Poppins",
+              "FontSize": 64,
+              "FontWeight": 800,
+              "FontItalic": false,
+              "FontVariantNumeric": "Normal",
+              "LineHeight": 1,
+              "LetterSpacing": 0,
+              "WordSpacing": 0,
+              "FilterMode": "Bilinear",
+              "FontSmooth": "Auto",
+              "Outline": {
+                "Enabled": false,
+                "Size": 4,
+                "Color": "0,0,1,1"
+              },
+              "Shadow": {
+                "Enabled": false,
+                "Size": 4,
+                "Color": "0,0,0,1",
+                "Offset": "4,4"
+              },
+              "OutlineUnder": {
+                "Enabled": false,
+                "Size": 4,
+                "Color": "0,1,0,1"
+              },
+              "ShadowUnder": {
+                "Enabled": false,
+                "Size": 4,
+                "Color": "0,0,0,1",
+                "Offset": "4,4"
+              }
+            }
+          },
+          {
+            "Target": {
+              "Type": "Component",
+              "IdValue": "9885e415-1b46-4423-87ef-5b482d3b59e4"
+            },
+            "Property": "TextScope",
+            "Value": {
+              "Text": "D",
+              "TextColor": "0.1,0.1,0.12,1",
+              "FontName": "Poppins",
+              "FontSize": 64,
+              "FontWeight": 800,
+              "FontItalic": false,
+              "FontVariantNumeric": "Normal",
+              "LineHeight": 1,
+              "LetterSpacing": 0,
+              "WordSpacing": 0,
+              "FilterMode": "Bilinear",
+              "FontSmooth": "Auto",
+              "Outline": {
+                "Enabled": false,
+                "Size": 4,
+                "Color": "0,0,1,1"
+              },
+              "Shadow": {
+                "Enabled": false,
+                "Size": 4,
+                "Color": "0,0,0,1",
+                "Offset": "4,4"
+              },
+              "OutlineUnder": {
+                "Enabled": false,
+                "Size": 4,
+                "Color": "0,1,0,1"
+              },
+              "ShadowUnder": {
+                "Enabled": false,
+                "Size": 4,
+                "Color": "0,0,0,1",
+                "Offset": "4,4"
+              }
+            }
+          }
+        ],
+        "MovedObjects": []
+      },
+      "__PrefabIdToInstanceId": {
+        "1694410a-2595-4bb1-88eb-743350667f7b": "cb072557-8ef4-4785-ab48-596a0d527425",
+        "c12a82bb-fb63-46a1-b39a-c7ad4b578f47": "e58c674d-bf87-4d34-badd-fb5e4ff7bd3f",
+        "c676d9cf-6a8f-4c2e-a06c-dddb4caeb3cf": "574dd410-1afc-4e6e-b753-180460355ef9",
+        "cbce81ab-1c86-4157-9cc0-6ba55b0023e1": "8b02f2c8-d2fd-439d-b9b2-495b177b9e79",
+        "d780f381-9347-4b4b-8026-316c525527b7": "3be33b89-e53b-4dea-92f6-2ee142636b80",
+        "9142aa6e-eaf9-4bab-bba7-462f144cf35d": "882771bf-f543-48a6-87fa-266da9139c0d",
+        "c7965ab4-459e-4475-a2f8-2bb4feb03241": "0e5887d9-ad4d-468e-b6c2-fdde3114d362",
+        "ae57f82b-e79d-4fe1-8048-66924e825f48": "63a2f6f8-5cb8-4edc-a0b7-a6de572dafe5",
+        "3b01c6b2-746f-4b3a-9c36-8ac25d08bfc2": "4afd7446-4f40-4f27-a491-07f3c3d1f0a6",
+        "322ae3f4-3930-480f-a499-b8aad3935cab": "baa85a86-3999-40a0-83fe-3b3a44ef9994",
+        "25f054fe-4720-487f-8001-19192757dd7d": "df02fa0a-efa7-4550-9727-d2585ba0792d",
+        "0fcc5608-73ea-47ef-bff2-7e8c838a9125": "71756092-c0f4-4105-b021-0298b0a56b8a",
+        "0401f630-9790-4803-acac-07bd0c653de7": "906ffc0a-6e71-4c54-a00e-4f3c2284536e",
+        "f1382ce4-a85e-418f-a841-7c98af19b7cc": "c69fbcb9-2ad2-4ac8-ba6b-af290af4f442",
+        "59a13a64-8aa4-40d6-8471-ac89022b0d79": "5b83b851-f774-461c-b460-30724c9e865b",
+        "5cd216bb-3500-4b94-8ecf-c05e91bbf499": "5c48ade5-dd6f-4655-b30f-24ee199a00db",
+        "1419b890-e581-46d1-b242-e426e24403f1": "6aca3048-b09f-4f1d-b940-1b63a7bfae1a",
+        "7998857f-cbda-4a18-8139-4be31cdef877": "2db681bb-a149-494c-940a-9f7373d8815c",
+        "9885e415-1b46-4423-87ef-5b482d3b59e4": "4e09360b-39ac-41be-9bf8-5633f1d51891"
+      }
     }
   ],
   "SceneProperties": {
