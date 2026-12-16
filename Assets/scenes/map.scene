@@ -1213,7 +1213,7 @@
         {
           "__type": "Sandbox.ModelRenderer",
           "__guid": "5569e322-25ad-4587-bfa0-4813834fd3af",
-          "__enabled": true,
+          "__enabled": false,
           "Flags": 0,
           "BodyGroups": 18446744073709551615,
           "CreateAttachments": false,
@@ -3266,7 +3266,7 @@
             {
               "__type": "Sandbox.ModelRenderer",
               "__guid": "3f5df64b-eba5-4071-b0cc-cf7f8fa4614a",
-              "__enabled": true,
+              "__enabled": false,
               "Flags": 0,
               "BodyGroups": 18446744073709551615,
               "CreateAttachments": false,
@@ -3501,6 +3501,56 @@
           "NetworkTransmit": true,
           "OwnerTransfer": 1,
           "Components": [],
+          "Children": []
+        },
+        {
+          "__guid": "62e71a23-2007-4d97-a737-dc96717c2efd",
+          "__version": 2,
+          "Flags": 0,
+          "Name": "Desk Model",
+          "Position": "0,0,0",
+          "Rotation": "0,0,0.707106769,0.707106769",
+          "Scale": "0.75,0.789473712,0.9375",
+          "Tags": "",
+          "Enabled": true,
+          "NetworkMode": 2,
+          "NetworkFlags": 0,
+          "NetworkOrphaned": 0,
+          "NetworkTransmit": true,
+          "OwnerTransfer": 1,
+          "Components": [
+            {
+              "__type": "Sandbox.ModelRenderer",
+              "__guid": "4bb7240b-f73b-4e97-80ea-1aa208c56799",
+              "__enabled": true,
+              "Flags": 0,
+              "BodyGroups": 18446744073709551615,
+              "CreateAttachments": false,
+              "LightmapOffset": null,
+              "LodOverride": null,
+              "MaterialGroup": null,
+              "MaterialOverride": null,
+              "Materials": null,
+              "Model": {
+                "Id": "020800b4-0000-0000-90e8-960efc000000",
+                "Path": "models/sbox_props/office_desk/office_desk.vmdl"
+              },
+              "OnComponentDestroy": null,
+              "OnComponentDisabled": null,
+              "OnComponentEnabled": null,
+              "OnComponentFixedUpdate": null,
+              "OnComponentStart": null,
+              "OnComponentUpdate": null,
+              "RenderOptions": {
+                "GameLayer": true,
+                "OverlayLayer": false,
+                "BloomLayer": false,
+                "AfterUILayer": false
+              },
+              "RenderType": "On",
+              "Tint": "1,1,1,1"
+            }
+          ],
           "Children": []
         }
       ]
@@ -4177,7 +4227,7 @@
             {
               "__type": "Sandbox.ModelRenderer",
               "__guid": "e34e25e2-56cc-4564-ad77-7196cfcf470a",
-              "__enabled": true,
+              "__enabled": false,
               "Flags": 0,
               "BodyGroups": 18446744073709551615,
               "CreateAttachments": false,
@@ -4395,6 +4445,56 @@
             }
           ],
           "Children": []
+        },
+        {
+          "__guid": "be2d7542-a45c-4a6c-acf2-3c8c26be1d8c",
+          "__version": 2,
+          "Flags": 0,
+          "Name": "Desk Model",
+          "Position": "0,0,0",
+          "Rotation": "0,0,0.707106769,0.707106769",
+          "Scale": "0.75,0.789473712,0.9375",
+          "Tags": "",
+          "Enabled": true,
+          "NetworkMode": 2,
+          "NetworkFlags": 0,
+          "NetworkOrphaned": 0,
+          "NetworkTransmit": true,
+          "OwnerTransfer": 1,
+          "Components": [
+            {
+              "__type": "Sandbox.ModelRenderer",
+              "__guid": "27fc8733-741c-4d0b-90c0-b3597a95b085",
+              "__enabled": true,
+              "Flags": 0,
+              "BodyGroups": 18446744073709551615,
+              "CreateAttachments": false,
+              "LightmapOffset": null,
+              "LodOverride": null,
+              "MaterialGroup": null,
+              "MaterialOverride": null,
+              "Materials": null,
+              "Model": {
+                "Id": "020800b4-0000-0000-90e8-960efc000000",
+                "Path": "models/sbox_props/office_desk/office_desk.vmdl"
+              },
+              "OnComponentDestroy": null,
+              "OnComponentDisabled": null,
+              "OnComponentEnabled": null,
+              "OnComponentFixedUpdate": null,
+              "OnComponentStart": null,
+              "OnComponentUpdate": null,
+              "RenderOptions": {
+                "GameLayer": true,
+                "OverlayLayer": false,
+                "BloomLayer": false,
+                "AfterUILayer": false
+              },
+              "RenderType": "On",
+              "Tint": "1,1,1,1"
+            }
+          ],
+          "Children": []
         }
       ]
     },
@@ -4434,7 +4534,7 @@
             {
               "__type": "Sandbox.ModelRenderer",
               "__guid": "66b8c04f-a47e-47c8-9f4a-757e696f8971",
-              "__enabled": true,
+              "__enabled": false,
               "Flags": 0,
               "BodyGroups": 18446744073709551615,
               "CreateAttachments": false,
@@ -4669,6 +4769,56 @@
           "NetworkTransmit": true,
           "OwnerTransfer": 1,
           "Components": [],
+          "Children": []
+        },
+        {
+          "__guid": "586baaf3-d44b-488e-9fd5-1cae1727b01d",
+          "__version": 2,
+          "Flags": 0,
+          "Name": "Desk Model",
+          "Position": "0,0,0",
+          "Rotation": "0,0,0.707106769,0.707106769",
+          "Scale": "0.75,0.789473712,0.9375",
+          "Tags": "",
+          "Enabled": true,
+          "NetworkMode": 2,
+          "NetworkFlags": 0,
+          "NetworkOrphaned": 0,
+          "NetworkTransmit": true,
+          "OwnerTransfer": 1,
+          "Components": [
+            {
+              "__type": "Sandbox.ModelRenderer",
+              "__guid": "ab731559-104e-45fe-8373-fa172a4da55a",
+              "__enabled": true,
+              "Flags": 0,
+              "BodyGroups": 18446744073709551615,
+              "CreateAttachments": false,
+              "LightmapOffset": null,
+              "LodOverride": null,
+              "MaterialGroup": null,
+              "MaterialOverride": null,
+              "Materials": null,
+              "Model": {
+                "Id": "020800b4-0000-0000-90e8-960efc000000",
+                "Path": "models/sbox_props/office_desk/office_desk.vmdl"
+              },
+              "OnComponentDestroy": null,
+              "OnComponentDisabled": null,
+              "OnComponentEnabled": null,
+              "OnComponentFixedUpdate": null,
+              "OnComponentStart": null,
+              "OnComponentUpdate": null,
+              "RenderOptions": {
+                "GameLayer": true,
+                "OverlayLayer": false,
+                "BloomLayer": false,
+                "AfterUILayer": false
+              },
+              "RenderType": "On",
+              "Tint": "1,1,1,1"
+            }
+          ],
           "Children": []
         }
       ]
@@ -5425,7 +5575,7 @@
             {
               "__type": "Sandbox.ModelRenderer",
               "__guid": "167d37d8-3060-4e87-b8fa-0342d1ef55e1",
-              "__enabled": true,
+              "__enabled": false,
               "Flags": 0,
               "BodyGroups": 18446744073709551615,
               "CreateAttachments": false,
@@ -5660,6 +5810,56 @@
           "NetworkTransmit": true,
           "OwnerTransfer": 1,
           "Components": [],
+          "Children": []
+        },
+        {
+          "__guid": "1dd7250c-7dec-4b37-ae09-b68136129ff8",
+          "__version": 2,
+          "Flags": 0,
+          "Name": "Desk Model",
+          "Position": "0,0,0",
+          "Rotation": "0,0,0.707106769,0.707106769",
+          "Scale": "0.75,0.789473712,0.9375",
+          "Tags": "",
+          "Enabled": true,
+          "NetworkMode": 2,
+          "NetworkFlags": 0,
+          "NetworkOrphaned": 0,
+          "NetworkTransmit": true,
+          "OwnerTransfer": 1,
+          "Components": [
+            {
+              "__type": "Sandbox.ModelRenderer",
+              "__guid": "56d56697-1888-488c-b781-138cfa9a4a27",
+              "__enabled": true,
+              "Flags": 0,
+              "BodyGroups": 18446744073709551615,
+              "CreateAttachments": false,
+              "LightmapOffset": null,
+              "LodOverride": null,
+              "MaterialGroup": null,
+              "MaterialOverride": null,
+              "Materials": null,
+              "Model": {
+                "Id": "020800b4-0000-0000-90e8-960efc000000",
+                "Path": "models/sbox_props/office_desk/office_desk.vmdl"
+              },
+              "OnComponentDestroy": null,
+              "OnComponentDisabled": null,
+              "OnComponentEnabled": null,
+              "OnComponentFixedUpdate": null,
+              "OnComponentStart": null,
+              "OnComponentUpdate": null,
+              "RenderOptions": {
+                "GameLayer": true,
+                "OverlayLayer": false,
+                "BloomLayer": false,
+                "AfterUILayer": false
+              },
+              "RenderType": "On",
+              "Tint": "1,1,1,1"
+            }
+          ],
           "Children": []
         }
       ]
@@ -6337,7 +6537,7 @@
             {
               "__type": "Sandbox.ModelRenderer",
               "__guid": "e0424938-73ac-4582-8943-672afba18001",
-              "__enabled": true,
+              "__enabled": false,
               "Flags": 0,
               "BodyGroups": 18446744073709551615,
               "CreateAttachments": false,
@@ -6573,6 +6773,56 @@
           "OwnerTransfer": 1,
           "Components": [],
           "Children": []
+        },
+        {
+          "__guid": "b19169de-c9fa-4491-9e46-6097fcbebec1",
+          "__version": 2,
+          "Flags": 0,
+          "Name": "Desk Model",
+          "Position": "0,0,0",
+          "Rotation": "0,0,0.707106769,0.707106769",
+          "Scale": "0.75,0.789473712,0.9375",
+          "Tags": "",
+          "Enabled": true,
+          "NetworkMode": 2,
+          "NetworkFlags": 0,
+          "NetworkOrphaned": 0,
+          "NetworkTransmit": true,
+          "OwnerTransfer": 1,
+          "Components": [
+            {
+              "__type": "Sandbox.ModelRenderer",
+              "__guid": "186acd74-e40c-41f8-9e0a-b9baac06fa6d",
+              "__enabled": true,
+              "Flags": 0,
+              "BodyGroups": 18446744073709551615,
+              "CreateAttachments": false,
+              "LightmapOffset": null,
+              "LodOverride": null,
+              "MaterialGroup": null,
+              "MaterialOverride": null,
+              "Materials": null,
+              "Model": {
+                "Id": "020800b4-0000-0000-90e8-960efc000000",
+                "Path": "models/sbox_props/office_desk/office_desk.vmdl"
+              },
+              "OnComponentDestroy": null,
+              "OnComponentDisabled": null,
+              "OnComponentEnabled": null,
+              "OnComponentFixedUpdate": null,
+              "OnComponentStart": null,
+              "OnComponentUpdate": null,
+              "RenderOptions": {
+                "GameLayer": true,
+                "OverlayLayer": false,
+                "BloomLayer": false,
+                "AfterUILayer": false
+              },
+              "RenderType": "On",
+              "Tint": "1,1,1,1"
+            }
+          ],
+          "Children": []
         }
       ]
     },
@@ -6612,7 +6862,7 @@
             {
               "__type": "Sandbox.ModelRenderer",
               "__guid": "b50c3dbd-ac0c-44ff-94fa-4cc75fb1322b",
-              "__enabled": true,
+              "__enabled": false,
               "Flags": 0,
               "BodyGroups": 18446744073709551615,
               "CreateAttachments": false,
@@ -6827,6 +7077,56 @@
               },
               "RenderType": "On",
               "Tint": "0.2,0.2,0.22,1"
+            }
+          ],
+          "Children": []
+        },
+        {
+          "__guid": "a6a6e556-314a-4092-b7f7-9d9128913e93",
+          "__version": 2,
+          "Flags": 0,
+          "Name": "Desk Model",
+          "Position": "0,0,0",
+          "Rotation": "0,0,0.707106769,0.707106769",
+          "Scale": "0.75,0.789473712,0.9375",
+          "Tags": "",
+          "Enabled": true,
+          "NetworkMode": 2,
+          "NetworkFlags": 0,
+          "NetworkOrphaned": 0,
+          "NetworkTransmit": true,
+          "OwnerTransfer": 1,
+          "Components": [
+            {
+              "__type": "Sandbox.ModelRenderer",
+              "__guid": "8c3de43b-b03d-434f-9ef0-2ff0c9cb8dcc",
+              "__enabled": true,
+              "Flags": 0,
+              "BodyGroups": 18446744073709551615,
+              "CreateAttachments": false,
+              "LightmapOffset": null,
+              "LodOverride": null,
+              "MaterialGroup": null,
+              "MaterialOverride": null,
+              "Materials": null,
+              "Model": {
+                "Id": "020800b4-0000-0000-90e8-960efc000000",
+                "Path": "models/sbox_props/office_desk/office_desk.vmdl"
+              },
+              "OnComponentDestroy": null,
+              "OnComponentDisabled": null,
+              "OnComponentEnabled": null,
+              "OnComponentFixedUpdate": null,
+              "OnComponentStart": null,
+              "OnComponentUpdate": null,
+              "RenderOptions": {
+                "GameLayer": true,
+                "OverlayLayer": false,
+                "BloomLayer": false,
+                "AfterUILayer": false
+              },
+              "RenderType": "On",
+              "Tint": "1,1,1,1"
             }
           ],
           "Children": []
@@ -7587,7 +7887,7 @@
             {
               "__type": "Sandbox.ModelRenderer",
               "__guid": "6fe0642f-3c0b-4bb8-9831-eedd42e9d02f",
-              "__enabled": true,
+              "__enabled": false,
               "Flags": 0,
               "BodyGroups": 18446744073709551615,
               "CreateAttachments": false,
@@ -7822,6 +8122,56 @@
           "NetworkTransmit": true,
           "OwnerTransfer": 1,
           "Components": [],
+          "Children": []
+        },
+        {
+          "__guid": "ee0ff803-e1df-4842-9893-cea51d8f1f15",
+          "__version": 2,
+          "Flags": 0,
+          "Name": "Desk Model",
+          "Position": "0,0,0",
+          "Rotation": "0,0,0.707106769,0.707106769",
+          "Scale": "0.75,0.789473712,0.9375",
+          "Tags": "",
+          "Enabled": true,
+          "NetworkMode": 2,
+          "NetworkFlags": 0,
+          "NetworkOrphaned": 0,
+          "NetworkTransmit": true,
+          "OwnerTransfer": 1,
+          "Components": [
+            {
+              "__type": "Sandbox.ModelRenderer",
+              "__guid": "e23c47b1-5c35-42d3-885b-b8c8bf3f79bf",
+              "__enabled": true,
+              "Flags": 0,
+              "BodyGroups": 18446744073709551615,
+              "CreateAttachments": false,
+              "LightmapOffset": null,
+              "LodOverride": null,
+              "MaterialGroup": null,
+              "MaterialOverride": null,
+              "Materials": null,
+              "Model": {
+                "Id": "020800b4-0000-0000-90e8-960efc000000",
+                "Path": "models/sbox_props/office_desk/office_desk.vmdl"
+              },
+              "OnComponentDestroy": null,
+              "OnComponentDisabled": null,
+              "OnComponentEnabled": null,
+              "OnComponentFixedUpdate": null,
+              "OnComponentStart": null,
+              "OnComponentUpdate": null,
+              "RenderOptions": {
+                "GameLayer": true,
+                "OverlayLayer": false,
+                "BloomLayer": false,
+                "AfterUILayer": false
+              },
+              "RenderType": "On",
+              "Tint": "1,1,1,1"
+            }
+          ],
           "Children": []
         }
       ]
@@ -8420,7 +8770,7 @@
             {
               "__type": "Sandbox.ModelRenderer",
               "__guid": "d841375f-75d3-4ada-8bee-597668c59a8f",
-              "__enabled": true,
+              "__enabled": false,
               "Flags": 0,
               "BodyGroups": 18446744073709551615,
               "CreateAttachments": false,
@@ -8638,6 +8988,56 @@
             }
           ],
           "Children": []
+        },
+        {
+          "__guid": "f656d41c-c872-4f05-8635-350ff22b0611",
+          "__version": 2,
+          "Flags": 0,
+          "Name": "Desk Model",
+          "Position": "0,0,0",
+          "Rotation": "0,0,0.707106769,0.707106769",
+          "Scale": "0.75,0.789473712,0.9375",
+          "Tags": "",
+          "Enabled": true,
+          "NetworkMode": 2,
+          "NetworkFlags": 0,
+          "NetworkOrphaned": 0,
+          "NetworkTransmit": true,
+          "OwnerTransfer": 1,
+          "Components": [
+            {
+              "__type": "Sandbox.ModelRenderer",
+              "__guid": "0d4dda53-3ab2-4f67-afa3-84953066e941",
+              "__enabled": true,
+              "Flags": 0,
+              "BodyGroups": 18446744073709551615,
+              "CreateAttachments": false,
+              "LightmapOffset": null,
+              "LodOverride": null,
+              "MaterialGroup": null,
+              "MaterialOverride": null,
+              "Materials": null,
+              "Model": {
+                "Id": "020800b4-0000-0000-90e8-960efc000000",
+                "Path": "models/sbox_props/office_desk/office_desk.vmdl"
+              },
+              "OnComponentDestroy": null,
+              "OnComponentDisabled": null,
+              "OnComponentEnabled": null,
+              "OnComponentFixedUpdate": null,
+              "OnComponentStart": null,
+              "OnComponentUpdate": null,
+              "RenderOptions": {
+                "GameLayer": true,
+                "OverlayLayer": false,
+                "BloomLayer": false,
+                "AfterUILayer": false
+              },
+              "RenderType": "On",
+              "Tint": "1,1,1,1"
+            }
+          ],
+          "Children": []
         }
       ]
     },
@@ -8677,7 +9077,7 @@
             {
               "__type": "Sandbox.ModelRenderer",
               "__guid": "ea83de49-1cd3-439e-ad77-27d7777b23f7",
-              "__enabled": true,
+              "__enabled": false,
               "Flags": 0,
               "BodyGroups": 18446744073709551615,
               "CreateAttachments": false,
@@ -8912,6 +9312,56 @@
           "NetworkTransmit": true,
           "OwnerTransfer": 1,
           "Components": [],
+          "Children": []
+        },
+        {
+          "__guid": "346cfdd0-7cff-4cad-a503-b7dd1796099e",
+          "__version": 2,
+          "Flags": 0,
+          "Name": "Desk Model",
+          "Position": "0,0,0",
+          "Rotation": "0,0,0.707106769,0.707106769",
+          "Scale": "0.75,0.789473712,0.9375",
+          "Tags": "",
+          "Enabled": true,
+          "NetworkMode": 2,
+          "NetworkFlags": 0,
+          "NetworkOrphaned": 0,
+          "NetworkTransmit": true,
+          "OwnerTransfer": 1,
+          "Components": [
+            {
+              "__type": "Sandbox.ModelRenderer",
+              "__guid": "acc238c1-14a6-4ad4-9e86-5726cc4574ac",
+              "__enabled": true,
+              "Flags": 0,
+              "BodyGroups": 18446744073709551615,
+              "CreateAttachments": false,
+              "LightmapOffset": null,
+              "LodOverride": null,
+              "MaterialGroup": null,
+              "MaterialOverride": null,
+              "Materials": null,
+              "Model": {
+                "Id": "020800b4-0000-0000-90e8-960efc000000",
+                "Path": "models/sbox_props/office_desk/office_desk.vmdl"
+              },
+              "OnComponentDestroy": null,
+              "OnComponentDisabled": null,
+              "OnComponentEnabled": null,
+              "OnComponentFixedUpdate": null,
+              "OnComponentStart": null,
+              "OnComponentUpdate": null,
+              "RenderOptions": {
+                "GameLayer": true,
+                "OverlayLayer": false,
+                "BloomLayer": false,
+                "AfterUILayer": false
+              },
+              "RenderType": "On",
+              "Tint": "1,1,1,1"
+            }
+          ],
           "Children": []
         }
       ]
@@ -9967,7 +10417,7 @@
                 {
                   "__type": "Sandbox.ModelRenderer",
                   "__guid": "11b7101f-5fcb-4b02-b8bd-004f685ed9c1",
-                  "__enabled": true,
+                  "__enabled": false,
                   "Flags": 0,
                   "BodyGroups": 18446744073709551615,
                   "CreateAttachments": false,
@@ -10023,6 +10473,56 @@
                   "Static": false,
                   "Surface": null,
                   "SurfaceVelocity": "0,0,0"
+                }
+              ],
+              "Children": []
+            },
+            {
+              "__guid": "fd87ba70-553c-4669-85be-6a3d36d2dac3",
+              "__version": 2,
+              "Flags": 0,
+              "Name": "Bin Model",
+              "Position": "26,0,0",
+              "Rotation": "0,0,0,1",
+              "Scale": "0.600000024,0.600000024,0.600000024",
+              "Tags": "",
+              "Enabled": true,
+              "NetworkMode": 2,
+              "NetworkFlags": 0,
+              "NetworkOrphaned": 0,
+              "NetworkTransmit": true,
+              "OwnerTransfer": 1,
+              "Components": [
+                {
+                  "__type": "Sandbox.ModelRenderer",
+                  "__guid": "6060bcac-81f8-46c5-9d8d-f083db864a09",
+                  "__enabled": true,
+                  "Flags": 0,
+                  "BodyGroups": 18446744073709551615,
+                  "CreateAttachments": false,
+                  "LightmapOffset": null,
+                  "LodOverride": null,
+                  "MaterialGroup": null,
+                  "MaterialOverride": null,
+                  "Materials": null,
+                  "Model": {
+                    "Id": "29b2221e-bb77-4d62-b4cd-587bee7b9eee",
+                    "Path": "models/rust_props/black_bin/blackbin.vmdl"
+                  },
+                  "OnComponentDestroy": null,
+                  "OnComponentDisabled": null,
+                  "OnComponentEnabled": null,
+                  "OnComponentFixedUpdate": null,
+                  "OnComponentStart": null,
+                  "OnComponentUpdate": null,
+                  "RenderOptions": {
+                    "GameLayer": true,
+                    "OverlayLayer": false,
+                    "BloomLayer": false,
+                    "AfterUILayer": false
+                  },
+                  "RenderType": "On",
+                  "Tint": "1,1,1,1"
                 }
               ],
               "Children": []
@@ -10085,7 +10585,7 @@
                 {
                   "__type": "Sandbox.ModelRenderer",
                   "__guid": "63db6f2e-0531-4342-b8d2-2aa59f43ee2e",
-                  "__enabled": true,
+                  "__enabled": false,
                   "Flags": 0,
                   "BodyGroups": 18446744073709551615,
                   "CreateAttachments": false,
@@ -10164,7 +10664,7 @@
                 {
                   "__type": "Sandbox.ModelRenderer",
                   "__guid": "9348b446-4a1a-49b3-a379-5d1709c1ffc9",
-                  "__enabled": true,
+                  "__enabled": false,
                   "Flags": 0,
                   "BodyGroups": 18446744073709551615,
                   "CreateAttachments": false,
@@ -10194,6 +10694,56 @@
                   },
                   "RenderType": "On",
                   "Tint": "0.55,0.75,0.95,1"
+                }
+              ],
+              "Children": []
+            },
+            {
+              "__guid": "c2da2836-cc01-4145-92e1-fe86188ebb22",
+              "__version": 2,
+              "Flags": 0,
+              "Name": "Water Cooler Model",
+              "Position": "28,-2.44783769E-06,0",
+              "Rotation": "0,0,-0.707106829,0.707106709",
+              "Scale": "1,1,1",
+              "Tags": "",
+              "Enabled": true,
+              "NetworkMode": 2,
+              "NetworkFlags": 0,
+              "NetworkOrphaned": 0,
+              "NetworkTransmit": true,
+              "OwnerTransfer": 1,
+              "Components": [
+                {
+                  "__type": "Sandbox.ModelRenderer",
+                  "__guid": "e0ce3208-6783-4a6f-9cb6-fabfd56270fd",
+                  "__enabled": true,
+                  "Flags": 0,
+                  "BodyGroups": 18446744073709551615,
+                  "CreateAttachments": false,
+                  "LightmapOffset": null,
+                  "LodOverride": null,
+                  "MaterialGroup": null,
+                  "MaterialOverride": null,
+                  "Materials": null,
+                  "Model": {
+                    "Id": "76392454-45ed-4196-8cf9-fd249797c294",
+                    "Path": "models/rust_props/office_furniture/water_cooler_a.vmdl"
+                  },
+                  "OnComponentDestroy": null,
+                  "OnComponentDisabled": null,
+                  "OnComponentEnabled": null,
+                  "OnComponentFixedUpdate": null,
+                  "OnComponentStart": null,
+                  "OnComponentUpdate": null,
+                  "RenderOptions": {
+                    "GameLayer": true,
+                    "OverlayLayer": false,
+                    "BloomLayer": false,
+                    "AfterUILayer": false
+                  },
+                  "RenderType": "On",
+                  "Tint": "1,1,1,1"
                 }
               ],
               "Children": []
@@ -10499,7 +11049,7 @@
               "Flags": 0,
               "ColliderFlags": 0,
               "Collision": "Mesh",
-              "Color": "1,1,1,1",
+              "Color": "1,0.94,0.85,1",
               "DisabledInLowQuality": false,
               "Elasticity": null,
               "Friction": null,
@@ -10508,12 +11058,13 @@
               "LightmapOffset": null,
               "Mesh": {
                 "Data": {
-                  "$blob": "362c0cc1-c243-83f2-b166-69c36327c199"
+                  "$blob": "c3fb3e6f-2444-8ce9-af48-fb58a63ed3ef"
                 },
                 "Materials": [
                   "materials/concrete/floor/floor_concrete_a.vmat",
                   "materials/concrete/ceiling/concrete_ceiling.vmat",
-                  "materials/generic/wall_brick_new.vmat"
+                  "materials/generic/wall_brick_new.vmat",
+                  "materials/generic/wall_brick_paint.vmat"
                 ]
               },
               "OnComponentDestroy": null,
@@ -10586,12 +11137,13 @@
                   "LightmapOffset": null,
                   "Mesh": {
                     "Data": {
-                      "$blob": "f4bc5554-673d-833c-a913-88406d4653b6"
+                      "$blob": "97156913-9a28-8f51-b5d9-40984abc8291"
                     },
                     "Materials": [
                       "materials/concrete/floor/concrete_polished_01.vmat",
                       "materials/plaster/wall/plaster_d.vmat",
-                      "materials/generic/wall_brick_new.vmat"
+                      "materials/generic/wall_brick_new.vmat",
+                      "materials/generic/wall_brick_paint.vmat"
                     ]
                   },
                   "OnComponentDestroy": null,
@@ -10647,12 +11199,13 @@
                   "LightmapOffset": null,
                   "Mesh": {
                     "Data": {
-                      "$blob": "03579c42-944b-81cd-a204-d506b29d7382"
+                      "$blob": "e6f0773d-7cd7-8621-92b2-5790d7e305be"
                     },
                     "Materials": [
                       "materials/concrete/floor/concrete_polished_01.vmat",
                       "materials/plaster/wall/plaster_d.vmat",
-                      "materials/generic/wall_brick_new.vmat"
+                      "materials/generic/wall_brick_new.vmat",
+                      "materials/generic/wall_brick_paint.vmat"
                     ]
                   },
                   "OnComponentDestroy": null,
@@ -10769,13 +11322,12 @@
                   "LightmapOffset": null,
                   "Mesh": {
                     "Data": {
-                      "$blob": "eb24c1c8-54e2-8a93-a22a-873d7b0547f8"
+                      "$blob": "b9d472aa-104b-822b-9837-47944cc6b5c4"
                     },
                     "Materials": [
                       "materials/generic/carpet_a.vmat",
                       "materials/plaster/wall/plaster_d.vmat",
                       "materials/concrete/floor/concrete_polished_01.vmat",
-                      "materials/generic/wall_brick_new.vmat",
                       "materials/generic/wall_brick_paint.vmat"
                     ]
                   },
@@ -10832,13 +11384,12 @@
                   "LightmapOffset": null,
                   "Mesh": {
                     "Data": {
-                      "$blob": "ac28134d-7466-8c0c-a611-34ddf9aaeaaf"
+                      "$blob": "ee4575c8-222f-842c-9591-e6afc7bab161"
                     },
                     "Materials": [
                       "materials/generic/carpet_a.vmat",
                       "materials/plaster/wall/plaster_d.vmat",
                       "materials/concrete/floor/concrete_polished_01.vmat",
-                      "materials/generic/wall_brick_new.vmat",
                       "materials/generic/wall_brick_paint.vmat"
                     ]
                   },
@@ -10895,13 +11446,12 @@
                   "LightmapOffset": null,
                   "Mesh": {
                     "Data": {
-                      "$blob": "f4fc3228-d23b-8368-866d-04cd54f3918f"
+                      "$blob": "e92053fb-30c7-85ea-916d-681261f0f3c4"
                     },
                     "Materials": [
                       "materials/generic/carpet_a.vmat",
                       "materials/generic/office_ceiling_a.vmat",
                       "materials/concrete/floor/concrete_polished_01.vmat",
-                      "materials/generic/wall_brick_new.vmat",
                       "materials/generic/wall_brick_paint.vmat"
                     ]
                   },
@@ -34845,7 +35395,7 @@
                 {
                   "__type": "Sandbox.ModelRenderer",
                   "__guid": "0ab07dd4-ce47-4746-bb30-ee81bcd2be0e",
-                  "__enabled": true,
+                  "__enabled": false,
                   "Flags": 0,
                   "BodyGroups": 18446744073709551615,
                   "CreateAttachments": false,
@@ -34901,6 +35451,56 @@
                   "Static": true,
                   "Surface": null,
                   "SurfaceVelocity": "0,0,0"
+                }
+              ],
+              "Children": []
+            },
+            {
+              "__guid": "8391dc7f-13f4-46e4-a1bc-8dfe446804cb",
+              "__version": 2,
+              "Flags": 0,
+              "Name": "Intern Closet Desk Model",
+              "Position": "-265,-110,0",
+              "Rotation": "0,0,0.707106769,0.707106769",
+              "Scale": "0.923076928,0.67567569,0.882352948",
+              "Tags": "",
+              "Enabled": true,
+              "NetworkMode": 2,
+              "NetworkFlags": 0,
+              "NetworkOrphaned": 0,
+              "NetworkTransmit": true,
+              "OwnerTransfer": 1,
+              "Components": [
+                {
+                  "__type": "Sandbox.ModelRenderer",
+                  "__guid": "b79256f7-0342-4d48-9ed6-e68583b8b80c",
+                  "__enabled": true,
+                  "Flags": 0,
+                  "BodyGroups": 18446744073709551615,
+                  "CreateAttachments": false,
+                  "LightmapOffset": null,
+                  "LodOverride": null,
+                  "MaterialGroup": null,
+                  "MaterialOverride": null,
+                  "Materials": null,
+                  "Model": {
+                    "Id": "020800c8-0000-0000-f0e4-6213fc000000",
+                    "Path": "models/props/trim_sheets/desk/wooden_desk/wooden_desk_01.vmdl"
+                  },
+                  "OnComponentDestroy": null,
+                  "OnComponentDisabled": null,
+                  "OnComponentEnabled": null,
+                  "OnComponentFixedUpdate": null,
+                  "OnComponentStart": null,
+                  "OnComponentUpdate": null,
+                  "RenderOptions": {
+                    "GameLayer": true,
+                    "OverlayLayer": false,
+                    "BloomLayer": false,
+                    "AfterUILayer": false
+                  },
+                  "RenderType": "On",
+                  "Tint": "1,1,1,1"
                 }
               ],
               "Children": []
@@ -35456,7 +36056,7 @@
                 {
                   "__type": "Sandbox.ModelRenderer",
                   "__guid": "8c8df18c-7901-4fc6-84f6-4b6d9c9bf1ee",
-                  "__enabled": true,
+                  "__enabled": false,
                   "Flags": 0,
                   "BodyGroups": 18446744073709551615,
                   "CreateAttachments": false,
@@ -35574,6 +36174,106 @@
                   "Static": true,
                   "Surface": null,
                   "SurfaceVelocity": "0,0,0"
+                }
+              ],
+              "Children": []
+            },
+            {
+              "__guid": "97ead40e-8482-46a6-aab0-57eb1041e2de",
+              "__version": 2,
+              "Flags": 0,
+              "Name": "Reception Desk Model A",
+              "Position": "365,392,0",
+              "Rotation": "0,0,1,-4.37113883E-08",
+              "Scale": "1,1,1",
+              "Tags": "",
+              "Enabled": true,
+              "NetworkMode": 2,
+              "NetworkFlags": 0,
+              "NetworkOrphaned": 0,
+              "NetworkTransmit": true,
+              "OwnerTransfer": 1,
+              "Components": [
+                {
+                  "__type": "Sandbox.ModelRenderer",
+                  "__guid": "2199c01b-4b1d-4624-9ec9-5af9ea5cda79",
+                  "__enabled": true,
+                  "Flags": 0,
+                  "BodyGroups": 18446744073709551615,
+                  "CreateAttachments": false,
+                  "LightmapOffset": null,
+                  "LodOverride": null,
+                  "MaterialGroup": null,
+                  "MaterialOverride": null,
+                  "Materials": null,
+                  "Model": {
+                    "Id": "f248498b-c33e-458e-8f23-5146c70c6f8e",
+                    "Path": "models/rust_props/terminals/checkin_desk.vmdl"
+                  },
+                  "OnComponentDestroy": null,
+                  "OnComponentDisabled": null,
+                  "OnComponentEnabled": null,
+                  "OnComponentFixedUpdate": null,
+                  "OnComponentStart": null,
+                  "OnComponentUpdate": null,
+                  "RenderOptions": {
+                    "GameLayer": true,
+                    "OverlayLayer": false,
+                    "BloomLayer": false,
+                    "AfterUILayer": false
+                  },
+                  "RenderType": "On",
+                  "Tint": "1,1,1,1"
+                }
+              ],
+              "Children": []
+            },
+            {
+              "__guid": "820141d3-dece-44b1-bc60-239705789bb3",
+              "__version": 2,
+              "Flags": 0,
+              "Name": "Reception Desk Model B",
+              "Position": "365,468,0",
+              "Rotation": "0,0,1,-4.37113883E-08",
+              "Scale": "1,1,1",
+              "Tags": "",
+              "Enabled": true,
+              "NetworkMode": 2,
+              "NetworkFlags": 0,
+              "NetworkOrphaned": 0,
+              "NetworkTransmit": true,
+              "OwnerTransfer": 1,
+              "Components": [
+                {
+                  "__type": "Sandbox.ModelRenderer",
+                  "__guid": "823054db-2739-4d13-bcee-c12856c354c8",
+                  "__enabled": true,
+                  "Flags": 0,
+                  "BodyGroups": 18446744073709551615,
+                  "CreateAttachments": false,
+                  "LightmapOffset": null,
+                  "LodOverride": null,
+                  "MaterialGroup": null,
+                  "MaterialOverride": null,
+                  "Materials": null,
+                  "Model": {
+                    "Id": "f248498b-c33e-458e-8f23-5146c70c6f8e",
+                    "Path": "models/rust_props/terminals/checkin_desk.vmdl"
+                  },
+                  "OnComponentDestroy": null,
+                  "OnComponentDisabled": null,
+                  "OnComponentEnabled": null,
+                  "OnComponentFixedUpdate": null,
+                  "OnComponentStart": null,
+                  "OnComponentUpdate": null,
+                  "RenderOptions": {
+                    "GameLayer": true,
+                    "OverlayLayer": false,
+                    "BloomLayer": false,
+                    "AfterUILayer": false
+                  },
+                  "RenderType": "On",
+                  "Tint": "1,1,1,1"
                 }
               ],
               "Children": []
@@ -37766,7 +38466,7 @@
                 {
                   "__type": "Sandbox.ModelRenderer",
                   "__guid": "8d76f967-3a55-4e1b-984c-c293207a6c39",
-                  "__enabled": true,
+                  "__enabled": false,
                   "Flags": 0,
                   "BodyGroups": 18446744073709551615,
                   "CreateAttachments": false,
@@ -37845,7 +38545,7 @@
                 {
                   "__type": "Sandbox.ModelRenderer",
                   "__guid": "86b2b578-4590-4686-84ca-ac243422c913",
-                  "__enabled": true,
+                  "__enabled": false,
                   "Flags": 0,
                   "BodyGroups": 18446744073709551615,
                   "CreateAttachments": false,
@@ -37924,7 +38624,7 @@
                 {
                   "__type": "Sandbox.ModelRenderer",
                   "__guid": "4a9db5d1-1655-4fb4-87b7-9a174d13daad",
-                  "__enabled": true,
+                  "__enabled": false,
                   "Flags": 0,
                   "BodyGroups": 18446744073709551615,
                   "CreateAttachments": false,
@@ -38003,7 +38703,7 @@
                 {
                   "__type": "Sandbox.ModelRenderer",
                   "__guid": "08496298-643f-470a-8c31-daff7cd34af0",
-                  "__enabled": true,
+                  "__enabled": false,
                   "Flags": 0,
                   "BodyGroups": 18446744073709551615,
                   "CreateAttachments": false,
@@ -38082,7 +38782,7 @@
                 {
                   "__type": "Sandbox.ModelRenderer",
                   "__guid": "ba696b4e-1bb2-41bb-8611-779dc4318334",
-                  "__enabled": true,
+                  "__enabled": false,
                   "Flags": 0,
                   "BodyGroups": 18446744073709551615,
                   "CreateAttachments": false,
@@ -38161,7 +38861,7 @@
                 {
                   "__type": "Sandbox.ModelRenderer",
                   "__guid": "a74c06b9-6e1a-46ac-b391-26542eee6e53",
-                  "__enabled": true,
+                  "__enabled": false,
                   "Flags": 0,
                   "BodyGroups": 18446744073709551615,
                   "CreateAttachments": false,
@@ -38240,7 +38940,7 @@
                 {
                   "__type": "Sandbox.ModelRenderer",
                   "__guid": "60634d07-efa7-42a4-bec7-8221ccca450e",
-                  "__enabled": true,
+                  "__enabled": false,
                   "Flags": 0,
                   "BodyGroups": 18446744073709551615,
                   "CreateAttachments": false,
@@ -38319,7 +39019,7 @@
                 {
                   "__type": "Sandbox.ModelRenderer",
                   "__guid": "4e3d8c62-2646-457e-9d1f-76afc975a078",
-                  "__enabled": true,
+                  "__enabled": false,
                   "Flags": 0,
                   "BodyGroups": 18446744073709551615,
                   "CreateAttachments": false,
@@ -38398,7 +39098,7 @@
                 {
                   "__type": "Sandbox.ModelRenderer",
                   "__guid": "af2dc6fa-d9d1-4013-881b-6736382a6cb3",
-                  "__enabled": true,
+                  "__enabled": false,
                   "Flags": 0,
                   "BodyGroups": 18446744073709551615,
                   "CreateAttachments": false,
@@ -38477,7 +39177,7 @@
                 {
                   "__type": "Sandbox.ModelRenderer",
                   "__guid": "ceaf9b2d-68a5-4d4e-aeb0-48cbbe2d2211",
-                  "__enabled": true,
+                  "__enabled": false,
                   "Flags": 0,
                   "BodyGroups": 18446744073709551615,
                   "CreateAttachments": false,
@@ -38990,6 +39690,506 @@
                   "Children": []
                 }
               ]
+            },
+            {
+              "__guid": "119fa331-a228-405c-b5e6-9320fc754ea3",
+              "__version": 2,
+              "Flags": 0,
+              "Name": "Office Room Desk x-400 Model",
+              "Position": "-400,45,128",
+              "Rotation": "0,0,0.707106769,0.707106769",
+              "Scale": "0.75,0.789473712,0.9375",
+              "Tags": "",
+              "Enabled": true,
+              "NetworkMode": 2,
+              "NetworkFlags": 0,
+              "NetworkOrphaned": 0,
+              "NetworkTransmit": true,
+              "OwnerTransfer": 1,
+              "Components": [
+                {
+                  "__type": "Sandbox.ModelRenderer",
+                  "__guid": "d590ab97-bdb2-48aa-b6ff-e506bc1a9645",
+                  "__enabled": true,
+                  "Flags": 0,
+                  "BodyGroups": 18446744073709551615,
+                  "CreateAttachments": false,
+                  "LightmapOffset": null,
+                  "LodOverride": null,
+                  "MaterialGroup": null,
+                  "MaterialOverride": null,
+                  "Materials": null,
+                  "Model": {
+                    "Id": "020800b4-0000-0000-90e8-960efc000000",
+                    "Path": "models/sbox_props/office_desk/office_desk.vmdl"
+                  },
+                  "OnComponentDestroy": null,
+                  "OnComponentDisabled": null,
+                  "OnComponentEnabled": null,
+                  "OnComponentFixedUpdate": null,
+                  "OnComponentStart": null,
+                  "OnComponentUpdate": null,
+                  "RenderOptions": {
+                    "GameLayer": true,
+                    "OverlayLayer": false,
+                    "BloomLayer": false,
+                    "AfterUILayer": false
+                  },
+                  "RenderType": "On",
+                  "Tint": "1,1,1,1"
+                }
+              ],
+              "Children": []
+            },
+            {
+              "__guid": "6573361b-8893-40c2-a8db-291ca1fdcc45",
+              "__version": 2,
+              "Flags": 0,
+              "Name": "Office Room Desk x-200 A Model",
+              "Position": "-245,45,128",
+              "Rotation": "0,0,0.707106769,0.707106769",
+              "Scale": "0.75,0.789473712,0.9375",
+              "Tags": "",
+              "Enabled": true,
+              "NetworkMode": 2,
+              "NetworkFlags": 0,
+              "NetworkOrphaned": 0,
+              "NetworkTransmit": true,
+              "OwnerTransfer": 1,
+              "Components": [
+                {
+                  "__type": "Sandbox.ModelRenderer",
+                  "__guid": "590d828a-cba2-42e5-8a7a-32d972c25522",
+                  "__enabled": true,
+                  "Flags": 0,
+                  "BodyGroups": 18446744073709551615,
+                  "CreateAttachments": false,
+                  "LightmapOffset": null,
+                  "LodOverride": null,
+                  "MaterialGroup": null,
+                  "MaterialOverride": null,
+                  "Materials": null,
+                  "Model": {
+                    "Id": "020800b4-0000-0000-90e8-960efc000000",
+                    "Path": "models/sbox_props/office_desk/office_desk.vmdl"
+                  },
+                  "OnComponentDestroy": null,
+                  "OnComponentDisabled": null,
+                  "OnComponentEnabled": null,
+                  "OnComponentFixedUpdate": null,
+                  "OnComponentStart": null,
+                  "OnComponentUpdate": null,
+                  "RenderOptions": {
+                    "GameLayer": true,
+                    "OverlayLayer": false,
+                    "BloomLayer": false,
+                    "AfterUILayer": false
+                  },
+                  "RenderType": "On",
+                  "Tint": "1,1,1,1"
+                }
+              ],
+              "Children": []
+            },
+            {
+              "__guid": "2d844234-092f-4915-b330-5e63ab71b270",
+              "__version": 2,
+              "Flags": 0,
+              "Name": "Office Room Desk x-200 B Model",
+              "Position": "-155,115,128",
+              "Rotation": "0,0,-0.707106769,0.707106769",
+              "Scale": "0.75,0.789473712,0.9375",
+              "Tags": "",
+              "Enabled": true,
+              "NetworkMode": 2,
+              "NetworkFlags": 0,
+              "NetworkOrphaned": 0,
+              "NetworkTransmit": true,
+              "OwnerTransfer": 1,
+              "Components": [
+                {
+                  "__type": "Sandbox.ModelRenderer",
+                  "__guid": "0c3ee7fa-b8ba-4063-87c2-02120a6d05de",
+                  "__enabled": true,
+                  "Flags": 0,
+                  "BodyGroups": 18446744073709551615,
+                  "CreateAttachments": false,
+                  "LightmapOffset": null,
+                  "LodOverride": null,
+                  "MaterialGroup": null,
+                  "MaterialOverride": null,
+                  "Materials": null,
+                  "Model": {
+                    "Id": "020800b4-0000-0000-90e8-960efc000000",
+                    "Path": "models/sbox_props/office_desk/office_desk.vmdl"
+                  },
+                  "OnComponentDestroy": null,
+                  "OnComponentDisabled": null,
+                  "OnComponentEnabled": null,
+                  "OnComponentFixedUpdate": null,
+                  "OnComponentStart": null,
+                  "OnComponentUpdate": null,
+                  "RenderOptions": {
+                    "GameLayer": true,
+                    "OverlayLayer": false,
+                    "BloomLayer": false,
+                    "AfterUILayer": false
+                  },
+                  "RenderType": "On",
+                  "Tint": "1,1,1,1"
+                }
+              ],
+              "Children": []
+            },
+            {
+              "__guid": "86d74a71-f698-4d90-801e-ef7dd9e60c81",
+              "__version": 2,
+              "Flags": 0,
+              "Name": "Office Room Desk x0 Model",
+              "Position": "0,45,128",
+              "Rotation": "0,0,0.707106769,0.707106769",
+              "Scale": "0.75,0.789473712,0.9375",
+              "Tags": "",
+              "Enabled": true,
+              "NetworkMode": 2,
+              "NetworkFlags": 0,
+              "NetworkOrphaned": 0,
+              "NetworkTransmit": true,
+              "OwnerTransfer": 1,
+              "Components": [
+                {
+                  "__type": "Sandbox.ModelRenderer",
+                  "__guid": "39dc8220-6ce6-47e1-a7c4-f15e2b99d8a0",
+                  "__enabled": true,
+                  "Flags": 0,
+                  "BodyGroups": 18446744073709551615,
+                  "CreateAttachments": false,
+                  "LightmapOffset": null,
+                  "LodOverride": null,
+                  "MaterialGroup": null,
+                  "MaterialOverride": null,
+                  "Materials": null,
+                  "Model": {
+                    "Id": "020800b4-0000-0000-90e8-960efc000000",
+                    "Path": "models/sbox_props/office_desk/office_desk.vmdl"
+                  },
+                  "OnComponentDestroy": null,
+                  "OnComponentDisabled": null,
+                  "OnComponentEnabled": null,
+                  "OnComponentFixedUpdate": null,
+                  "OnComponentStart": null,
+                  "OnComponentUpdate": null,
+                  "RenderOptions": {
+                    "GameLayer": true,
+                    "OverlayLayer": false,
+                    "BloomLayer": false,
+                    "AfterUILayer": false
+                  },
+                  "RenderType": "On",
+                  "Tint": "1,1,1,1"
+                }
+              ],
+              "Children": []
+            },
+            {
+              "__guid": "553900e2-a764-48b4-8090-f07b729a0f70",
+              "__version": 2,
+              "Flags": 0,
+              "Name": "Office Room Desk x200 Model",
+              "Position": "200,45,128",
+              "Rotation": "0,0,0.707106769,0.707106769",
+              "Scale": "0.75,0.789473712,0.9375",
+              "Tags": "",
+              "Enabled": true,
+              "NetworkMode": 2,
+              "NetworkFlags": 0,
+              "NetworkOrphaned": 0,
+              "NetworkTransmit": true,
+              "OwnerTransfer": 1,
+              "Components": [
+                {
+                  "__type": "Sandbox.ModelRenderer",
+                  "__guid": "23f60b82-e8ca-4ab1-b941-d70661cd4508",
+                  "__enabled": true,
+                  "Flags": 0,
+                  "BodyGroups": 18446744073709551615,
+                  "CreateAttachments": false,
+                  "LightmapOffset": null,
+                  "LodOverride": null,
+                  "MaterialGroup": null,
+                  "MaterialOverride": null,
+                  "Materials": null,
+                  "Model": {
+                    "Id": "020800b4-0000-0000-90e8-960efc000000",
+                    "Path": "models/sbox_props/office_desk/office_desk.vmdl"
+                  },
+                  "OnComponentDestroy": null,
+                  "OnComponentDisabled": null,
+                  "OnComponentEnabled": null,
+                  "OnComponentFixedUpdate": null,
+                  "OnComponentStart": null,
+                  "OnComponentUpdate": null,
+                  "RenderOptions": {
+                    "GameLayer": true,
+                    "OverlayLayer": false,
+                    "BloomLayer": false,
+                    "AfterUILayer": false
+                  },
+                  "RenderType": "On",
+                  "Tint": "1,1,1,1"
+                }
+              ],
+              "Children": []
+            },
+            {
+              "__guid": "7661f488-2558-4175-b05e-303591baf731",
+              "__version": 2,
+              "Flags": 0,
+              "Name": "Office Room Desk x400 A Model",
+              "Position": "355,45,128",
+              "Rotation": "0,0,0.707106769,0.707106769",
+              "Scale": "0.75,0.789473712,0.9375",
+              "Tags": "",
+              "Enabled": true,
+              "NetworkMode": 2,
+              "NetworkFlags": 0,
+              "NetworkOrphaned": 0,
+              "NetworkTransmit": true,
+              "OwnerTransfer": 1,
+              "Components": [
+                {
+                  "__type": "Sandbox.ModelRenderer",
+                  "__guid": "bd2d5c70-f6c0-42a7-bc79-015a4ec9e1ef",
+                  "__enabled": true,
+                  "Flags": 0,
+                  "BodyGroups": 18446744073709551615,
+                  "CreateAttachments": false,
+                  "LightmapOffset": null,
+                  "LodOverride": null,
+                  "MaterialGroup": null,
+                  "MaterialOverride": null,
+                  "Materials": null,
+                  "Model": {
+                    "Id": "020800b4-0000-0000-90e8-960efc000000",
+                    "Path": "models/sbox_props/office_desk/office_desk.vmdl"
+                  },
+                  "OnComponentDestroy": null,
+                  "OnComponentDisabled": null,
+                  "OnComponentEnabled": null,
+                  "OnComponentFixedUpdate": null,
+                  "OnComponentStart": null,
+                  "OnComponentUpdate": null,
+                  "RenderOptions": {
+                    "GameLayer": true,
+                    "OverlayLayer": false,
+                    "BloomLayer": false,
+                    "AfterUILayer": false
+                  },
+                  "RenderType": "On",
+                  "Tint": "1,1,1,1"
+                }
+              ],
+              "Children": []
+            },
+            {
+              "__guid": "f2660155-c6a2-46bb-b7d8-2ab9ebcf92bc",
+              "__version": 2,
+              "Flags": 0,
+              "Name": "Office Room Desk x400 B Model",
+              "Position": "445,105,128",
+              "Rotation": "0,0,-0.707106769,0.707106769",
+              "Scale": "0.75,0.789473712,0.9375",
+              "Tags": "",
+              "Enabled": true,
+              "NetworkMode": 2,
+              "NetworkFlags": 0,
+              "NetworkOrphaned": 0,
+              "NetworkTransmit": true,
+              "OwnerTransfer": 1,
+              "Components": [
+                {
+                  "__type": "Sandbox.ModelRenderer",
+                  "__guid": "8b20b8e3-2670-47ec-a002-53e756db9469",
+                  "__enabled": true,
+                  "Flags": 0,
+                  "BodyGroups": 18446744073709551615,
+                  "CreateAttachments": false,
+                  "LightmapOffset": null,
+                  "LodOverride": null,
+                  "MaterialGroup": null,
+                  "MaterialOverride": null,
+                  "Materials": null,
+                  "Model": {
+                    "Id": "020800b4-0000-0000-90e8-960efc000000",
+                    "Path": "models/sbox_props/office_desk/office_desk.vmdl"
+                  },
+                  "OnComponentDestroy": null,
+                  "OnComponentDisabled": null,
+                  "OnComponentEnabled": null,
+                  "OnComponentFixedUpdate": null,
+                  "OnComponentStart": null,
+                  "OnComponentUpdate": null,
+                  "RenderOptions": {
+                    "GameLayer": true,
+                    "OverlayLayer": false,
+                    "BloomLayer": false,
+                    "AfterUILayer": false
+                  },
+                  "RenderType": "On",
+                  "Tint": "1,1,1,1"
+                }
+              ],
+              "Children": []
+            },
+            {
+              "__guid": "91e68675-ee6b-4093-a926-3e1e9b961044",
+              "__version": 2,
+              "Flags": 0,
+              "Name": "Office Room Desk x600 Model",
+              "Position": "600,45,128",
+              "Rotation": "0,0,0.707106769,0.707106769",
+              "Scale": "0.75,0.789473712,0.9375",
+              "Tags": "",
+              "Enabled": true,
+              "NetworkMode": 2,
+              "NetworkFlags": 0,
+              "NetworkOrphaned": 0,
+              "NetworkTransmit": true,
+              "OwnerTransfer": 1,
+              "Components": [
+                {
+                  "__type": "Sandbox.ModelRenderer",
+                  "__guid": "d5360894-3574-4c05-ba9f-27b5fad5e750",
+                  "__enabled": true,
+                  "Flags": 0,
+                  "BodyGroups": 18446744073709551615,
+                  "CreateAttachments": false,
+                  "LightmapOffset": null,
+                  "LodOverride": null,
+                  "MaterialGroup": null,
+                  "MaterialOverride": null,
+                  "Materials": null,
+                  "Model": {
+                    "Id": "020800b4-0000-0000-90e8-960efc000000",
+                    "Path": "models/sbox_props/office_desk/office_desk.vmdl"
+                  },
+                  "OnComponentDestroy": null,
+                  "OnComponentDisabled": null,
+                  "OnComponentEnabled": null,
+                  "OnComponentFixedUpdate": null,
+                  "OnComponentStart": null,
+                  "OnComponentUpdate": null,
+                  "RenderOptions": {
+                    "GameLayer": true,
+                    "OverlayLayer": false,
+                    "BloomLayer": false,
+                    "AfterUILayer": false
+                  },
+                  "RenderType": "On",
+                  "Tint": "1,1,1,1"
+                }
+              ],
+              "Children": []
+            },
+            {
+              "__guid": "c182af66-26b0-42d8-aade-64cabc16b3ef",
+              "__version": 2,
+              "Flags": 0,
+              "Name": "Office Room Desk x800 A Model",
+              "Position": "755,45,128",
+              "Rotation": "0,0,0.707106769,0.707106769",
+              "Scale": "0.75,0.789473712,0.9375",
+              "Tags": "",
+              "Enabled": true,
+              "NetworkMode": 2,
+              "NetworkFlags": 0,
+              "NetworkOrphaned": 0,
+              "NetworkTransmit": true,
+              "OwnerTransfer": 1,
+              "Components": [
+                {
+                  "__type": "Sandbox.ModelRenderer",
+                  "__guid": "26ea214c-19ae-4f81-a1bb-012d96c4af1f",
+                  "__enabled": true,
+                  "Flags": 0,
+                  "BodyGroups": 18446744073709551615,
+                  "CreateAttachments": false,
+                  "LightmapOffset": null,
+                  "LodOverride": null,
+                  "MaterialGroup": null,
+                  "MaterialOverride": null,
+                  "Materials": null,
+                  "Model": {
+                    "Id": "020800b4-0000-0000-90e8-960efc000000",
+                    "Path": "models/sbox_props/office_desk/office_desk.vmdl"
+                  },
+                  "OnComponentDestroy": null,
+                  "OnComponentDisabled": null,
+                  "OnComponentEnabled": null,
+                  "OnComponentFixedUpdate": null,
+                  "OnComponentStart": null,
+                  "OnComponentUpdate": null,
+                  "RenderOptions": {
+                    "GameLayer": true,
+                    "OverlayLayer": false,
+                    "BloomLayer": false,
+                    "AfterUILayer": false
+                  },
+                  "RenderType": "On",
+                  "Tint": "1,1,1,1"
+                }
+              ],
+              "Children": []
+            },
+            {
+              "__guid": "ab3eb9ff-9203-4214-9c62-5de6e115ccb7",
+              "__version": 2,
+              "Flags": 0,
+              "Name": "Office Room Desk x800 B Model",
+              "Position": "845,115,128",
+              "Rotation": "0,0,-0.707106769,0.707106769",
+              "Scale": "0.75,0.789473712,0.9375",
+              "Tags": "",
+              "Enabled": true,
+              "NetworkMode": 2,
+              "NetworkFlags": 0,
+              "NetworkOrphaned": 0,
+              "NetworkTransmit": true,
+              "OwnerTransfer": 1,
+              "Components": [
+                {
+                  "__type": "Sandbox.ModelRenderer",
+                  "__guid": "77af02b6-a175-4ebd-98c4-5b19a464d1f7",
+                  "__enabled": true,
+                  "Flags": 0,
+                  "BodyGroups": 18446744073709551615,
+                  "CreateAttachments": false,
+                  "LightmapOffset": null,
+                  "LodOverride": null,
+                  "MaterialGroup": null,
+                  "MaterialOverride": null,
+                  "Materials": null,
+                  "Model": {
+                    "Id": "020800b4-0000-0000-90e8-960efc000000",
+                    "Path": "models/sbox_props/office_desk/office_desk.vmdl"
+                  },
+                  "OnComponentDestroy": null,
+                  "OnComponentDisabled": null,
+                  "OnComponentEnabled": null,
+                  "OnComponentFixedUpdate": null,
+                  "OnComponentStart": null,
+                  "OnComponentUpdate": null,
+                  "RenderOptions": {
+                    "GameLayer": true,
+                    "OverlayLayer": false,
+                    "BloomLayer": false,
+                    "AfterUILayer": false
+                  },
+                  "RenderType": "On",
+                  "Tint": "1,1,1,1"
+                }
+              ],
+              "Children": []
             }
           ]
         },
@@ -41192,7 +42392,7 @@
                       "LightmapOffset": null,
                       "Mesh": {
                         "Data": {
-                          "$blob": "e6d990d9-ead6-8c80-a967-af027e0be65a"
+                          "$blob": "6955a2d8-9af1-8649-9897-e1f4baf65760"
                         },
                         "Materials": [
                           "materials/generic/carpet_a.vmat",
@@ -41254,7 +42454,7 @@
                       "LightmapOffset": null,
                       "Mesh": {
                         "Data": {
-                          "$blob": "f498464d-5f0b-8119-afc3-81402422e4b8"
+                          "$blob": "67a5eef0-4be5-8404-b13d-5dfd71e55457"
                         },
                         "Materials": [
                           "materials/generic/carpet_a.vmat",
@@ -41448,7 +42648,7 @@
                       "LightmapOffset": null,
                       "Mesh": {
                         "Data": {
-                          "$blob": "a3c09269-40a4-8735-8d3f-b01db78aa7a5"
+                          "$blob": "03153f90-36b9-82c2-9c71-68ffa379588e"
                         },
                         "Materials": [
                           "materials/generic/carpet_a.vmat",
@@ -41510,7 +42710,7 @@
                       "LightmapOffset": null,
                       "Mesh": {
                         "Data": {
-                          "$blob": "0cdbe7ce-8e2f-8451-99cd-34d4a23498e7"
+                          "$blob": "7de1b8ae-47a5-8bc7-a947-d2a7985101ea"
                         },
                         "Materials": [
                           "materials/generic/carpet_a.vmat",
@@ -41572,7 +42772,7 @@
                       "LightmapOffset": null,
                       "Mesh": {
                         "Data": {
-                          "$blob": "433ed810-e3d0-8a90-baa6-fec3bff86b36"
+                          "$blob": "ef435e93-ee3c-856d-a35b-a43eaf0cc0b2"
                         },
                         "Materials": [
                           "materials/generic/carpet_a.vmat",
@@ -41766,7 +42966,7 @@
                       "LightmapOffset": null,
                       "Mesh": {
                         "Data": {
-                          "$blob": "cfb6d446-595f-8632-ae1f-5b4908568af9"
+                          "$blob": "3eba37ea-f83d-8cc5-b5a0-031c2d17c7f5"
                         },
                         "Materials": [
                           "materials/generic/carpet_a.vmat",
@@ -41847,7 +43047,7 @@
                       "LightmapOffset": null,
                       "Mesh": {
                         "Data": {
-                          "$blob": "fd007d09-aba5-8dee-a8b3-0f39b9a1fb0d"
+                          "$blob": "604ed2f2-3094-81b1-9ea5-02a6921055d0"
                         },
                         "Materials": [
                           "materials/generic/carpet_a.vmat",
@@ -41909,7 +43109,7 @@
                       "LightmapOffset": null,
                       "Mesh": {
                         "Data": {
-                          "$blob": "5b9da55f-6589-80af-846d-19ee4caf2071"
+                          "$blob": "c287a2c9-e83c-8da7-b782-9fd23006942d"
                         },
                         "Materials": [
                           "materials/generic/carpet_a.vmat",
@@ -41971,7 +43171,7 @@
                       "LightmapOffset": null,
                       "Mesh": {
                         "Data": {
-                          "$blob": "50ab9f6c-b885-8cb0-8eee-e633672edf44"
+                          "$blob": "accfd632-4118-8373-9724-d190b984398a"
                         },
                         "Materials": [
                           "materials/generic/carpet_a.vmat",
@@ -42165,7 +43365,7 @@
                       "LightmapOffset": null,
                       "Mesh": {
                         "Data": {
-                          "$blob": "b76cdd9a-bde0-861b-b7c3-bca1ba2f45b6"
+                          "$blob": "b275348c-3d70-882f-acef-be0d2f172ba7"
                         },
                         "Materials": [
                           "materials/generic/carpet_a.vmat",
@@ -42227,7 +43427,7 @@
                       "LightmapOffset": null,
                       "Mesh": {
                         "Data": {
-                          "$blob": "4a7ac366-b87f-8492-806d-bb12430d0a61"
+                          "$blob": "8927c1d5-5469-89d3-b9b1-2240443ecf2e"
                         },
                         "Materials": [
                           "materials/generic/carpet_a.vmat",
@@ -42289,7 +43489,7 @@
                       "LightmapOffset": null,
                       "Mesh": {
                         "Data": {
-                          "$blob": "d57b3632-309c-8935-ba37-a8e1c0f5b479"
+                          "$blob": "62e24ad4-bc76-80f5-ac1e-95301d7d726c"
                         },
                         "Materials": [
                           "materials/generic/carpet_a.vmat",
@@ -61610,56 +62810,6 @@
               "Children": []
             },
             {
-              "__guid": "57cb2448-0a1f-46b8-bc0b-b6627a2d1e65",
-              "__version": 2,
-              "Flags": 0,
-              "Name": "Lobby Rug Seating",
-              "Position": "138,400,0.300000012",
-              "Rotation": "0,0,0,1",
-              "Scale": "1.29999995,1.29999995,1.29999995",
-              "Tags": "",
-              "Enabled": true,
-              "NetworkMode": 2,
-              "NetworkFlags": 0,
-              "NetworkOrphaned": 0,
-              "NetworkTransmit": true,
-              "OwnerTransfer": 1,
-              "Components": [
-                {
-                  "__type": "Sandbox.ModelRenderer",
-                  "__guid": "b753639a-84f2-4f10-81c5-deecb5a27100",
-                  "__enabled": true,
-                  "Flags": 0,
-                  "BodyGroups": 18446744073709551615,
-                  "CreateAttachments": false,
-                  "LightmapOffset": null,
-                  "LodOverride": null,
-                  "MaterialGroup": null,
-                  "MaterialOverride": null,
-                  "Materials": null,
-                  "Model": {
-                    "Id": "dffb0116-9939-4b79-bc23-13c313511aa7",
-                    "Path": "models/rust_props/decor/rug_straight_a.vmdl"
-                  },
-                  "OnComponentDestroy": null,
-                  "OnComponentDisabled": null,
-                  "OnComponentEnabled": null,
-                  "OnComponentFixedUpdate": null,
-                  "OnComponentStart": null,
-                  "OnComponentUpdate": null,
-                  "RenderOptions": {
-                    "GameLayer": true,
-                    "OverlayLayer": false,
-                    "BloomLayer": false,
-                    "AfterUILayer": false
-                  },
-                  "RenderType": "On",
-                  "Tint": "1,1,1,1"
-                }
-              ],
-              "Children": []
-            },
-            {
               "__guid": "4bef780d-9dd3-49c7-92d9-559a1a3508a8",
               "__version": 2,
               "Flags": 0,
@@ -62060,8 +63210,1461 @@
               "Children": []
             }
           ]
+        },
+        {
+          "__guid": "a67c734b-bddf-4234-b2fc-e5f510369f09",
+          "__version": 2,
+          "Flags": 0,
+          "Name": "Furniture Models",
+          "Position": "0,0,0",
+          "Rotation": "0,0,0,1",
+          "Scale": "1,1,1",
+          "Tags": "",
+          "Enabled": true,
+          "NetworkMode": 2,
+          "NetworkFlags": 0,
+          "NetworkOrphaned": 0,
+          "NetworkTransmit": true,
+          "OwnerTransfer": 1,
+          "Components": [],
+          "Children": [
+            {
+              "__guid": "bda2c399-5e07-406f-a593-49bde0d9dfbc",
+              "__version": 2,
+              "Flags": 0,
+              "Name": "Lobby Sofa West",
+              "Position": "-68,420,0",
+              "Rotation": "0,0,0,1",
+              "Scale": "1,1,1",
+              "Tags": "",
+              "Enabled": true,
+              "NetworkMode": 2,
+              "NetworkFlags": 0,
+              "NetworkOrphaned": 0,
+              "NetworkTransmit": true,
+              "OwnerTransfer": 1,
+              "Components": [
+                {
+                  "__type": "Sandbox.ModelRenderer",
+                  "__guid": "cb8be321-bf30-4019-a3e0-4ab6bff8732a",
+                  "__enabled": true,
+                  "Flags": 0,
+                  "BodyGroups": 18446744073709551615,
+                  "CreateAttachments": false,
+                  "LightmapOffset": null,
+                  "LodOverride": null,
+                  "MaterialGroup": null,
+                  "MaterialOverride": null,
+                  "Materials": null,
+                  "Model": {
+                    "Id": "065221fd-7b27-46ff-84b5-8b0024a265c4",
+                    "Path": "models/rust_props/seating/sofa.vmdl"
+                  },
+                  "OnComponentDestroy": null,
+                  "OnComponentDisabled": null,
+                  "OnComponentEnabled": null,
+                  "OnComponentFixedUpdate": null,
+                  "OnComponentStart": null,
+                  "OnComponentUpdate": null,
+                  "RenderOptions": {
+                    "GameLayer": true,
+                    "OverlayLayer": false,
+                    "BloomLayer": false,
+                    "AfterUILayer": false
+                  },
+                  "RenderType": "On",
+                  "Tint": "1,1,1,1"
+                },
+                {
+                  "__type": "Sandbox.ModelCollider",
+                  "__guid": "15cda922-e198-41d4-84a7-33c06ccd1afe",
+                  "__enabled": true,
+                  "Flags": 0,
+                  "ColliderFlags": 0,
+                  "Elasticity": null,
+                  "Friction": null,
+                  "IsTrigger": false,
+                  "Model": {
+                    "Id": "065221fd-7b27-46ff-84b5-8b0024a265c4",
+                    "Path": "models/rust_props/seating/sofa.vmdl"
+                  },
+                  "OnComponentDestroy": null,
+                  "OnComponentDisabled": null,
+                  "OnComponentEnabled": null,
+                  "OnComponentFixedUpdate": null,
+                  "OnComponentStart": null,
+                  "OnComponentUpdate": null,
+                  "OnObjectTriggerEnter": null,
+                  "OnObjectTriggerExit": null,
+                  "OnTriggerEnter": null,
+                  "OnTriggerExit": null,
+                  "RollingResistance": null,
+                  "Static": true,
+                  "Surface": null,
+                  "SurfaceVelocity": "0,0,0"
+                }
+              ],
+              "Children": []
+            },
+            {
+              "__guid": "f74be642-2b26-4621-9c95-fbcbfc92b8f5",
+              "__version": 2,
+              "Flags": 0,
+              "Name": "Lobby Sofa South",
+              "Position": "30,332,0",
+              "Rotation": "0,0,0.707106769,0.707106769",
+              "Scale": "1,1,1",
+              "Tags": "",
+              "Enabled": true,
+              "NetworkMode": 2,
+              "NetworkFlags": 0,
+              "NetworkOrphaned": 0,
+              "NetworkTransmit": true,
+              "OwnerTransfer": 1,
+              "Components": [
+                {
+                  "__type": "Sandbox.ModelRenderer",
+                  "__guid": "ecc1a7b3-e406-4245-8f9e-dfcaea21af54",
+                  "__enabled": true,
+                  "Flags": 0,
+                  "BodyGroups": 18446744073709551615,
+                  "CreateAttachments": false,
+                  "LightmapOffset": null,
+                  "LodOverride": null,
+                  "MaterialGroup": null,
+                  "MaterialOverride": null,
+                  "Materials": null,
+                  "Model": {
+                    "Id": "065221fd-7b27-46ff-84b5-8b0024a265c4",
+                    "Path": "models/rust_props/seating/sofa.vmdl"
+                  },
+                  "OnComponentDestroy": null,
+                  "OnComponentDisabled": null,
+                  "OnComponentEnabled": null,
+                  "OnComponentFixedUpdate": null,
+                  "OnComponentStart": null,
+                  "OnComponentUpdate": null,
+                  "RenderOptions": {
+                    "GameLayer": true,
+                    "OverlayLayer": false,
+                    "BloomLayer": false,
+                    "AfterUILayer": false
+                  },
+                  "RenderType": "On",
+                  "Tint": "1,1,1,1"
+                },
+                {
+                  "__type": "Sandbox.ModelCollider",
+                  "__guid": "619cb40a-31ce-4541-b2b4-26d44519de47",
+                  "__enabled": true,
+                  "Flags": 0,
+                  "ColliderFlags": 0,
+                  "Elasticity": null,
+                  "Friction": null,
+                  "IsTrigger": false,
+                  "Model": {
+                    "Id": "065221fd-7b27-46ff-84b5-8b0024a265c4",
+                    "Path": "models/rust_props/seating/sofa.vmdl"
+                  },
+                  "OnComponentDestroy": null,
+                  "OnComponentDisabled": null,
+                  "OnComponentEnabled": null,
+                  "OnComponentFixedUpdate": null,
+                  "OnComponentStart": null,
+                  "OnComponentUpdate": null,
+                  "OnObjectTriggerEnter": null,
+                  "OnObjectTriggerExit": null,
+                  "OnTriggerEnter": null,
+                  "OnTriggerExit": null,
+                  "RollingResistance": null,
+                  "Static": true,
+                  "Surface": null,
+                  "SurfaceVelocity": "0,0,0"
+                }
+              ],
+              "Children": []
+            },
+            {
+              "__guid": "98c29c3c-0125-491b-95cf-954ef10bf534",
+              "__version": 2,
+              "Flags": 0,
+              "Name": "Lobby Coffee Table",
+              "Position": "20,420,0",
+              "Rotation": "0,0,0,1",
+              "Scale": "1,1,1",
+              "Tags": "",
+              "Enabled": true,
+              "NetworkMode": 2,
+              "NetworkFlags": 0,
+              "NetworkOrphaned": 0,
+              "NetworkTransmit": true,
+              "OwnerTransfer": 1,
+              "Components": [
+                {
+                  "__type": "Sandbox.ModelRenderer",
+                  "__guid": "11578831-e46b-49cd-8206-7730c0d6361c",
+                  "__enabled": true,
+                  "Flags": 0,
+                  "BodyGroups": 18446744073709551615,
+                  "CreateAttachments": false,
+                  "LightmapOffset": null,
+                  "LodOverride": null,
+                  "MaterialGroup": null,
+                  "MaterialOverride": null,
+                  "Materials": null,
+                  "Model": {
+                    "Id": "c2ed6f1c-91c1-41c4-acb0-3555fc3ce9cb",
+                    "Path": "models/props/trim_sheets/table/coffeetable_a.vmdl"
+                  },
+                  "OnComponentDestroy": null,
+                  "OnComponentDisabled": null,
+                  "OnComponentEnabled": null,
+                  "OnComponentFixedUpdate": null,
+                  "OnComponentStart": null,
+                  "OnComponentUpdate": null,
+                  "RenderOptions": {
+                    "GameLayer": true,
+                    "OverlayLayer": false,
+                    "BloomLayer": false,
+                    "AfterUILayer": false
+                  },
+                  "RenderType": "On",
+                  "Tint": "1,1,1,1"
+                },
+                {
+                  "__type": "Sandbox.ModelCollider",
+                  "__guid": "f317b48c-d21e-4ae3-80b3-7429d15d69da",
+                  "__enabled": true,
+                  "Flags": 0,
+                  "ColliderFlags": 0,
+                  "Elasticity": null,
+                  "Friction": null,
+                  "IsTrigger": false,
+                  "Model": {
+                    "Id": "c2ed6f1c-91c1-41c4-acb0-3555fc3ce9cb",
+                    "Path": "models/props/trim_sheets/table/coffeetable_a.vmdl"
+                  },
+                  "OnComponentDestroy": null,
+                  "OnComponentDisabled": null,
+                  "OnComponentEnabled": null,
+                  "OnComponentFixedUpdate": null,
+                  "OnComponentStart": null,
+                  "OnComponentUpdate": null,
+                  "OnObjectTriggerEnter": null,
+                  "OnObjectTriggerExit": null,
+                  "OnTriggerEnter": null,
+                  "OnTriggerExit": null,
+                  "RollingResistance": null,
+                  "Static": true,
+                  "Surface": null,
+                  "SurfaceVelocity": "0,0,0"
+                }
+              ],
+              "Children": []
+            },
+            {
+              "__guid": "7d1ffb30-d94f-4669-925d-be41d4fa364e",
+              "__version": 2,
+              "Flags": 0,
+              "Name": "Lobby Plant 1",
+              "Position": "-75,330,0",
+              "Rotation": "0,0,0,1",
+              "Scale": "1,1,1",
+              "Tags": "",
+              "Enabled": true,
+              "NetworkMode": 2,
+              "NetworkFlags": 0,
+              "NetworkOrphaned": 0,
+              "NetworkTransmit": true,
+              "OwnerTransfer": 1,
+              "Components": [
+                {
+                  "__type": "Sandbox.ModelRenderer",
+                  "__guid": "01c49445-2b27-4957-9a11-e257a514260d",
+                  "__enabled": true,
+                  "Flags": 0,
+                  "BodyGroups": 18446744073709551615,
+                  "CreateAttachments": false,
+                  "LightmapOffset": null,
+                  "LodOverride": null,
+                  "MaterialGroup": null,
+                  "MaterialOverride": null,
+                  "Materials": null,
+                  "Model": {
+                    "Id": "17e00db8-5043-49a0-a445-fc738177d10d",
+                    "Path": "models/rust_props/office_furniture/potted_plant_a.vmdl"
+                  },
+                  "OnComponentDestroy": null,
+                  "OnComponentDisabled": null,
+                  "OnComponentEnabled": null,
+                  "OnComponentFixedUpdate": null,
+                  "OnComponentStart": null,
+                  "OnComponentUpdate": null,
+                  "RenderOptions": {
+                    "GameLayer": true,
+                    "OverlayLayer": false,
+                    "BloomLayer": false,
+                    "AfterUILayer": false
+                  },
+                  "RenderType": "On",
+                  "Tint": "1,1,1,1"
+                }
+              ],
+              "Children": []
+            },
+            {
+              "__guid": "edc8d54a-a87d-417b-b1fe-e49edfeffad5",
+              "__version": 2,
+              "Flags": 0,
+              "Name": "Lobby Plant 2",
+              "Position": "-75,570,0",
+              "Rotation": "0,0,0,1",
+              "Scale": "1,1,1",
+              "Tags": "",
+              "Enabled": true,
+              "NetworkMode": 2,
+              "NetworkFlags": 0,
+              "NetworkOrphaned": 0,
+              "NetworkTransmit": true,
+              "OwnerTransfer": 1,
+              "Components": [
+                {
+                  "__type": "Sandbox.ModelRenderer",
+                  "__guid": "1265f294-c230-41a5-a205-b7ee2a123ed2",
+                  "__enabled": true,
+                  "Flags": 0,
+                  "BodyGroups": 18446744073709551615,
+                  "CreateAttachments": false,
+                  "LightmapOffset": null,
+                  "LodOverride": null,
+                  "MaterialGroup": null,
+                  "MaterialOverride": null,
+                  "Materials": null,
+                  "Model": {
+                    "Id": "17e00db8-5043-49a0-a445-fc738177d10d",
+                    "Path": "models/rust_props/office_furniture/potted_plant_a.vmdl"
+                  },
+                  "OnComponentDestroy": null,
+                  "OnComponentDisabled": null,
+                  "OnComponentEnabled": null,
+                  "OnComponentFixedUpdate": null,
+                  "OnComponentStart": null,
+                  "OnComponentUpdate": null,
+                  "RenderOptions": {
+                    "GameLayer": true,
+                    "OverlayLayer": false,
+                    "BloomLayer": false,
+                    "AfterUILayer": false
+                  },
+                  "RenderType": "On",
+                  "Tint": "1,1,1,1"
+                }
+              ],
+              "Children": []
+            },
+            {
+              "__guid": "c5e85ba2-e99c-48b4-811b-9ff5490cdf2c",
+              "__version": 2,
+              "Flags": 0,
+              "Name": "Lobby Plant 3",
+              "Position": "470,575,0",
+              "Rotation": "0,0,0,1",
+              "Scale": "1,1,1",
+              "Tags": "",
+              "Enabled": true,
+              "NetworkMode": 2,
+              "NetworkFlags": 0,
+              "NetworkOrphaned": 0,
+              "NetworkTransmit": true,
+              "OwnerTransfer": 1,
+              "Components": [
+                {
+                  "__type": "Sandbox.ModelRenderer",
+                  "__guid": "abec8ba8-6bad-4974-a279-0273767c9bf8",
+                  "__enabled": true,
+                  "Flags": 0,
+                  "BodyGroups": 18446744073709551615,
+                  "CreateAttachments": false,
+                  "LightmapOffset": null,
+                  "LodOverride": null,
+                  "MaterialGroup": null,
+                  "MaterialOverride": null,
+                  "Materials": null,
+                  "Model": {
+                    "Id": "17e00db8-5043-49a0-a445-fc738177d10d",
+                    "Path": "models/rust_props/office_furniture/potted_plant_a.vmdl"
+                  },
+                  "OnComponentDestroy": null,
+                  "OnComponentDisabled": null,
+                  "OnComponentEnabled": null,
+                  "OnComponentFixedUpdate": null,
+                  "OnComponentStart": null,
+                  "OnComponentUpdate": null,
+                  "RenderOptions": {
+                    "GameLayer": true,
+                    "OverlayLayer": false,
+                    "BloomLayer": false,
+                    "AfterUILayer": false
+                  },
+                  "RenderType": "On",
+                  "Tint": "1,1,1,1"
+                }
+              ],
+              "Children": []
+            },
+            {
+              "__guid": "1b82f531-efe0-4f97-b497-bcff7a43cdd3",
+              "__version": 2,
+              "Flags": 0,
+              "Name": "Lobby Water Cooler",
+              "Position": "-85,510,0",
+              "Rotation": "0,0,0,1",
+              "Scale": "1,1,1",
+              "Tags": "",
+              "Enabled": true,
+              "NetworkMode": 2,
+              "NetworkFlags": 0,
+              "NetworkOrphaned": 0,
+              "NetworkTransmit": true,
+              "OwnerTransfer": 1,
+              "Components": [
+                {
+                  "__type": "Sandbox.ModelRenderer",
+                  "__guid": "ca6d6e50-3d87-451d-bbf8-349b234c3e12",
+                  "__enabled": true,
+                  "Flags": 0,
+                  "BodyGroups": 18446744073709551615,
+                  "CreateAttachments": false,
+                  "LightmapOffset": null,
+                  "LodOverride": null,
+                  "MaterialGroup": null,
+                  "MaterialOverride": null,
+                  "Materials": null,
+                  "Model": {
+                    "Id": "76392454-45ed-4196-8cf9-fd249797c294",
+                    "Path": "models/rust_props/office_furniture/water_cooler_a.vmdl"
+                  },
+                  "OnComponentDestroy": null,
+                  "OnComponentDisabled": null,
+                  "OnComponentEnabled": null,
+                  "OnComponentFixedUpdate": null,
+                  "OnComponentStart": null,
+                  "OnComponentUpdate": null,
+                  "RenderOptions": {
+                    "GameLayer": true,
+                    "OverlayLayer": false,
+                    "BloomLayer": false,
+                    "AfterUILayer": false
+                  },
+                  "RenderType": "On",
+                  "Tint": "1,1,1,1"
+                }
+              ],
+              "Children": []
+            },
+            {
+              "__guid": "332698e7-d9ff-4cfc-9bbd-209019d9d3c1",
+              "__version": 2,
+              "Flags": 0,
+              "Name": "Kitchen Fridge",
+              "Position": "870,-470,0",
+              "Rotation": "0,0,1,-4.37113883E-08",
+              "Scale": "1,1,1",
+              "Tags": "",
+              "Enabled": true,
+              "NetworkMode": 2,
+              "NetworkFlags": 0,
+              "NetworkOrphaned": 0,
+              "NetworkTransmit": true,
+              "OwnerTransfer": 1,
+              "Components": [
+                {
+                  "__type": "Sandbox.ModelRenderer",
+                  "__guid": "d67e6e22-f141-4e00-9327-a92819869127",
+                  "__enabled": true,
+                  "Flags": 0,
+                  "BodyGroups": 18446744073709551615,
+                  "CreateAttachments": false,
+                  "LightmapOffset": null,
+                  "LodOverride": null,
+                  "MaterialGroup": null,
+                  "MaterialOverride": null,
+                  "Materials": null,
+                  "Model": {
+                    "Id": "0208012a-0000-0000-50ea-5e10fc000000",
+                    "Path": "models/props/fridge/fridge.vmdl"
+                  },
+                  "OnComponentDestroy": null,
+                  "OnComponentDisabled": null,
+                  "OnComponentEnabled": null,
+                  "OnComponentFixedUpdate": null,
+                  "OnComponentStart": null,
+                  "OnComponentUpdate": null,
+                  "RenderOptions": {
+                    "GameLayer": true,
+                    "OverlayLayer": false,
+                    "BloomLayer": false,
+                    "AfterUILayer": false
+                  },
+                  "RenderType": "On",
+                  "Tint": "1,1,1,1"
+                },
+                {
+                  "__type": "Sandbox.ModelCollider",
+                  "__guid": "a903be17-29a4-4d15-b9fa-d865108c58c9",
+                  "__enabled": true,
+                  "Flags": 0,
+                  "ColliderFlags": 0,
+                  "Elasticity": null,
+                  "Friction": null,
+                  "IsTrigger": false,
+                  "Model": {
+                    "Id": "0208012a-0000-0000-50ea-5e10fc000000",
+                    "Path": "models/props/fridge/fridge.vmdl"
+                  },
+                  "OnComponentDestroy": null,
+                  "OnComponentDisabled": null,
+                  "OnComponentEnabled": null,
+                  "OnComponentFixedUpdate": null,
+                  "OnComponentStart": null,
+                  "OnComponentUpdate": null,
+                  "OnObjectTriggerEnter": null,
+                  "OnObjectTriggerExit": null,
+                  "OnTriggerEnter": null,
+                  "OnTriggerExit": null,
+                  "RollingResistance": null,
+                  "Static": true,
+                  "Surface": null,
+                  "SurfaceVelocity": "0,0,0"
+                }
+              ],
+              "Children": []
+            },
+            {
+              "__guid": "ab85c56c-d869-44cd-b052-521d7c6508ee",
+              "__version": 2,
+              "Flags": 0,
+              "Name": "Kitchen Table",
+              "Position": "750,-130,0",
+              "Rotation": "0,0,0,1",
+              "Scale": "1,1,1",
+              "Tags": "",
+              "Enabled": true,
+              "NetworkMode": 2,
+              "NetworkFlags": 0,
+              "NetworkOrphaned": 0,
+              "NetworkTransmit": true,
+              "OwnerTransfer": 1,
+              "Components": [
+                {
+                  "__type": "Sandbox.ModelRenderer",
+                  "__guid": "d565a7e2-0038-4c9b-9b22-d0a741d17745",
+                  "__enabled": true,
+                  "Flags": 0,
+                  "BodyGroups": 18446744073709551615,
+                  "CreateAttachments": false,
+                  "LightmapOffset": null,
+                  "LodOverride": null,
+                  "MaterialGroup": null,
+                  "MaterialOverride": null,
+                  "Materials": null,
+                  "Model": {
+                    "Id": "020800fa-0000-0000-80e3-5b08fc000000",
+                    "Path": "models/props/trim_sheets/table/table_round_a.vmdl"
+                  },
+                  "OnComponentDestroy": null,
+                  "OnComponentDisabled": null,
+                  "OnComponentEnabled": null,
+                  "OnComponentFixedUpdate": null,
+                  "OnComponentStart": null,
+                  "OnComponentUpdate": null,
+                  "RenderOptions": {
+                    "GameLayer": true,
+                    "OverlayLayer": false,
+                    "BloomLayer": false,
+                    "AfterUILayer": false
+                  },
+                  "RenderType": "On",
+                  "Tint": "1,1,1,1"
+                },
+                {
+                  "__type": "Sandbox.ModelCollider",
+                  "__guid": "89c0b7ed-5e9c-4114-860a-0225c168fc88",
+                  "__enabled": true,
+                  "Flags": 0,
+                  "ColliderFlags": 0,
+                  "Elasticity": null,
+                  "Friction": null,
+                  "IsTrigger": false,
+                  "Model": {
+                    "Id": "020800fa-0000-0000-80e3-5b08fc000000",
+                    "Path": "models/props/trim_sheets/table/table_round_a.vmdl"
+                  },
+                  "OnComponentDestroy": null,
+                  "OnComponentDisabled": null,
+                  "OnComponentEnabled": null,
+                  "OnComponentFixedUpdate": null,
+                  "OnComponentStart": null,
+                  "OnComponentUpdate": null,
+                  "OnObjectTriggerEnter": null,
+                  "OnObjectTriggerExit": null,
+                  "OnTriggerEnter": null,
+                  "OnTriggerExit": null,
+                  "RollingResistance": null,
+                  "Static": true,
+                  "Surface": null,
+                  "SurfaceVelocity": "0,0,0"
+                }
+              ],
+              "Children": []
+            },
+            {
+              "__guid": "c59692a7-ac84-4999-896b-16d53b4116e7",
+              "__version": 2,
+              "Flags": 0,
+              "Name": "Kitchen Chair 1",
+              "Position": "750,-95,0",
+              "Rotation": "0,0,-0.707106769,0.707106769",
+              "Scale": "1,1,1",
+              "Tags": "",
+              "Enabled": true,
+              "NetworkMode": 2,
+              "NetworkFlags": 0,
+              "NetworkOrphaned": 0,
+              "NetworkTransmit": true,
+              "OwnerTransfer": 1,
+              "Components": [
+                {
+                  "__type": "Sandbox.ModelRenderer",
+                  "__guid": "d5f01d8d-c76e-46af-b9ce-e63fdd673174",
+                  "__enabled": true,
+                  "Flags": 0,
+                  "BodyGroups": 18446744073709551615,
+                  "CreateAttachments": false,
+                  "LightmapOffset": null,
+                  "LodOverride": null,
+                  "MaterialGroup": null,
+                  "MaterialOverride": null,
+                  "Materials": null,
+                  "Model": {
+                    "Id": "43bef30f-af99-4265-94b9-975603ad31c8",
+                    "Path": "models/rust_props/wooden_furniture/chair_a.vmdl"
+                  },
+                  "OnComponentDestroy": null,
+                  "OnComponentDisabled": null,
+                  "OnComponentEnabled": null,
+                  "OnComponentFixedUpdate": null,
+                  "OnComponentStart": null,
+                  "OnComponentUpdate": null,
+                  "RenderOptions": {
+                    "GameLayer": true,
+                    "OverlayLayer": false,
+                    "BloomLayer": false,
+                    "AfterUILayer": false
+                  },
+                  "RenderType": "On",
+                  "Tint": "1,1,1,1"
+                }
+              ],
+              "Children": []
+            },
+            {
+              "__guid": "e5218d62-bd06-43fa-9004-54dc6af3cf7e",
+              "__version": 2,
+              "Flags": 0,
+              "Name": "Kitchen Chair 2",
+              "Position": "715,-140,0",
+              "Rotation": "0,0,0,1",
+              "Scale": "1,1,1",
+              "Tags": "",
+              "Enabled": true,
+              "NetworkMode": 2,
+              "NetworkFlags": 0,
+              "NetworkOrphaned": 0,
+              "NetworkTransmit": true,
+              "OwnerTransfer": 1,
+              "Components": [
+                {
+                  "__type": "Sandbox.ModelRenderer",
+                  "__guid": "0eed8045-0161-4397-8dcd-b33d0fbe7d43",
+                  "__enabled": true,
+                  "Flags": 0,
+                  "BodyGroups": 18446744073709551615,
+                  "CreateAttachments": false,
+                  "LightmapOffset": null,
+                  "LodOverride": null,
+                  "MaterialGroup": null,
+                  "MaterialOverride": null,
+                  "Materials": null,
+                  "Model": {
+                    "Id": "43bef30f-af99-4265-94b9-975603ad31c8",
+                    "Path": "models/rust_props/wooden_furniture/chair_a.vmdl"
+                  },
+                  "OnComponentDestroy": null,
+                  "OnComponentDisabled": null,
+                  "OnComponentEnabled": null,
+                  "OnComponentFixedUpdate": null,
+                  "OnComponentStart": null,
+                  "OnComponentUpdate": null,
+                  "RenderOptions": {
+                    "GameLayer": true,
+                    "OverlayLayer": false,
+                    "BloomLayer": false,
+                    "AfterUILayer": false
+                  },
+                  "RenderType": "On",
+                  "Tint": "1,1,1,1"
+                }
+              ],
+              "Children": []
+            },
+            {
+              "__guid": "c6e89931-dc88-435c-83c4-a7c746e17d8e",
+              "__version": 2,
+              "Flags": 0,
+              "Name": "Kitchen Chair 3",
+              "Position": "785,-140,0",
+              "Rotation": "0,0,1,-4.37113883E-08",
+              "Scale": "1,1,1",
+              "Tags": "",
+              "Enabled": true,
+              "NetworkMode": 2,
+              "NetworkFlags": 0,
+              "NetworkOrphaned": 0,
+              "NetworkTransmit": true,
+              "OwnerTransfer": 1,
+              "Components": [
+                {
+                  "__type": "Sandbox.ModelRenderer",
+                  "__guid": "db74c431-f933-44ce-af42-039128b8cde2",
+                  "__enabled": true,
+                  "Flags": 0,
+                  "BodyGroups": 18446744073709551615,
+                  "CreateAttachments": false,
+                  "LightmapOffset": null,
+                  "LodOverride": null,
+                  "MaterialGroup": null,
+                  "MaterialOverride": null,
+                  "Materials": null,
+                  "Model": {
+                    "Id": "43bef30f-af99-4265-94b9-975603ad31c8",
+                    "Path": "models/rust_props/wooden_furniture/chair_a.vmdl"
+                  },
+                  "OnComponentDestroy": null,
+                  "OnComponentDisabled": null,
+                  "OnComponentEnabled": null,
+                  "OnComponentFixedUpdate": null,
+                  "OnComponentStart": null,
+                  "OnComponentUpdate": null,
+                  "RenderOptions": {
+                    "GameLayer": true,
+                    "OverlayLayer": false,
+                    "BloomLayer": false,
+                    "AfterUILayer": false
+                  },
+                  "RenderType": "On",
+                  "Tint": "1,1,1,1"
+                }
+              ],
+              "Children": []
+            },
+            {
+              "__guid": "d4529a51-23e7-4f7c-a6ca-aae6c1ac0c06",
+              "__version": 2,
+              "Flags": 0,
+              "Name": "Kitchen Microwave",
+              "Position": "882,-200,36",
+              "Rotation": "0,0,1,-4.37113883E-08",
+              "Scale": "1,1,1",
+              "Tags": "",
+              "Enabled": true,
+              "NetworkMode": 2,
+              "NetworkFlags": 0,
+              "NetworkOrphaned": 0,
+              "NetworkTransmit": true,
+              "OwnerTransfer": 1,
+              "Components": [
+                {
+                  "__type": "Sandbox.ModelRenderer",
+                  "__guid": "de9513df-a001-4cc1-8323-a4f433f8dc32",
+                  "__enabled": true,
+                  "Flags": 0,
+                  "BodyGroups": 18446744073709551615,
+                  "CreateAttachments": false,
+                  "LightmapOffset": null,
+                  "LodOverride": null,
+                  "MaterialGroup": null,
+                  "MaterialOverride": null,
+                  "Materials": null,
+                  "Model": {
+                    "Id": "02080108-0000-0000-d0e7-de11fc000000",
+                    "Path": "models/props/microwave/microwave.vmdl"
+                  },
+                  "OnComponentDestroy": null,
+                  "OnComponentDisabled": null,
+                  "OnComponentEnabled": null,
+                  "OnComponentFixedUpdate": null,
+                  "OnComponentStart": null,
+                  "OnComponentUpdate": null,
+                  "RenderOptions": {
+                    "GameLayer": true,
+                    "OverlayLayer": false,
+                    "BloomLayer": false,
+                    "AfterUILayer": false
+                  },
+                  "RenderType": "On",
+                  "Tint": "1,1,1,1"
+                }
+              ],
+              "Children": []
+            },
+            {
+              "__guid": "07eb63dc-e9b2-4ec6-9959-632528ab2ea3",
+              "__version": 2,
+              "Flags": 0,
+              "Name": "Kitchen Plant",
+              "Position": "625,-30,0",
+              "Rotation": "0,0,0,1",
+              "Scale": "1,1,1",
+              "Tags": "",
+              "Enabled": true,
+              "NetworkMode": 2,
+              "NetworkFlags": 0,
+              "NetworkOrphaned": 0,
+              "NetworkTransmit": true,
+              "OwnerTransfer": 1,
+              "Components": [
+                {
+                  "__type": "Sandbox.ModelRenderer",
+                  "__guid": "e7948dd7-1a69-4b51-9be5-4c54b01efe4d",
+                  "__enabled": true,
+                  "Flags": 0,
+                  "BodyGroups": 18446744073709551615,
+                  "CreateAttachments": false,
+                  "LightmapOffset": null,
+                  "LodOverride": null,
+                  "MaterialGroup": null,
+                  "MaterialOverride": null,
+                  "Materials": null,
+                  "Model": {
+                    "Id": "17e00db8-5043-49a0-a445-fc738177d10d",
+                    "Path": "models/rust_props/office_furniture/potted_plant_a.vmdl"
+                  },
+                  "OnComponentDestroy": null,
+                  "OnComponentDisabled": null,
+                  "OnComponentEnabled": null,
+                  "OnComponentFixedUpdate": null,
+                  "OnComponentStart": null,
+                  "OnComponentUpdate": null,
+                  "RenderOptions": {
+                    "GameLayer": true,
+                    "OverlayLayer": false,
+                    "BloomLayer": false,
+                    "AfterUILayer": false
+                  },
+                  "RenderType": "On",
+                  "Tint": "1,1,1,1"
+                }
+              ],
+              "Children": []
+            },
+            {
+              "__guid": "de659f53-ad2f-4f3a-886d-506a8d1b9634",
+              "__version": 2,
+              "Flags": 0,
+              "Name": "Office Filing Cabinet 1",
+              "Position": "-195,-470,0",
+              "Rotation": "0,0,0,1",
+              "Scale": "1,1,1",
+              "Tags": "",
+              "Enabled": true,
+              "NetworkMode": 2,
+              "NetworkFlags": 0,
+              "NetworkOrphaned": 0,
+              "NetworkTransmit": true,
+              "OwnerTransfer": 1,
+              "Components": [
+                {
+                  "__type": "Sandbox.ModelRenderer",
+                  "__guid": "d4342d88-8fa4-4568-bea1-5790fe4b42e5",
+                  "__enabled": true,
+                  "Flags": 0,
+                  "BodyGroups": 18446744073709551615,
+                  "CreateAttachments": false,
+                  "LightmapOffset": null,
+                  "LodOverride": null,
+                  "MaterialGroup": null,
+                  "MaterialOverride": null,
+                  "Materials": null,
+                  "Model": {
+                    "Id": "111eeb98-00fc-0000-cc00-000000000000",
+                    "Path": "models/props/trim_sheets/cabinets/filing_cabinet_01.vmdl"
+                  },
+                  "OnComponentDestroy": null,
+                  "OnComponentDisabled": null,
+                  "OnComponentEnabled": null,
+                  "OnComponentFixedUpdate": null,
+                  "OnComponentStart": null,
+                  "OnComponentUpdate": null,
+                  "RenderOptions": {
+                    "GameLayer": true,
+                    "OverlayLayer": false,
+                    "BloomLayer": false,
+                    "AfterUILayer": false
+                  },
+                  "RenderType": "On",
+                  "Tint": "1,1,1,1"
+                },
+                {
+                  "__type": "Sandbox.ModelCollider",
+                  "__guid": "098384e8-69ed-4b29-bce9-b1a46dd42209",
+                  "__enabled": true,
+                  "Flags": 0,
+                  "ColliderFlags": 0,
+                  "Elasticity": null,
+                  "Friction": null,
+                  "IsTrigger": false,
+                  "Model": {
+                    "Id": "111eeb98-00fc-0000-cc00-000000000000",
+                    "Path": "models/props/trim_sheets/cabinets/filing_cabinet_01.vmdl"
+                  },
+                  "OnComponentDestroy": null,
+                  "OnComponentDisabled": null,
+                  "OnComponentEnabled": null,
+                  "OnComponentFixedUpdate": null,
+                  "OnComponentStart": null,
+                  "OnComponentUpdate": null,
+                  "OnObjectTriggerEnter": null,
+                  "OnObjectTriggerExit": null,
+                  "OnTriggerEnter": null,
+                  "OnTriggerExit": null,
+                  "RollingResistance": null,
+                  "Static": true,
+                  "Surface": null,
+                  "SurfaceVelocity": "0,0,0"
+                }
+              ],
+              "Children": []
+            },
+            {
+              "__guid": "714be4c7-4421-4652-b8b6-d4b92b783089",
+              "__version": 2,
+              "Flags": 0,
+              "Name": "Office Filing Cabinet 2",
+              "Position": "-195,-449,0",
+              "Rotation": "0,0,0,1",
+              "Scale": "1,1,1",
+              "Tags": "",
+              "Enabled": true,
+              "NetworkMode": 2,
+              "NetworkFlags": 0,
+              "NetworkOrphaned": 0,
+              "NetworkTransmit": true,
+              "OwnerTransfer": 1,
+              "Components": [
+                {
+                  "__type": "Sandbox.ModelRenderer",
+                  "__guid": "534fecb3-b452-44d8-b959-6a1168c71158",
+                  "__enabled": true,
+                  "Flags": 0,
+                  "BodyGroups": 18446744073709551615,
+                  "CreateAttachments": false,
+                  "LightmapOffset": null,
+                  "LodOverride": null,
+                  "MaterialGroup": null,
+                  "MaterialOverride": null,
+                  "Materials": null,
+                  "Model": {
+                    "Id": "111eeb98-00fc-0000-cc00-000000000000",
+                    "Path": "models/props/trim_sheets/cabinets/filing_cabinet_01.vmdl"
+                  },
+                  "OnComponentDestroy": null,
+                  "OnComponentDisabled": null,
+                  "OnComponentEnabled": null,
+                  "OnComponentFixedUpdate": null,
+                  "OnComponentStart": null,
+                  "OnComponentUpdate": null,
+                  "RenderOptions": {
+                    "GameLayer": true,
+                    "OverlayLayer": false,
+                    "BloomLayer": false,
+                    "AfterUILayer": false
+                  },
+                  "RenderType": "On",
+                  "Tint": "1,1,1,1"
+                },
+                {
+                  "__type": "Sandbox.ModelCollider",
+                  "__guid": "77591c6e-68d0-4d52-9651-094e745ecccf",
+                  "__enabled": true,
+                  "Flags": 0,
+                  "ColliderFlags": 0,
+                  "Elasticity": null,
+                  "Friction": null,
+                  "IsTrigger": false,
+                  "Model": {
+                    "Id": "111eeb98-00fc-0000-cc00-000000000000",
+                    "Path": "models/props/trim_sheets/cabinets/filing_cabinet_01.vmdl"
+                  },
+                  "OnComponentDestroy": null,
+                  "OnComponentDisabled": null,
+                  "OnComponentEnabled": null,
+                  "OnComponentFixedUpdate": null,
+                  "OnComponentStart": null,
+                  "OnComponentUpdate": null,
+                  "OnObjectTriggerEnter": null,
+                  "OnObjectTriggerExit": null,
+                  "OnTriggerEnter": null,
+                  "OnTriggerExit": null,
+                  "RollingResistance": null,
+                  "Static": true,
+                  "Surface": null,
+                  "SurfaceVelocity": "0,0,0"
+                }
+              ],
+              "Children": []
+            },
+            {
+              "__guid": "1fa09dba-5682-4434-b53d-3328647785d0",
+              "__version": 2,
+              "Flags": 0,
+              "Name": "Office Filing Cabinet 3",
+              "Position": "-195,-428,0",
+              "Rotation": "0,0,0,1",
+              "Scale": "1,1,1",
+              "Tags": "",
+              "Enabled": true,
+              "NetworkMode": 2,
+              "NetworkFlags": 0,
+              "NetworkOrphaned": 0,
+              "NetworkTransmit": true,
+              "OwnerTransfer": 1,
+              "Components": [
+                {
+                  "__type": "Sandbox.ModelRenderer",
+                  "__guid": "5756b236-9d85-4ee3-a9fa-3be0d34a018c",
+                  "__enabled": true,
+                  "Flags": 0,
+                  "BodyGroups": 18446744073709551615,
+                  "CreateAttachments": false,
+                  "LightmapOffset": null,
+                  "LodOverride": null,
+                  "MaterialGroup": null,
+                  "MaterialOverride": null,
+                  "Materials": null,
+                  "Model": {
+                    "Id": "111eeb98-00fc-0000-cc00-000000000000",
+                    "Path": "models/props/trim_sheets/cabinets/filing_cabinet_01.vmdl"
+                  },
+                  "OnComponentDestroy": null,
+                  "OnComponentDisabled": null,
+                  "OnComponentEnabled": null,
+                  "OnComponentFixedUpdate": null,
+                  "OnComponentStart": null,
+                  "OnComponentUpdate": null,
+                  "RenderOptions": {
+                    "GameLayer": true,
+                    "OverlayLayer": false,
+                    "BloomLayer": false,
+                    "AfterUILayer": false
+                  },
+                  "RenderType": "On",
+                  "Tint": "1,1,1,1"
+                },
+                {
+                  "__type": "Sandbox.ModelCollider",
+                  "__guid": "cb4a208c-f4da-459d-9107-34313dd89c15",
+                  "__enabled": true,
+                  "Flags": 0,
+                  "ColliderFlags": 0,
+                  "Elasticity": null,
+                  "Friction": null,
+                  "IsTrigger": false,
+                  "Model": {
+                    "Id": "111eeb98-00fc-0000-cc00-000000000000",
+                    "Path": "models/props/trim_sheets/cabinets/filing_cabinet_01.vmdl"
+                  },
+                  "OnComponentDestroy": null,
+                  "OnComponentDisabled": null,
+                  "OnComponentEnabled": null,
+                  "OnComponentFixedUpdate": null,
+                  "OnComponentStart": null,
+                  "OnComponentUpdate": null,
+                  "OnObjectTriggerEnter": null,
+                  "OnObjectTriggerExit": null,
+                  "OnTriggerEnter": null,
+                  "OnTriggerExit": null,
+                  "RollingResistance": null,
+                  "Static": true,
+                  "Surface": null,
+                  "SurfaceVelocity": "0,0,0"
+                }
+              ],
+              "Children": []
+            },
+            {
+              "__guid": "07c3da19-0cd5-4844-ba73-f399c5d4873a",
+              "__version": 2,
+              "Flags": 0,
+              "Name": "Office Plant 1",
+              "Position": "570,-475,0",
+              "Rotation": "0,0,0,1",
+              "Scale": "1,1,1",
+              "Tags": "",
+              "Enabled": true,
+              "NetworkMode": 2,
+              "NetworkFlags": 0,
+              "NetworkOrphaned": 0,
+              "NetworkTransmit": true,
+              "OwnerTransfer": 1,
+              "Components": [
+                {
+                  "__type": "Sandbox.ModelRenderer",
+                  "__guid": "b7797325-07db-4209-9f94-ac3ab9884b57",
+                  "__enabled": true,
+                  "Flags": 0,
+                  "BodyGroups": 18446744073709551615,
+                  "CreateAttachments": false,
+                  "LightmapOffset": null,
+                  "LodOverride": null,
+                  "MaterialGroup": null,
+                  "MaterialOverride": null,
+                  "Materials": null,
+                  "Model": {
+                    "Id": "17e00db8-5043-49a0-a445-fc738177d10d",
+                    "Path": "models/rust_props/office_furniture/potted_plant_a.vmdl"
+                  },
+                  "OnComponentDestroy": null,
+                  "OnComponentDisabled": null,
+                  "OnComponentEnabled": null,
+                  "OnComponentFixedUpdate": null,
+                  "OnComponentStart": null,
+                  "OnComponentUpdate": null,
+                  "RenderOptions": {
+                    "GameLayer": true,
+                    "OverlayLayer": false,
+                    "BloomLayer": false,
+                    "AfterUILayer": false
+                  },
+                  "RenderType": "On",
+                  "Tint": "1,1,1,1"
+                }
+              ],
+              "Children": []
+            },
+            {
+              "__guid": "20c6c090-3f80-48b8-870a-bb5d304633fa",
+              "__version": 2,
+              "Flags": 0,
+              "Name": "Office Plant 2",
+              "Position": "-170,-30,0",
+              "Rotation": "0,0,0,1",
+              "Scale": "1,1,1",
+              "Tags": "",
+              "Enabled": true,
+              "NetworkMode": 2,
+              "NetworkFlags": 0,
+              "NetworkOrphaned": 0,
+              "NetworkTransmit": true,
+              "OwnerTransfer": 1,
+              "Components": [
+                {
+                  "__type": "Sandbox.ModelRenderer",
+                  "__guid": "bfcf173d-bccc-4b11-9899-5be9e6b381f5",
+                  "__enabled": true,
+                  "Flags": 0,
+                  "BodyGroups": 18446744073709551615,
+                  "CreateAttachments": false,
+                  "LightmapOffset": null,
+                  "LodOverride": null,
+                  "MaterialGroup": null,
+                  "MaterialOverride": null,
+                  "Materials": null,
+                  "Model": {
+                    "Id": "17e00db8-5043-49a0-a445-fc738177d10d",
+                    "Path": "models/rust_props/office_furniture/potted_plant_a.vmdl"
+                  },
+                  "OnComponentDestroy": null,
+                  "OnComponentDisabled": null,
+                  "OnComponentEnabled": null,
+                  "OnComponentFixedUpdate": null,
+                  "OnComponentStart": null,
+                  "OnComponentUpdate": null,
+                  "RenderOptions": {
+                    "GameLayer": true,
+                    "OverlayLayer": false,
+                    "BloomLayer": false,
+                    "AfterUILayer": false
+                  },
+                  "RenderType": "On",
+                  "Tint": "1,1,1,1"
+                }
+              ],
+              "Children": []
+            },
+            {
+              "__guid": "65705137-06cc-470f-9c2c-4dc5247391ee",
+              "__version": 2,
+              "Flags": 0,
+              "Name": "Office Plant 3",
+              "Position": "300,-475,0",
+              "Rotation": "0,0,0,1",
+              "Scale": "1,1,1",
+              "Tags": "",
+              "Enabled": true,
+              "NetworkMode": 2,
+              "NetworkFlags": 0,
+              "NetworkOrphaned": 0,
+              "NetworkTransmit": true,
+              "OwnerTransfer": 1,
+              "Components": [
+                {
+                  "__type": "Sandbox.ModelRenderer",
+                  "__guid": "e2787a21-22b6-41f7-b632-401a24484928",
+                  "__enabled": true,
+                  "Flags": 0,
+                  "BodyGroups": 18446744073709551615,
+                  "CreateAttachments": false,
+                  "LightmapOffset": null,
+                  "LodOverride": null,
+                  "MaterialGroup": null,
+                  "MaterialOverride": null,
+                  "Materials": null,
+                  "Model": {
+                    "Id": "17e00db8-5043-49a0-a445-fc738177d10d",
+                    "Path": "models/rust_props/office_furniture/potted_plant_a.vmdl"
+                  },
+                  "OnComponentDestroy": null,
+                  "OnComponentDisabled": null,
+                  "OnComponentEnabled": null,
+                  "OnComponentFixedUpdate": null,
+                  "OnComponentStart": null,
+                  "OnComponentUpdate": null,
+                  "RenderOptions": {
+                    "GameLayer": true,
+                    "OverlayLayer": false,
+                    "BloomLayer": false,
+                    "AfterUILayer": false
+                  },
+                  "RenderType": "On",
+                  "Tint": "1,1,1,1"
+                }
+              ],
+              "Children": []
+            },
+            {
+              "__guid": "60f59f8a-4d79-403d-baf6-e61b5a14a1a5",
+              "__version": 2,
+              "Flags": 0,
+              "Name": "Hall Plant",
+              "Position": "-470,270,0",
+              "Rotation": "0,0,0,1",
+              "Scale": "1,1,1",
+              "Tags": "",
+              "Enabled": true,
+              "NetworkMode": 2,
+              "NetworkFlags": 0,
+              "NetworkOrphaned": 0,
+              "NetworkTransmit": true,
+              "OwnerTransfer": 1,
+              "Components": [
+                {
+                  "__type": "Sandbox.ModelRenderer",
+                  "__guid": "7eec00c8-6dbe-45c7-9e7b-1a42c7d89fe7",
+                  "__enabled": true,
+                  "Flags": 0,
+                  "BodyGroups": 18446744073709551615,
+                  "CreateAttachments": false,
+                  "LightmapOffset": null,
+                  "LodOverride": null,
+                  "MaterialGroup": null,
+                  "MaterialOverride": null,
+                  "Materials": null,
+                  "Model": {
+                    "Id": "17e00db8-5043-49a0-a445-fc738177d10d",
+                    "Path": "models/rust_props/office_furniture/potted_plant_a.vmdl"
+                  },
+                  "OnComponentDestroy": null,
+                  "OnComponentDisabled": null,
+                  "OnComponentEnabled": null,
+                  "OnComponentFixedUpdate": null,
+                  "OnComponentStart": null,
+                  "OnComponentUpdate": null,
+                  "RenderOptions": {
+                    "GameLayer": true,
+                    "OverlayLayer": false,
+                    "BloomLayer": false,
+                    "AfterUILayer": false
+                  },
+                  "RenderType": "On",
+                  "Tint": "1,1,1,1"
+                }
+              ],
+              "Children": []
+            },
+            {
+              "__guid": "e8bd090c-8660-465e-83b7-2da289c4c979",
+              "__version": 2,
+              "Flags": 0,
+              "Name": "Floor 2 Corridor Plant 1",
+              "Position": "-475,275,128",
+              "Rotation": "0,0,0,1",
+              "Scale": "1,1,1",
+              "Tags": "",
+              "Enabled": true,
+              "NetworkMode": 2,
+              "NetworkFlags": 0,
+              "NetworkOrphaned": 0,
+              "NetworkTransmit": true,
+              "OwnerTransfer": 1,
+              "Components": [
+                {
+                  "__type": "Sandbox.ModelRenderer",
+                  "__guid": "3a1b6ae6-75d0-44fd-8dd8-dead4c64af8f",
+                  "__enabled": true,
+                  "Flags": 0,
+                  "BodyGroups": 18446744073709551615,
+                  "CreateAttachments": false,
+                  "LightmapOffset": null,
+                  "LodOverride": null,
+                  "MaterialGroup": null,
+                  "MaterialOverride": null,
+                  "Materials": null,
+                  "Model": {
+                    "Id": "17e00db8-5043-49a0-a445-fc738177d10d",
+                    "Path": "models/rust_props/office_furniture/potted_plant_a.vmdl"
+                  },
+                  "OnComponentDestroy": null,
+                  "OnComponentDisabled": null,
+                  "OnComponentEnabled": null,
+                  "OnComponentFixedUpdate": null,
+                  "OnComponentStart": null,
+                  "OnComponentUpdate": null,
+                  "RenderOptions": {
+                    "GameLayer": true,
+                    "OverlayLayer": false,
+                    "BloomLayer": false,
+                    "AfterUILayer": false
+                  },
+                  "RenderType": "On",
+                  "Tint": "1,1,1,1"
+                }
+              ],
+              "Children": []
+            },
+            {
+              "__guid": "b67eda01-c732-40b7-8325-1d2ca4e96625",
+              "__version": 2,
+              "Flags": 0,
+              "Name": "Floor 2 Corridor Plant 2",
+              "Position": "520,200,128",
+              "Rotation": "0,0,0,1",
+              "Scale": "1,1,1",
+              "Tags": "",
+              "Enabled": true,
+              "NetworkMode": 2,
+              "NetworkFlags": 0,
+              "NetworkOrphaned": 0,
+              "NetworkTransmit": true,
+              "OwnerTransfer": 1,
+              "Components": [
+                {
+                  "__type": "Sandbox.ModelRenderer",
+                  "__guid": "975c451b-741c-4080-92a8-76f3e0c67532",
+                  "__enabled": true,
+                  "Flags": 0,
+                  "BodyGroups": 18446744073709551615,
+                  "CreateAttachments": false,
+                  "LightmapOffset": null,
+                  "LodOverride": null,
+                  "MaterialGroup": null,
+                  "MaterialOverride": null,
+                  "Materials": null,
+                  "Model": {
+                    "Id": "17e00db8-5043-49a0-a445-fc738177d10d",
+                    "Path": "models/rust_props/office_furniture/potted_plant_a.vmdl"
+                  },
+                  "OnComponentDestroy": null,
+                  "OnComponentDisabled": null,
+                  "OnComponentEnabled": null,
+                  "OnComponentFixedUpdate": null,
+                  "OnComponentStart": null,
+                  "OnComponentUpdate": null,
+                  "RenderOptions": {
+                    "GameLayer": true,
+                    "OverlayLayer": false,
+                    "BloomLayer": false,
+                    "AfterUILayer": false
+                  },
+                  "RenderType": "On",
+                  "Tint": "1,1,1,1"
+                }
+              ],
+              "Children": []
+            }
+          ]
         }
       ]
+    },
+    {
+      "__guid": "7b4e7f0d-f800-4a98-89c3-74ea1879f72c",
+      "__version": 2,
+      "Flags": 0,
+      "Name": "Counter Mesh",
+      "Position": "880,-250,18",
+      "Rotation": "0,0,0,1",
+      "Scale": "1,1,1",
+      "Tags": "world",
+      "Enabled": true,
+      "NetworkMode": 2,
+      "NetworkFlags": 0,
+      "NetworkOrphaned": 0,
+      "NetworkTransmit": true,
+      "OwnerTransfer": 1,
+      "Components": [
+        {
+          "__type": "Sandbox.MeshComponent",
+          "__guid": "33f59ace-d949-4380-9678-4628f74fcff3",
+          "__enabled": true,
+          "Flags": 0,
+          "ColliderFlags": 0,
+          "Collision": "None",
+          "Color": "1,1,1,1",
+          "DisabledInLowQuality": false,
+          "Elasticity": null,
+          "Friction": null,
+          "HideInGame": false,
+          "IsTrigger": false,
+          "LightmapOffset": null,
+          "Mesh": {
+            "Data": {
+              "$blob": "6e143574-fd37-85f7-9511-8ef79d65436a"
+            },
+            "Materials": [
+              "materials/concrete/floor/concrete_polished_01.vmat",
+              "materials/wood/floor/floor_laminate_a.vmat"
+            ]
+          },
+          "OnComponentDestroy": null,
+          "OnComponentDisabled": null,
+          "OnComponentEnabled": null,
+          "OnComponentFixedUpdate": null,
+          "OnComponentStart": null,
+          "OnComponentUpdate": null,
+          "OnObjectTriggerEnter": null,
+          "OnObjectTriggerExit": null,
+          "OnTriggerEnter": null,
+          "OnTriggerExit": null,
+          "RenderOrder": 0,
+          "RenderType": "On",
+          "RollingResistance": null,
+          "SmoothingAngle": 0,
+          "Static": true,
+          "Surface": null,
+          "SurfaceVelocity": "0,0,0"
+        }
+      ],
+      "Children": []
     }
   ],
   "SceneProperties": {
@@ -62112,29 +64715,41 @@
   "Title": "map",
   "Description": null,
   "__references": [
+    "facepunch.blackbin#10968",
     "facepunch.bulkhead_light#441672",
     "facepunch.carpet_a#440928",
     "facepunch.carpet_b#440931",
     "facepunch.carpet_c#440932",
     "facepunch.ceiling_halogen#442321",
     "facepunch.ceiling_plaster_01#441244",
+    "facepunch.coffeetablea#444520",
     "facepunch.concrete_ceiling#440780",
     "facepunch.concrete_pol_01#440788",
+    "facepunch.filing_cabinet_01#442101",
     "facepunch.floor_concrete_a#440794",
     "facepunch.floor_lino#440968",
     "facepunch.floor_tile_marble#440994",
     "facepunch.floorlaminatea#441424",
     "facepunch.floortilec#440991",
-    "facepunch.glass_a#465360",
+    "facepunch.fridge#441833",
+    "facepunch.microwave#441881",
     "facepunch.office_ceiling_a#441007",
     "facepunch.office_ceiling_b#441004",
+    "facepunch.office_desk#442485",
     "facepunch.pendant_light#441961",
     "facepunch.plasterd#441256",
     "facepunch.railing_stairs_a_128#441613",
     "facepunch.railing#442503",
+    "facepunch.tablerounda#444521",
     "facepunch.wall_brick_new#441067",
     "facepunch.wall_brick_paint#441076",
-    "rust.rugstraighta#286593"
+    "facepunch.wooden_desk_01#442110",
+    "rust.chair_a#303586",
+    "rust.checkindesk#303602",
+    "rust.pottedplanta#285249",
+    "rust.rugstraighta#286593",
+    "rust.sofa#285397",
+    "rust.watercoolera#285487"
   ],
   "__version": 3
 }
