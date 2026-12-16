@@ -21,3 +21,6 @@ code/Properties/*
 
 # Exported / standalone games
 Exports/
+
+# Local notes (not for Git)
+notatki.txt
