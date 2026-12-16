@@ -1,0 +1,176 @@
+{
+  "RootObject": {
+    "__guid": "2f31945b-c74c-43d0-8c74-6386307d2a54",
+    "Flags": 0,
+    "Name": "Cup",
+    "Position": "0,0,0",
+    "Enabled": true,
+    "Components": [
+      {
+        "__type": "Draggable",
+        "__guid": "c409879f-a181-49ab-a186-72f9a9d7abe1",
+        "ItemType": "Cup",
+        "FollowSpeed": 25,
+        "ReturnsHome": false
+      },
+      {
+        "__type": "CoffeeCup",
+        "__guid": "08daed92-de0f-49f4-b5e7-396f2c65f9aa",
+        "FloorHeight": 0.4,
+        "InnerHeight": 3.9
+      },
+      {
+        "__type": "Sandbox.BoxCollider",
+        "__guid": "0666a278-4816-4108-b8f0-5e56e2074657",
+        "Center": "0,0,2.25",
+        "IsTrigger": false,
+        "Scale": "4,4,4.5",
+        "Static": false
+      }
+    ],
+    "Children": [
+      {
+        "__guid": "9f73af7b-11a0-4e51-bd4e-86c239c6ce9a",
+        "Flags": 0,
+        "Name": "Bottom",
+        "Position": "0,0,0.2",
+        "Enabled": true,
+        "Components": [
+          {
+            "__type": "Sandbox.ModelRenderer",
+            "__guid": "6fe51414-1308-4df5-abdc-25e20e5e2baf",
+            "BodyGroups": 18446744073709551615,
+            "MaterialOverride": "materials/default.vmat",
+            "Model": "models/dev/box.vmdl",
+            "RenderType": "On",
+            "Tint": "0.93,0.93,0.9,1"
+          }
+        ],
+        "Scale": "0.08,0.08,0.008"
+      },
+      {
+        "__guid": "881870f4-951b-4d48-b79b-f14695a0de81",
+        "Flags": 0,
+        "Name": "Wall Front",
+        "Position": "-1.8,0,2.25",
+        "Enabled": true,
+        "Components": [
+          {
+            "__type": "Sandbox.ModelRenderer",
+            "__guid": "dcde50fe-f4ec-4176-982a-35beb88c3a51",
+            "BodyGroups": 18446744073709551615,
+            "MaterialOverride": "materials/default.vmat",
+            "Model": "models/dev/box.vmdl",
+            "RenderType": "On",
+            "Tint": "0.93,0.93,0.9,1"
+          }
+        ],
+        "Scale": "0.008,0.08,0.09"
+      },
+      {
+        "__guid": "a8803370-94b8-4f3c-ac54-4a4b10e92b9b",
+        "Flags": 0,
+        "Name": "Wall Back",
+        "Position": "1.8,0,2.25",
+        "Enabled": true,
+        "Components": [
+          {
+            "__type": "Sandbox.ModelRenderer",
+            "__guid": "f7f5f1c2-1ccc-4463-acbe-167fa586640e",
+            "BodyGroups": 18446744073709551615,
+            "MaterialOverride": "materials/default.vmat",
+            "Model": "models/dev/box.vmdl",
+            "RenderType": "On",
+            "Tint": "0.93,0.93,0.9,1"
+          }
+        ],
+        "Scale": "0.008,0.08,0.09"
+      },
+      {
+        "__guid": "d7e3f734-4e2f-4961-8cb6-2608017ba1b3",
+        "Flags": 0,
+        "Name": "Wall Left",
+        "Position": "0,1.8,2.25",
+        "Enabled": true,
+        "Components": [
+          {
+            "__type": "Sandbox.ModelRenderer",
+            "__guid": "c4485736-53d7-477a-ba4d-9aeb24d0dba9",
+            "BodyGroups": 18446744073709551615,
+            "MaterialOverride": "materials/default.vmat",
+            "Model": "models/dev/box.vmdl",
+            "RenderType": "On",
+            "Tint": "0.93,0.93,0.9,1"
+          }
+        ],
+        "Scale": "0.064,0.008,0.09"
+      },
+      {
+        "__guid": "d130f770-a5eb-481f-a970-97a36e09cefc",
+        "Flags": 0,
+        "Name": "Wall Right",
+        "Position": "0,-1.8,2.25",
+        "Enabled": true,
+        "Components": [
+          {
+            "__type": "Sandbox.ModelRenderer",
+            "__guid": "285e3057-22af-41de-bdf0-c76f2ece78fc",
+            "BodyGroups": 18446744073709551615,
+            "MaterialOverride": "materials/default.vmat",
+            "Model": "models/dev/box.vmdl",
+            "RenderType": "On",
+            "Tint": "0.93,0.93,0.9,1"
+          }
+        ],
+        "Scale": "0.064,0.008,0.09"
+      },
+      {
+        "__guid": "b9fb65c6-a123-47dc-85df-8d03aae4aa9d",
+        "Flags": 0,
+        "Name": "Liquid",
+        "Position": "0,0,2.35",
+        "Enabled": false,
+        "Components": [
+          {
+            "__type": "Sandbox.ModelRenderer",
+            "__guid": "91e4e6f3-328e-4414-81fd-11888313b9ee",
+            "BodyGroups": 18446744073709551615,
+            "MaterialOverride": "materials/default.vmat",
+            "Model": "models/dev/box.vmdl",
+            "RenderType": "On",
+            "Tint": "0.24,0.13,0.07,1"
+          }
+        ],
+        "Scale": "0.064,0.064,0.078",
+        "Tags": "no_highlight"
+      },
+      {
+        "__guid": "477c77b4-1834-42bc-b074-f53b5ff9fc7e",
+        "Flags": 0,
+        "Name": "Lid",
+        "Position": "0,0,4.75",
+        "Enabled": false,
+        "Components": [
+          {
+            "__type": "Sandbox.ModelRenderer",
+            "__guid": "f4124ffd-d2fd-452c-9630-1d33f109c0e9",
+            "BodyGroups": 18446744073709551615,
+            "MaterialOverride": "materials/default.vmat",
+            "Model": "models/dev/box.vmdl",
+            "RenderType": "On",
+            "Tint": "0.3,0.3,0.33,1"
+          }
+        ],
+        "Scale": "0.086,0.086,0.01"
+      }
+    ],
+    "__version": 2
+  },
+  "ResourceVersion": 2,
+  "ShowInMenu": false,
+  "MenuPath": null,
+  "MenuIcon": null,
+  "DontBreakAsTemplate": false,
+  "__references": [],
+  "__version": 2
+}

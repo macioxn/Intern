@@ -1,0 +1,74 @@
+@using Sandbox;
+@using Sandbox.UI;
+@inherits PanelComponent
+
+<root class="@(IsUsable ? "usable" : "")">
+	@if ( Machine is null )
+	{
+		<div class="status">No machine found</div>
+	}
+	else
+	{
+		<div class="menu">
+			@foreach ( var type in CoffeeRecipes.Menu )
+			{
+				var recipe = CoffeeRecipes.Get( type );
+				<div class="choice @(Machine.Selected == type ? "selected" : "")" onclick=@(() => Select( type ))>
+					<div class="name">@recipe.Name</div>
+					<div class="info">@(recipe.Milk > 0 ? $"+{recipe.Milk} Milk" : "Black")</div>
+				</div>
+			}
+		</div>
+
+		<div class="bottom">
+			<div class="status">@Machine.Status</div>
+			<div class="brew @(Machine.CanBrew ? "" : "disabled")" onclick=@(() => Brew())>Brew</div>
+		</div>
+
+		<div class="progress"><div class="bar" style="width: @(Machine.IsBrewing ? (int)(Machine.Progress * 100f) : 0)%;"></div></div>
+	}
+</root>
+
+@code
+{
+	/// <summary>
+	/// The machine this screen drives. Found on the parents when not set.
+	/// </summary>
+	[Property] public CoffeeMachine Machine { get; set; }
+
+	Workstation Station => Components.Get<Workstation>( FindMode.EnabledInSelf | FindMode.InAncestors );
+
+	/// <summary>
+	/// Only clickable while someone works at the station, not with the crosshair from across the room.
+	/// </summary>
+	bool IsUsable => Station?.IsInside ?? false;
+
+	protected override void OnStart()
+	{
+		Machine ??= Components.Get<CoffeeMachine>( FindMode.EnabledInSelf | FindMode.InAncestors );
+	}
+
+	void Select( CoffeeType type )
+	{
+		if ( IsUsable ) Machine?.Select( type );
+	}
+
+	void Brew()
+	{
+		if ( !IsUsable || Machine is null ) return;
+
+		if ( !Machine.HasBeans )
+		{
+			Station?.ShowMessage( "Out of Coffee. Bring more from the Supplies rack in the storage room." );
+			return;
+		}
+
+		Machine.Brew();
+	}
+
+	protected override int BuildHash()
+	{
+		if ( Machine is null ) return 0;
+		return HashCode.Combine( Machine.Selected, Machine.CanBrew, Machine.Status, (int)(Machine.Progress * 100f), IsUsable );
+	}
+}

@@ -1,0 +1,55 @@
+{
+  "RootObject": {
+    "__guid": "67c68df5-7021-4768-a303-73a0a4219807",
+    "Flags": 0,
+    "Name": "Sugar Cube",
+    "Position": "0,0,0",
+    "Enabled": true,
+    "Components": [
+      {
+        "__type": "Draggable",
+        "__guid": "8e6f27ad-9342-44c8-afc0-7595d3585139",
+        "ItemType": "Sugar",
+        "FollowSpeed": 30,
+        "ReturnsHome": false
+      },
+      {
+        "__type": "Sandbox.BoxCollider",
+        "__guid": "7b139e78-01a7-422c-be67-3b8a84d23010",
+        "Center": "0,0,0.6",
+        "IsTrigger": false,
+        "Scale": "1.8,1.8,1.2",
+        "Static": false
+      }
+    ],
+    "Children": [
+      {
+        "__guid": "99aac057-6d3e-40cf-bbea-b708178a039b",
+        "Flags": 0,
+        "Name": "Model",
+        "Position": "0,0,0.6",
+        "Enabled": true,
+        "Components": [
+          {
+            "__type": "Sandbox.ModelRenderer",
+            "__guid": "716b661f-0ef9-47e2-8d8d-15e3d12f4e1d",
+            "BodyGroups": 18446744073709551615,
+            "MaterialOverride": "materials/default.vmat",
+            "Model": "models/dev/box.vmdl",
+            "RenderType": "On",
+            "Tint": "0.98,0.98,0.98,1"
+          }
+        ],
+        "Scale": "0.024,0.024,0.024"
+      }
+    ],
+    "__version": 2
+  },
+  "ResourceVersion": 2,
+  "ShowInMenu": false,
+  "MenuPath": null,
+  "MenuIcon": null,
+  "DontBreakAsTemplate": false,
+  "__references": [],
+  "__version": 2
+}

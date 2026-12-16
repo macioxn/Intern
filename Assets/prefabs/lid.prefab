@@ -1,0 +1,55 @@
+{
+  "RootObject": {
+    "__guid": "96e0b33b-1535-4876-927f-4ea70dca7c37",
+    "Flags": 0,
+    "Name": "Lid",
+    "Position": "0,0,0",
+    "Enabled": true,
+    "Components": [
+      {
+        "__type": "Draggable",
+        "__guid": "b026be0c-e1a0-4b3e-87d8-9f2efd6e4e0d",
+        "ItemType": "Lid",
+        "FollowSpeed": 25,
+        "ReturnsHome": false
+      },
+      {
+        "__type": "Sandbox.BoxCollider",
+        "__guid": "1d3427d6-f581-436c-a19e-7520c2b39b73",
+        "Center": "0,0,0.25",
+        "IsTrigger": false,
+        "Scale": "4.3,4.3,0.5",
+        "Static": false
+      }
+    ],
+    "Children": [
+      {
+        "__guid": "57fc8c53-991c-4c42-b9dd-1d83a4e97d36",
+        "Flags": 0,
+        "Name": "Model",
+        "Position": "0,0,0.25",
+        "Enabled": true,
+        "Components": [
+          {
+            "__type": "Sandbox.ModelRenderer",
+            "__guid": "ffd35e1e-a740-4543-a6aa-b635592b0d54",
+            "BodyGroups": 18446744073709551615,
+            "MaterialOverride": "materials/default.vmat",
+            "Model": "models/dev/box.vmdl",
+            "RenderType": "On",
+            "Tint": "0.3,0.3,0.33,1"
+          }
+        ],
+        "Scale": "0.086,0.086,0.01"
+      }
+    ],
+    "__version": 2
+  },
+  "ResourceVersion": 2,
+  "ShowInMenu": false,
+  "MenuPath": null,
+  "MenuIcon": null,
+  "DontBreakAsTemplate": false,
+  "__references": [],
+  "__version": 2
+}

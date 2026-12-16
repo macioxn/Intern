@@ -1,0 +1,43 @@
+@using Sandbox;
+@using Sandbox.UI;
+@inherits PanelComponent
+
+<root class="@(IsVisible ? "" : "hidden")">
+	@if ( Speech is not null )
+	{
+		<div class="bubble">
+			<div class="speech">@Speech</div>
+			@if ( Source.SpeechPay > 0 )
+			{
+				<div class="pay">@PayText</div>
+			}
+		</div>
+		<div class="tail"></div>
+	}
+	else if ( Source?.Order is not null )
+	{
+		<div class="bubble">
+			<div class="coffee">@Source.Order.Recipe.Name</div>
+			<div class="sugar">@Source.Order.SugarText</div>
+		</div>
+		<div class="tail"></div>
+	}
+</root>
+
+@code
+{
+	/// <summary>
+	/// Whose order this shows. Found on the parents when not set.
+	/// </summary>
+	[Property] public CoffeeCustomer Customer { get; set; }
+
+	CoffeeCustomer Source => Customer ?? Components.Get<CoffeeCustomer>( FindMode.EnabledInSelf | FindMode.InAncestors );
+
+	string Speech => Source?.ActiveSpeech;
+
+	bool IsVisible => Speech is not null || Source?.Order is not null;
+
+	string PayText => $"+${Source.SpeechPay}";
+
+	protected override int BuildHash() => HashCode.Combine( Speech, Source?.SpeechPay, Source?.Order );
+}

@@ -1,0 +1,174 @@
+@using Sandbox;
+@using Sandbox.UI;
+@inherits PanelComponent
+
+<root class="@(IsUsable ? "usable" : "")">
+	<div class="topbar">
+		@if ( View != Page.Home )
+		{
+			<div class="back" onclick=@(() => Open( Page.Home ))><i>arrow_back</i></div>
+		}
+		<div class="page-title">@Title</div>
+	</div>
+
+	@if ( View == Page.Home )
+	{
+		<div class="apps">
+			<div class="app" onclick=@(() => Open( Page.Orders ))>
+				<i>local_shipping</i>
+				<div class="app-name">Order Supplies</div>
+			</div>
+			<div class="app" onclick=@(() => Open( Page.Upgrades ))>
+				<i>upgrade</i>
+				<div class="app-name">Upgrades</div>
+			</div>
+		</div>
+	}
+	else if ( View == Page.Orders )
+	{
+		<div class="table">
+			<div class="row head">
+				<div class="name">Supply</div>
+				<div class="cell">Station</div>
+				<div class="cell">Rack</div>
+				<div class="cell way">On the Way</div>
+				<div class="button-space"></div>
+			</div>
+			@foreach ( var type in Types )
+			{
+				<div class="row">
+					<div class="name">
+						<div class="swatch" style="background-color: @ColorCss( type );"></div>
+						@SupplyInfo.Name( type )
+					</div>
+					<div class="cell @StationClass( type )">@StationText( type )</div>
+					<div class="cell">@RackCount( type )</div>
+					<div class="cell way">@WayText( type )</div>
+					<div class="order @(CanOrder ? "" : "disabled")" onclick=@(() => Order( type ))>Order</div>
+				</div>
+			}
+		</div>
+		<div class="footer">@Footer</div>
+	}
+	else
+	{
+		<div class="empty">No upgrades yet.</div>
+	}
+</root>
+
+@code
+{
+	public enum Page { Home, Orders, Upgrades }
+
+	/// <summary>
+	/// What the screen shows. Back to the desktop whenever nobody is at the computer.
+	/// </summary>
+	public Page View { get; private set; } = Page.Home;
+
+	Workstation Station => Components.Get<Workstation>( FindMode.EnabledInSelf | FindMode.InAncestors );
+
+	SupplyOrders Orders => Components.Get<SupplyOrders>( FindMode.EnabledInSelf | FindMode.InAncestors ) ?? SupplyOrders.Find( Scene );
+
+	/// <summary>
+	/// Only clickable while someone sits at the computer, not with the crosshair from across the room.
+	/// </summary>
+	bool IsUsable => Station?.IsInside ?? false;
+
+	bool CanOrder => Orders?.CanOrder ?? false;
+
+	static readonly SupplyType[] Types = Enum.GetValues<SupplyType>();
+
+	string Title => View switch
+	{
+		Page.Orders => "Order Supplies",
+		Page.Upgrades => "Upgrades",
+		_ => "Desktop",
+	};
+
+	string Footer => Orders is null ? "No supplier found."
+		: CanOrder ? $"Crates arrive at the drop zone {(int)Orders.DeliveryTime} seconds after ordering."
+		: "Too many crates on the way. Wait for one to arrive.";
+
+	public void Open( Page page )
+	{
+		if ( IsUsable ) View = page;
+	}
+
+	void Order( SupplyType type )
+	{
+		if ( !IsUsable || Orders is null ) return;
+
+		if ( Orders.Place( type ) ) Station?.ShowMessage( $"{SupplyInfo.Name( type )} ordered." );
+		else Station?.ShowMessage( "Too many crates on the way. Wait for one to arrive." );
+	}
+
+	IEnumerable<SupplyContainer> Containers( SupplyType type ) => Scene.GetAllComponents<SupplyContainer>().Where( x => x.Type == type );
+
+	/// <summary>
+	/// What's left where it's used, like "3/10" for the cups at the coffee machine. Empty when nothing uses it yet.
+	/// </summary>
+	string StationText( SupplyType type )
+	{
+		var containers = Containers( type ).ToList();
+		return containers.Count == 0 ? "" : $"{containers.Sum( x => x.Amount )}/{containers.Sum( x => x.Capacity )}";
+	}
+
+	/// <summary>
+	/// Orange when running low, red when out.
+	/// </summary>
+	string StationClass( SupplyType type )
+	{
+		var containers = Containers( type ).ToList();
+		if ( containers.Count == 0 ) return "";
+
+		var amount = containers.Sum( x => x.Amount );
+		var capacity = containers.Sum( x => x.Capacity );
+		return amount <= 0 ? "out" : amount <= capacity * 0.3f ? "low" : "";
+	}
+
+	int RackCount( SupplyType type ) => Scene.GetAllComponents<SupplySpot>().Count( x => x.HasCrate && x.Type == type );
+
+	/// <summary>
+	/// "0:24" until the next crate of it arrives, "0:24 +1" with another one after it.
+	/// </summary>
+	string WayText( SupplyType type )
+	{
+		var orders = Orders?.Pending.Where( x => x.Type == type ).ToList();
+		if ( orders is null || orders.Count == 0 ) return "";
+
+		var seconds = Math.Max( 0, (int)MathF.Ceiling( orders[0].Arrives.Relative ) );
+		var clock = $"{seconds / 60}:{seconds % 60:00}";
+		return orders.Count > 1 ? $"{clock} +{orders.Count - 1}" : clock;
+	}
+
+	static string ColorCss( SupplyType type )
+	{
+		var c = SupplyInfo.CrateColor( type );
+		return $"rgb( {(int)(c.r * 255)}, {(int)(c.g * 255)}, {(int)(c.b * 255)} )";
+	}
+
+	protected override void OnUpdate()
+	{
+		if ( Station is { IsInUse: false } ) View = Page.Home;
+	}
+
+	protected override int BuildHash()
+	{
+		var hash = new HashCode();
+		hash.Add( View );
+		hash.Add( IsUsable );
+		hash.Add( CanOrder );
+
+		if ( View == Page.Orders )
+		{
+			foreach ( var type in Types )
+			{
+				hash.Add( StationText( type ) );
+				hash.Add( RackCount( type ) );
+				hash.Add( WayText( type ) );
+			}
+		}
+
+		return hash.ToHashCode();
+	}
+}

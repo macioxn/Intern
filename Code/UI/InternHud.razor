@@ -1,0 +1,458 @@
+@using Sandbox;
+@using Sandbox.UI;
+@inherits PanelComponent
+
+<root>
+	@if ( Player is not null )
+	{
+		<div class="wallet">
+			@if ( EarnedVisible )
+			{
+				<div class="earned" style="opacity: @EarnedOpacity;">@EarnedText</div>
+			}
+			<div class="money">@MoneyText</div>
+		</div>
+	}
+
+	<div class="right-side">
+		@if ( Orders.Any() )
+		{
+			<div class="orders">
+				<div class="title">Orders</div>
+				@foreach ( var customer in Orders )
+				{
+					<div class="order @(customer.SinceOrder < NewOrderTime ? "new" : "")">
+						<div class="who">@customer.DisplayName</div>
+						<div class="what">@customer.Order.Text</div>
+					</div>
+				}
+			</div>
+		}
+
+		@if ( Delivery is not null )
+		{
+			<div class="task">
+				<div class="title">Delivery</div>
+				<div class="task-line">Put the parcels away in the storage room.</div>
+				<div class="task-bar">
+					<div class="task-fill" style="width: @(DeliveryPercent)%;"></div>
+				</div>
+				<div class="task-count">Sorted @Delivery.Sorted/@Delivery.Total</div>
+			</div>
+		}
+
+		@if ( OrdersOnTheWay.Any() )
+		{
+			<div class="task">
+				<div class="title">Supplies Ordered</div>
+				@foreach ( var order in OrdersOnTheWay )
+				{
+					<div class="task-row">
+						<div class="task-name">@SupplyInfo.Name( order.Type )</div>
+						<div class="task-time">@Clock( order.Arrives )</div>
+					</div>
+				}
+			</div>
+		}
+	</div>
+
+	@if ( Message is not null )
+	{
+		<div class="message">@Message</div>
+	}
+
+	@if ( Station is not null )
+	{
+		@if ( Station.IsInside )
+		{
+			<div class="station-side">
+				@if ( Supplies.Any() )
+				{
+					<div class="supplies">
+						<div class="title">Supplies</div>
+						@foreach ( var supply in Supplies )
+						{
+							<div class="supply @(supply.IsEmpty ? "empty" : "")">
+								<div class="name">@SupplyInfo.Name( supply.Type )</div>
+								<div class="amount">@supply.Amount/@supply.Capacity</div>
+							</div>
+						}
+					</div>
+				}
+
+				@if ( ShowUpgradesButton )
+				{
+					<div class="upgrades-button @(UpgradesOpen ? "open" : "")" @ref="UpgradesButton" onclick="@(() => UpgradesOpen = !UpgradesOpen)">Upgrades</div>
+				}
+			</div>
+
+			@if ( Cup is not null )
+			{
+				<div class="cup-info" style="left: @(CursorX)px; top: @(CursorY)px;">
+					<div class="name">@Cup.Title</div>
+					@foreach ( var line in Cup.GetDetails( !ShowMilkMeter ) )
+					{
+						<div class="line">@line</div>
+					}
+
+					@if ( ShowMilkMeter )
+					{
+						<div class="milk @(MilkDone ? "done" : "")">
+							<div class="milk-label">@MilkLabel</div>
+							<div class="segments">
+								@for ( var i = 0; i < MilkSegments; i++ )
+								{
+									var index = i;
+									<div class="segment @(index < Cup.Recipe.Milk ? "wanted" : "extra") @(SegmentFill( index ) >= 100 ? "full" : "") @(IsFlashing( index ) ? "flash" : "")">
+										<div class="segment-fill" style="width: @(SegmentFill( index ))%;"></div>
+									</div>
+								}
+							</div>
+						</div>
+
+						@if ( PopVisible )
+						{
+							<div class="milk-pop" style="opacity: @PopOpacity; top: @(PopTop)px;">+1 Milk</div>
+						}
+					}
+				</div>
+			}
+
+			<div class="hints">
+				<div class="hint"><div class="key">LMB</div><div class="label">@Station.MouseHint</div></div>
+				<div class="hint"><div class="key">E</div><div class="label">Leave</div></div>
+			</div>
+		}
+	}
+	else
+	{
+		<div class="crosshair"></div>
+
+		@if ( Prompt is not null )
+		{
+			<div class="prompt"><div class="key">E</div><div class="label">@Prompt</div></div>
+		}
+
+		@if ( Spill?.IsActive == true )
+		{
+			<div class="carry">
+				@if ( SplashVisible )
+				{
+					<div class="splash" style="opacity: @SplashOpacity;">@SplashText</div>
+				}
+				<div class="slosh-label @SloshClass">@SloshLabel</div>
+				<div class="slosh @SloshClass">
+					<div class="slosh-fill" style="width: @(SloshPercent)%;"></div>
+					<div class="mark" style="left: @(MarkPercent( Spill.CarefulAt ))%;"></div>
+					<div class="mark spill" style="left: @(MarkPercent( Spill.SpillAt ))%;"></div>
+				</div>
+				<div class="carry-info">@CarryInfo</div>
+			</div>
+		}
+
+		@if ( CarryingName is not null )
+		{
+			<div class="hints">
+				<div class="hint"><div class="label">Carrying @CarryingName</div></div>
+				<div class="hint"><div class="key">G</div><div class="label">Put Down</div></div>
+			</div>
+		}
+	}
+
+	@if ( UpgradesOpen )
+	{
+		<div class="upgrades-backdrop" onclick="@(() => UpgradesOpen = false)"></div>
+		<div class="upgrades-window">
+			<div class="window-header">
+				<div class="window-title">Upgrades</div>
+				<div class="close" onclick="@(() => UpgradesOpen = false)"><i>close</i></div>
+			</div>
+			<div class="empty">No upgrades yet.</div>
+		</div>
+	}
+</root>
+
+@code
+{
+	InternPlayer Player => InternPlayer.Local;
+
+	Workstation Station => Player?.ActiveStation;
+
+	/// <summary>
+	/// How the cup in hand is doing, while one is carried.
+	/// </summary>
+	CupSpill Spill => Player?.Components.Get<CupSpill>();
+
+	int SloshPercent => (int)(Math.Clamp( Spill.Slosh, 0f, 1f ) * 100f);
+
+	string SloshClass => Spill.Slosh < Spill.CarefulAt ? "calm" : Spill.Slosh < Spill.SpillAt ? "wobbly" : "danger";
+
+	string SloshLabel => Spill.Slosh < Spill.CarefulAt ? "Steady" : Spill.Slosh < Spill.SpillAt ? "Careful" : "Slow Down!";
+
+	/// <summary>
+	/// Where a threshold sits on the bar, so it's clear where spilling starts.
+	/// </summary>
+	static int MarkPercent( float at ) => (int)(Math.Clamp( at, 0f, 1f ) * 100f);
+
+	string SplashText => Spill.LastSplashWasFull && Player.HeldCup?.IsSpilledOut == true ? "Spilled Everything!" : "Spilled!";
+
+	/// <summary>
+	/// "Lid On, Spilled 12%" and the like.
+	/// </summary>
+	string CarryInfo
+	{
+		get
+		{
+			var cup = Player.HeldCup;
+			if ( !cup.IsValid() ) return "";
+
+			var parts = new List<string>();
+			if ( cup.HasLid ) parts.Add( "Lid On" );
+			if ( cup.Spilled >= 0.01f ) parts.Add( $"Spilled {(int)MathF.Round( cup.Spilled * 100f )}%" );
+			return string.Join( ", ", parts );
+		}
+	}
+
+	const float SplashTime = 1.2f;
+
+	bool SplashVisible => Spill.SinceSplash < SplashTime;
+
+	string SplashOpacity
+	{
+		get
+		{
+			var p = Math.Clamp( Spill.SinceSplash / SplashTime, 0f, 1f );
+			return (1f - p * p).ToString( "0.00", System.Globalization.CultureInfo.InvariantCulture );
+		}
+	}
+
+	/// <summary>
+	/// Coworkers waiting for coffee, oldest order first.
+	/// </summary>
+	IEnumerable<CoffeeCustomer> Orders => Scene?.GetAllComponents<CoffeeCustomer>()
+		.Where( x => x.Order is not null )
+		.OrderByDescending( x => x.SinceOrder.Relative ) ?? Enumerable.Empty<CoffeeCustomer>();
+
+	/// <summary>
+	/// A new order stands out for this long.
+	/// </summary>
+	const float NewOrderTime = 3f;
+
+	string Message => Station?.ActiveMessage ?? Player?.ActiveMessage;
+
+	/// <summary>
+	/// The Upgrades button shows at the coffee machine, where the cursor is free to click it.
+	/// </summary>
+	bool ShowUpgradesButton => Station is not null && Station.IsInside && Station.Components.Get<CoffeeMachine>() is not null;
+
+	/// <summary>
+	/// The upgrades window is open (empty for now). It closes on its X, a click beside it, the button again or leaving the station.
+	/// </summary>
+	public bool UpgradesOpen { get; set; }
+
+	Panel UpgradesButton { get; set; }
+
+	/// <summary>
+	/// The cursor belongs to the HUD: the upgrades window is open or the cursor is on the button.
+	/// The station doesn't grab or hover anything meanwhile.
+	/// </summary>
+	public bool WantsMouse => UpgradesOpen || (ShowUpgradesButton && UpgradesButton?.HasHovered == true);
+
+	/// <summary>
+	/// The camera's WorldInput we switched off while the window is open, so the machine's screen behind it can't be clicked.
+	/// </summary>
+	Sandbox.WorldInput _pausedWorldInput;
+
+	string CarryingName => Player?.HeldCup.IsValid() == true ? Player.HeldCup.Title
+		: Player?.HeldParcel.IsValid() == true ? $"Parcel {Player.HeldParcel.Code}"
+		: Player?.Carrying is SupplyType type ? SupplyInfo.Name( type ) : null;
+
+	/// <summary>
+	/// A delivery waiting to be put away in the storage room.
+	/// </summary>
+	StorageDelivery Delivery => Scene?.GetAllComponents<StorageDelivery>().FirstOrDefault( x => x.IsActive );
+
+	/// <summary>
+	/// Supply crates ordered on the computer and still on their way, the next to arrive first.
+	/// </summary>
+	IEnumerable<SupplyOrders.Order> OrdersOnTheWay => SupplyOrders.Find( Scene )?.Pending ?? Enumerable.Empty<SupplyOrders.Order>();
+
+	/// <summary>
+	/// "0:24" until it's there.
+	/// </summary>
+	static string Clock( TimeUntil until )
+	{
+		var seconds = Math.Max( 0, (int)MathF.Ceiling( until.Relative ) );
+		return $"{seconds / 60}:{seconds % 60:00}";
+	}
+
+	int DeliveryPercent => Delivery is { Total: > 0 } d ? d.Sorted * 100 / d.Total : 0;
+
+	string MoneyText => $"${Player.Money}";
+
+	const float EarnedTime = 1.8f;
+
+	bool EarnedVisible => Player.SinceEarned < EarnedTime;
+
+	string EarnedText => $"+${Player.LastEarned}";
+
+	string EarnedOpacity
+	{
+		get
+		{
+			var p = Math.Clamp( Player.SinceEarned / EarnedTime, 0f, 1f );
+			return (1f - p * p).ToString( "0.00", System.Globalization.CultureInfo.InvariantCulture );
+		}
+	}
+
+	IEnumerable<SupplyContainer> Supplies => Station?.Components.GetAll<SupplyContainer>( FindMode.EnabledInSelfAndDescendants ).OrderBy( x => x.Type ) ?? Enumerable.Empty<SupplyContainer>();
+
+	/// <summary>
+	/// The cup being held, the one the held item would go onto (or the jug pours into), or the one under the cursor.
+	/// </summary>
+	CoffeeCup Cup => Station?.Held?.Components.Get<CoffeeCup>()
+		?? Station?.HeldTarget as CoffeeCup
+		?? Station?.Hovered?.Components.Get<CoffeeCup>();
+
+	/// <summary>
+	/// The milk jug is held over a cup: show how much milk went in, portion by portion.
+	/// </summary>
+	bool ShowMilkMeter => Cup is not null && Station?.Held?.Components.Get<MilkPourer>() is not null;
+
+	bool MilkDone => Cup.Recipe.Milk > 0 && Cup.Milk == Cup.Recipe.Milk;
+
+	string MilkLabel => Cup.Recipe.Milk > 0 ? $"Milk {Cup.Milk}/{Cup.Recipe.Milk}" : $"Milk {Cup.Milk}";
+
+	/// <summary>
+	/// One box per portion: the ones the recipe wants plus the one being poured now.
+	/// </summary>
+	int MilkSegments => Math.Clamp( Math.Max( Cup.Recipe.Milk, Cup.Milk + 1 ), 1, 5 );
+
+	int SegmentFill( int index ) => (int)(Math.Clamp( Cup.MilkAmount - index, 0f, 1f ) * 100f);
+
+	/// <summary>
+	/// The box of the portion that was just completed lights up for a moment.
+	/// </summary>
+	bool IsFlashing( int index ) => index == Cup.Milk - 1 && Cup.SinceMilkPortion < 0.4f;
+
+	const float PopTime = 1.2f;
+
+	bool PopVisible => Cup.Milk > 0 && Cup.SinceMilkPortion < PopTime;
+
+	float PopProgress => Math.Clamp( Cup.SinceMilkPortion / PopTime, 0f, 1f );
+
+	string PopOpacity => (1f - PopProgress * PopProgress).ToString( "0.00", System.Globalization.CultureInfo.InvariantCulture );
+
+	int PopTop => (int)(-34f - 26f * PopProgress);
+
+	int CursorX => (int)(Panel.MousePosition.x * Panel.ScaleFromScreen + 24f);
+	int CursorY => (int)(Panel.MousePosition.y * Panel.ScaleFromScreen + 12f);
+
+	protected override void OnUpdate()
+	{
+		base.OnUpdate();
+
+		if ( !ShowUpgradesButton ) UpgradesOpen = false;
+		PauseWorldInput( UpgradesOpen );
+
+		// Where the cursor is on the screen the camera draws to, for the station's cursor ray.
+		var root = Panel?.FindRootPanel();
+		var size = root?.Box.Rect.Size ?? Vector2.Zero;
+		CursorRay.Normalized = size.x > 0f && size.y > 0f
+			? new Vector2( root.MousePosition.x / size.x, root.MousePosition.y / size.y )
+			: null;
+	}
+
+	protected override void OnDisabled()
+	{
+		base.OnDisabled();
+		CursorRay.Normalized = null;
+		UpgradesOpen = false;
+		PauseWorldInput( false );
+	}
+
+	void PauseWorldInput( bool pause )
+	{
+		if ( pause && _pausedWorldInput is null )
+		{
+			var input = Scene.Camera?.Components.Get<Sandbox.WorldInput>();
+			if ( input is null ) return;
+
+			input.Enabled = false;
+			_pausedWorldInput = input;
+		}
+		else if ( !pause && _pausedWorldInput is not null )
+		{
+			if ( _pausedWorldInput.IsValid() ) _pausedWorldInput.Enabled = true;
+			_pausedWorldInput = null;
+		}
+	}
+
+	string Prompt
+	{
+		get
+		{
+			var controller = Player?.Controller;
+			if ( controller?.Hovered is not Component.IPressable pressable ) return null;
+
+			var e = new Component.IPressable.Event( controller, null );
+			if ( !pressable.CanPress( e ) ) return null;
+
+			return pressable.GetTooltip( e )?.Title;
+		}
+	}
+
+	protected override int BuildHash()
+	{
+		var hash = new HashCode();
+		hash.Add( Station );
+		hash.Add( Station?.IsInside );
+		hash.Add( ShowUpgradesButton );
+		hash.Add( UpgradesOpen );
+		hash.Add( Message );
+		hash.Add( Prompt );
+		hash.Add( CarryingName );
+		hash.Add( Player?.Money );
+
+		var delivery = Delivery;
+		hash.Add( delivery?.Sorted );
+		hash.Add( delivery?.Total );
+
+		foreach ( var order in OrdersOnTheWay )
+		{
+			hash.Add( order.Type );
+			hash.Add( Clock( order.Arrives ) );
+		}
+		hash.Add( Player is not null && EarnedVisible ? (int)(Player.SinceEarned * 30f) : -1 );
+
+		var spill = Spill;
+		if ( spill?.IsActive == true )
+		{
+			hash.Add( SloshPercent );
+			hash.Add( CarryInfo );
+			hash.Add( SplashVisible ? (int)(spill.SinceSplash * 30f) : -1 );
+		}
+
+		foreach ( var customer in Orders )
+		{
+			hash.Add( customer.DisplayName );
+			hash.Add( customer.Order.Text );
+			hash.Add( customer.SinceOrder < NewOrderTime );
+		}
+
+		foreach ( var supply in Supplies ) hash.Add( supply.Amount );
+
+		var cup = Cup;
+		if ( cup is not null )
+		{
+			hash.Add( cup.Title );
+			hash.Add( string.Join( "|", cup.Details ) );
+			hash.Add( Panel.MousePosition );
+			hash.Add( ShowMilkMeter );
+			hash.Add( (int)(cup.MilkAmount * 100f) );
+			hash.Add( PopVisible ? (int)(cup.SinceMilkPortion * 30f) : -1 );
+		}
+
+		return hash.ToHashCode();
+	}
+}

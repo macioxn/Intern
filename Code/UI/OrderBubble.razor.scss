@@ -1,0 +1,58 @@
+// Sits on the "Order Bubble" object above a coworker's head: a WorldPanel with LookAtCamera,
+// PanelSize 600 x 280, RenderScale 0.5 and VerticalAlign Bottom, so it lays out in 600 x 280 units
+// (30 x 14 inches in the world) and grows upwards from the object.
+
+OrderBubble {
+	width: 100%;
+	height: 100%;
+	flex-direction: column;
+	justify-content: flex-end;
+	align-items: center;
+	font-family: Poppins;
+	color: #1d2026;
+	transition: opacity 0.2s ease;
+}
+
+OrderBubble.hidden {
+	opacity: 0;
+}
+
+.bubble {
+	max-width: 100%;
+	padding: 14px 34px 18px 34px;
+	flex-direction: column;
+	align-items: center;
+	border-radius: 26px;
+	background-color: #f6f3ee;
+}
+
+.coffee {
+	font-size: 66px;
+	font-weight: 800;
+}
+
+.sugar {
+	font-size: 42px;
+	font-weight: 600;
+	color: #7a644a;
+}
+
+.speech {
+	font-size: 42px;
+	font-weight: 700;
+	text-align: center;
+}
+
+.pay {
+	font-size: 56px;
+	font-weight: 800;
+	color: #2f9e44;
+}
+
+.tail {
+	width: 36px;
+	height: 36px;
+	margin-top: -22px;
+	background-color: #f6f3ee;
+	transform: rotate( 45deg );
+}
