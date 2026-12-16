@@ -43054,6 +43054,65 @@
                     }
                   ],
                   "Children": []
+                },
+                {
+                  "__guid": "5925526d-22b6-4a39-a091-686edb683794",
+                  "__version": 2,
+                  "Flags": 0,
+                  "Name": "Pier 3 Office Facing",
+                  "Position": "-188,-499.850006,60",
+                  "Rotation": "0,0,0,1",
+                  "Scale": "1,1,1",
+                  "Tags": "world",
+                  "Enabled": true,
+                  "NetworkMode": 2,
+                  "NetworkFlags": 0,
+                  "NetworkOrphaned": 0,
+                  "NetworkTransmit": true,
+                  "OwnerTransfer": 1,
+                  "Components": [
+                    {
+                      "__type": "Sandbox.MeshComponent",
+                      "__guid": "6e2817be-fc18-4784-b78d-57b81176d45d",
+                      "__enabled": true,
+                      "Flags": 0,
+                      "ColliderFlags": 0,
+                      "Collision": "None",
+                      "Color": "1,0.94,0.85,1",
+                      "DisabledInLowQuality": false,
+                      "Elasticity": null,
+                      "Friction": null,
+                      "HideInGame": false,
+                      "IsTrigger": false,
+                      "LightmapOffset": null,
+                      "Mesh": {
+                        "Data": {
+                          "$blob": "a3313666-b994-8a30-8a5f-7da19acf659b"
+                        },
+                        "Materials": [
+                          "materials/generic/wall_brick_paint.vmat"
+                        ]
+                      },
+                      "OnComponentDestroy": null,
+                      "OnComponentDisabled": null,
+                      "OnComponentEnabled": null,
+                      "OnComponentFixedUpdate": null,
+                      "OnComponentStart": null,
+                      "OnComponentUpdate": null,
+                      "OnObjectTriggerEnter": null,
+                      "OnObjectTriggerExit": null,
+                      "OnTriggerEnter": null,
+                      "OnTriggerExit": null,
+                      "RenderOrder": 0,
+                      "RenderType": "On",
+                      "RollingResistance": null,
+                      "SmoothingAngle": 0,
+                      "Static": true,
+                      "Surface": null,
+                      "SurfaceVelocity": "0,0,0"
+                    }
+                  ],
+                  "Children": []
                 }
               ]
             },
