@@ -58,7 +58,6 @@ public sealed class Workstation : Component, Component.IPressable
 	float? _grabHeight;
 	GameObject _highlighted;
 	GameObject _targetHighlighted;
-	TimeSince _sinceMessage;
 
 	public InternPlayer User { get; private set; }
 	public bool IsInUse => _phase != Phase.Idle;
@@ -80,19 +79,6 @@ public sealed class Workstation : Component, Component.IPressable
 	/// What the held item would go onto (or the cup the jug pours into), for the HUD.
 	/// </summary>
 	public IItemDropTarget HeldTarget { get; private set; }
-
-	public string Message { get; private set; }
-
-	/// <summary>
-	/// The last message, while it's still fresh enough to show.
-	/// </summary>
-	public string ActiveMessage => _sinceMessage < 3f ? Message : null;
-
-	public void ShowMessage( string message )
-	{
-		Message = message;
-		_sinceMessage = 0;
-	}
 
 	bool IPressable.CanPress( IPressable.Event e )
 	{
@@ -265,7 +251,7 @@ public sealed class Workstation : Component, Component.IPressable
 		}
 		else if ( HoveredDispenser is not null )
 		{
-			var spawned = HoveredDispenser.Dispense( this );
+			var spawned = HoveredDispenser.Dispense();
 			if ( spawned is not null ) Grab( spawned, Vector3.Zero, null );
 		}
 	}
@@ -307,7 +293,7 @@ public sealed class Workstation : Component, Component.IPressable
 		// The milk jug over a cup leans over it and pours for as long as it's kept there.
 		var pourer = Held.Components.Get<MilkPourer>();
 
-		if ( pourer is not null && pourer.HoldOver( target as CoffeeCup, this, out var pose ) )
+		if ( pourer is not null && pourer.HoldOver( target as CoffeeCup, out var pose ) )
 		{
 			Held.MoveTo( pose.Position, pose.Rotation );
 		}

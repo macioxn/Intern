@@ -96,10 +96,7 @@
 
 	void Order( SupplyType type )
 	{
-		if ( !IsUsable || Orders is null ) return;
-
-		if ( Orders.Place( type ) ) Station?.ShowMessage( $"{SupplyInfo.Name( type )} ordered." );
-		else Station?.ShowMessage( "Too many crates on the way. Wait for one to arrive." );
+		if ( IsUsable ) Orders?.Place( type );
 	}
 
 	IEnumerable<SupplyContainer> Containers( SupplyType type ) => Scene.GetAllComponents<SupplyContainer>().Where( x => x.Type == type );

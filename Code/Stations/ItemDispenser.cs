@@ -16,16 +16,12 @@ public sealed class ItemDispenser : Component
 
 	public SupplyContainer Supply => Components.Get<SupplyContainer>();
 
-	public Draggable Dispense( Workstation station )
+	public Draggable Dispense()
 	{
 		if ( !Prefab.IsValid() ) return null;
 
 		var supply = Supply;
-		if ( supply is not null && !supply.TryTake() )
-		{
-			station?.ShowMessage( $"Out of {SupplyInfo.Name( supply.Type )}. Bring more from the Supplies rack in the storage room." );
-			return null;
-		}
+		if ( supply is not null && !supply.TryTake() ) return null;
 
 		var item = Prefab.Clone( WorldTransform.PointToWorld( SpawnOffset ) );
 		return item.Components.Get<Draggable>();

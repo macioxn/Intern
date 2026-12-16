@@ -55,15 +55,7 @@
 
 	void Brew()
 	{
-		if ( !IsUsable || Machine is null ) return;
-
-		if ( !Machine.HasBeans )
-		{
-			Station?.ShowMessage( "Out of Coffee. Bring more from the Supplies rack in the storage room." );
-			return;
-		}
-
-		Machine.Brew();
+		if ( IsUsable ) Machine?.Brew();
 	}
 
 	protected override int BuildHash()

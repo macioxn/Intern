@@ -204,11 +204,7 @@ public sealed class CoffeeCup : Component, IItemDropTarget, Component.IPressable
 			case "MilkJug":
 				// Only for a jug without a MilkPourer: one portion at once.
 				var jug = item.Components.Get<SupplyContainer>();
-				if ( jug is not null && !jug.TryTake() )
-				{
-					station?.ShowMessage( "The milk jug is empty. Bring Milk from the Supplies rack in the storage room." );
-					return false;
-				}
+				if ( jug is not null && !jug.TryTake() ) return false;
 
 				AddMilk( 1f );
 				return true;

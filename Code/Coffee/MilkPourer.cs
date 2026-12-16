@@ -57,7 +57,6 @@ public sealed class MilkPourer : Component
 	float _portionLeft;
 
 	TimeSince _sincePourStart;
-	bool _warnedEmpty;
 
 	protected override void OnStart()
 	{
@@ -71,7 +70,7 @@ public sealed class MilkPourer : Component
 	/// Called every frame while the jug is held, with the cup under the cursor that takes milk (or null).
 	/// True while it's over a cup: then <paramref name="pose"/> is where the jug's origin should be.
 	/// </summary>
-	public bool HoldOver( CoffeeCup cup, Workstation station, out Transform pose )
+	public bool HoldOver( CoffeeCup cup, out Transform pose )
 	{
 		pose = default;
 
@@ -86,13 +85,12 @@ public sealed class MilkPourer : Component
 			Stop();
 			Cup = cup;
 			_side = PourSide( cup.WorldPosition );
-			_warnedEmpty = false;
 		}
 
 		_tilt = Math.Min( 1f, _tilt + Time.Delta / MathF.Max( TiltTime, 0.01f ) );
 		pose = PoseOver( cup, _tilt );
 
-		if ( _tilt >= 1f ) Pour( cup, station );
+		if ( _tilt >= 1f ) Pour( cup );
 		else SetPouring( false );
 
 		return true;
@@ -110,7 +108,7 @@ public sealed class MilkPourer : Component
 		SetPouring( false );
 	}
 
-	void Pour( CoffeeCup cup, Workstation station )
+	void Pour( CoffeeCup cup )
 	{
 		var room = cup.MilkRoom;
 		if ( room <= 0.001f )
@@ -124,8 +122,6 @@ public sealed class MilkPourer : Component
 			var supply = Components.Get<SupplyContainer>();
 			if ( supply is not null && !supply.TryTake() )
 			{
-				if ( !_warnedEmpty ) station?.ShowMessage( "The milk jug is empty. Bring Milk from the Supplies rack in the storage room." );
-				_warnedEmpty = true;
 				SetPouring( false );
 				return;
 			}

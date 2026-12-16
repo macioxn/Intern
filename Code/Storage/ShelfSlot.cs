@@ -1,5 +1,5 @@
 /// <summary>
-/// One spot on a storage rack, like B3. E (or G) with a parcel in hand puts it here when this is where it belongs.
+/// One spot on a storage rack, like B3. E (or G) with a parcel in hand puts it here, whether it belongs here or not.
 /// Stands on the shelf board: its position is where the parcel's bottom middle goes, its forward points out of the rack.
 /// A trigger box over the spot is what the crosshair finds.
 /// </summary>
@@ -17,15 +17,15 @@ public sealed class ShelfSlot : Component, Component.IPressable
 	public Parcel Parcel { get; internal set; }
 
 	/// <summary>
-	/// A parcel of a delivery that belongs here and hasn't been put away yet.
+	/// The parcel that belongs here, wherever it is right now (here, on the floor, in someone's hands).
 	/// </summary>
 	public Parcel Reserved { get; internal set; }
 
 	public bool IsFree => !Parcel.IsValid() && !Reserved.IsValid();
 
 	/// <summary>
-	/// <paramref name="parcel"/> may go here: this is its spot, or it carries only the rack's letter and no numbered
-	/// parcel is meant for this spot.
+	/// <paramref name="parcel"/> is sorted when put here: this is its spot, or it carries only the rack's letter and no
+	/// numbered parcel is meant for this spot.
 	/// </summary>
 	public bool Accepts( Parcel parcel )
 	{

@@ -1,7 +1,8 @@
 /// <summary>
 /// Brings parcels to the storage room's drop zone now and then. Each parcel belongs on a free spot of one of the racks
-/// (the <see cref="ShelfRack"/>s under this object). The delivery is done once all of them are put away, and the next one
-/// comes a while after that. Pays a little per parcel and a bonus for the last one.
+/// (the <see cref="ShelfRack"/>s under this object). The delivery is done once all of them sit on their own spots, and the
+/// next one comes a while after that. Every parcel is worth a few dollars, all paid at once when the last one is sorted;
+/// a parcel on a wrong spot doesn't count until it's moved to the right one.
 /// </summary>
 public sealed class StorageDelivery : Component
 {
@@ -24,9 +25,15 @@ public sealed class StorageDelivery : Component
 
 	[Property, Group( "Timing" )] public float MaxGap { get; set; } = 180f;
 
-	[Property, Group( "Parcels" ), Range( 1, 9 )] public int MinParcels { get; set; } = 4;
+	[Property, Group( "Parcels" ), Range( 1, 20 )] public int MinParcels { get; set; } = 2;
 
-	[Property, Group( "Parcels" ), Range( 1, 9 )] public int MaxParcels { get; set; } = 7;
+	[Property, Group( "Parcels" ), Range( 1, 20 )] public int MaxParcels { get; set; } = 15;
+
+	/// <summary>
+	/// Parcels land on a square grid of this many places a side on the pallet. When there are more parcels than places,
+	/// the rest land on top of the ones below.
+	/// </summary>
+	[Property, Group( "Parcels" ), Range( 2, 6 )] public int GridSize { get; set; } = 3;
 
 	/// <summary>
 	/// How many parcels carry only their rack's letter ("B", any free spot on that rack) instead of a spot ("B3").
@@ -49,19 +56,20 @@ public sealed class StorageDelivery : Component
 	/// </summary>
 	[Property, Group( "Parcels" )] public float DropInterval { get; set; } = 0.18f;
 
-	[Property, Group( "Pay" )] public int PayPerParcel { get; set; } = 1;
-
 	/// <summary>
-	/// Extra for putting away the delivery's last parcel.
+	/// Dollars a parcel is worth: somewhere from <see cref="MinReward"/> to <see cref="MaxReward"/>, all of the delivery's
+	/// paid together once it's sorted.
 	/// </summary>
-	[Property, Group( "Pay" )] public int SortedBonus { get; set; } = 4;
+	[Property, Group( "Pay" )] public int MinReward { get; set; } = 1;
+
+	[Property, Group( "Pay" )] public int MaxReward { get; set; } = 5;
 
 	readonly List<Parcel> _parcels = new();
 
 	/// <summary>
 	/// Parcels of the delivery still on their way down: where they land and when.
 	/// </summary>
-	readonly List<(ShelfSlot Slot, Transform Spot, float At)> _incoming = new();
+	readonly List<(ShelfSlot Slot, Transform Spot, float At, int Reward)> _incoming = new();
 
 	TimeUntil _nextDelivery;
 	TimeSince _sinceDelivery;
@@ -70,7 +78,12 @@ public sealed class StorageDelivery : Component
 
 	public int Total => _parcels.Count + _incoming.Count;
 
-	public int Sorted => _parcels.Count( x => x.IsShelved );
+	public int Sorted => _parcels.Count( x => x.IsValid() && x.IsSorted );
+
+	/// <summary>
+	/// What sorting the whole delivery pays, the parcels still falling in included.
+	/// </summary>
+	public int Reward => _parcels.Where( x => x.IsValid() ).Sum( x => x.Reward ) + _incoming.Sum( x => x.Reward );
 
 	/// <summary>
 	/// Seconds until the next delivery arrives, while none is waiting to be sorted.
@@ -110,48 +123,69 @@ public sealed class StorageDelivery : Component
 		var slots = Racks.SelectMany( x => x.Slots ).ToList();
 		if ( slots.Count == 0 ) return;
 
-		var low = Math.Clamp( MinParcels, 1, 9 );
-		var count = Math.Min( Game.Random.Int( low, Math.Clamp( MaxParcels, low, 9 ) ), slots.Count );
+		var grid = Math.Clamp( GridSize, 2, 6 );
+		var places = grid * grid;
+		var low = Math.Max( MinParcels, 1 );
+		var count = Math.Min( Game.Random.Int( low, Math.Max( MaxParcels, low ) ), slots.Count );
 
-		// Full racks: the oldest parcels were used up and go, to make room.
+		// Full racks: old parcels were used up and go, to make room. Ones left lying around or on a wrong spot first,
+		// then the longest sorted. Never one in someone's hands.
 		var free = slots.Where( x => x.IsFree ).ToList();
 		if ( free.Count < count )
 		{
-			var oldest = slots.Select( x => x.Parcel ).Where( x => x.IsValid() ).OrderByDescending( x => x.SinceShelved.Relative );
+			var oldest = Scene.GetAllComponents<Parcel>()
+				.Where( x => !x.IsCarried && !x.IsMoving )
+				.OrderBy( x => x.IsSorted ? 1 : 0 )
+				.ThenByDescending( x => x.SinceShelved.Relative );
 			foreach ( var parcel in oldest.Take( count - free.Count ).ToList() ) parcel.UseUp();
 
 			free = slots.Where( x => x.IsFree ).ToList();
 		}
 
 		var targets = free.OrderBy( _ => Game.Random.Float() ).Take( count ).ToList();
-		var cells = Enumerable.Range( 0, 9 ).OrderBy( _ => Game.Random.Float() ).Take( targets.Count ).ToList();
+		// Every layer fills random places of the grid, the next one goes on top of it.
+		var cells = new List<(int Cell, int Layer)>();
+		for ( var layer = 0; cells.Count < targets.Count; layer++ )
+		{
+			var picked = Enumerable.Range( 0, places ).OrderBy( _ => Game.Random.Float() ).Take( targets.Count - cells.Count );
+			cells.AddRange( picked.Select( cell => (cell, layer) ) );
+		}
+
+		var height = ParcelPrefab.Components.Get<Parcel>()?.Size.z ?? 12f;
+		var minReward = Math.Max( 0, Math.Min( MinReward, MaxReward ) );
+		var maxReward = Math.Max( minReward, MaxReward );
 
 		var drop = DropPoint.WorldTransform;
 
 		for ( var i = 0; i < targets.Count; i++ )
 		{
-			// A 3 by 3 grid on the pallet, each parcel turned a little so it looks thrown there.
-			var row = cells[i] / 3 - 1;
-			var column = cells[i] % 3 - 1;
-			var position = drop.Position + drop.Rotation.Forward * (row * Spacing) + drop.Rotation.Right * (column * Spacing);
-			var rotation = drop.Rotation * Rotation.FromYaw( Game.Random.Float( -12f, 12f ) );
+			// A grid on the pallet, each parcel turned a little so it looks thrown there.
+			var position = drop.Position + CellOffset( cells[i].Cell, grid, drop.Rotation ) + drop.Rotation.Up * (cells[i].Layer * height);
+			var rotation = drop.Rotation * Rotation.FromYaw( Game.Random.Float( -10f, 10f ) );
 
-			_incoming.Add( (targets[i], new Transform( position, rotation ), i * DropInterval) );
+			_incoming.Add( (targets[i], new Transform( position, rotation ), i * DropInterval, Game.Random.Int( minReward, maxReward )) );
 		}
 
 		_sinceDelivery = 0;
+	}
 
-		foreach ( var player in Scene.GetAllComponents<InternPlayer>() )
-		{
-			player.ShowMessage( $"A delivery of {targets.Count} parcels arrived in the storage room." );
-		}
+	/// <summary>
+	/// From the middle of the pallet to the middle of place <paramref name="cell"/> of a <paramref name="grid"/> by
+	/// <paramref name="grid"/> grid, in rows along the drop point's forward.
+	/// </summary>
+	Vector3 CellOffset( int cell, int grid, Rotation rotation )
+	{
+		var half = (grid - 1) * 0.5f;
+		var row = cell / grid - half;
+		var column = cell % grid - half;
+		return rotation.Forward * (row * Spacing) + rotation.Right * (column * Spacing);
 	}
 
 	void DropDue()
 	{
 		for ( var i = _incoming.Count - 1; i >= 0; i-- )
 		{
-			var (slot, spot, at) = _incoming[i];
+			var (slot, spot, at, reward) = _incoming[i];
 			if ( _sinceDelivery < at ) continue;
 
 			_incoming.RemoveAt( i );
@@ -166,7 +200,7 @@ public sealed class StorageDelivery : Component
 				continue;
 			}
 
-			parcel.Setup( this, slot, Game.Random.Float() < LetterOnlyChance );
+			parcel.Setup( this, slot, Game.Random.Float() < LetterOnlyChance, reward );
 			go.Name = $"Parcel {parcel.Code}";
 			parcel.DropIn( spot.Position, spot.Rotation, DropHeight );
 			_parcels.Add( parcel );
@@ -174,22 +208,17 @@ public sealed class StorageDelivery : Component
 	}
 
 	/// <summary>
-	/// A parcel of ours was put away by <paramref name="player"/>: pay them, and finish the delivery with the last one.
+	/// A parcel of ours was put on a spot (by <paramref name="player"/>) or taken off one. Once all of them are sorted
+	/// the delivery is done: <paramref name="player"/> gets the whole <see cref="Reward"/>.
 	/// </summary>
-	internal void OnShelved( Parcel parcel, InternPlayer player )
+	internal void OnParcelMoved( Parcel parcel, InternPlayer player )
 	{
 		if ( !_parcels.Contains( parcel ) ) return;
 
-		var done = _incoming.Count == 0 && _parcels.All( x => !x.IsValid() || x.IsShelved );
-		var pay = PayPerParcel + (done ? SortedBonus : 0);
-
-		if ( player.IsValid() )
-		{
-			player.AddMoney( pay );
-			if ( done ) player.ShowMessage( "Delivery sorted. Good job!" );
-		}
-
+		var done = _incoming.Count == 0 && _parcels.All( x => !x.IsValid() || x.IsSorted );
 		if ( !done ) return;
+
+		if ( player.IsValid() ) player.AddMoney( Reward );
 
 		_parcels.Clear();
 		_nextDelivery = Game.Random.Float( MathF.Min( MinGap, MaxGap ), MathF.Max( MinGap, MaxGap ) );
@@ -203,9 +232,11 @@ public sealed class StorageDelivery : Component
 		Gizmo.Draw.Color = Color.Yellow.WithAlpha( 0.5f );
 		var drop = WorldTransform.ToLocal( DropPoint.WorldTransform );
 
-		for ( var cell = 0; cell < 9; cell++ )
+		var grid = Math.Clamp( GridSize, 2, 6 );
+
+		for ( var cell = 0; cell < grid * grid; cell++ )
 		{
-			var center = drop.Position + drop.Rotation.Forward * ((cell / 3 - 1) * Spacing) + drop.Rotation.Right * ((cell % 3 - 1) * Spacing);
+			var center = drop.Position + CellOffset( cell, grid, drop.Rotation );
 			Gizmo.Draw.LineBBox( BBox.FromPositionAndSize( center + Vector3.Up * 6f, new Vector3( 16f, 16f, 12f ) ) );
 		}
 	}

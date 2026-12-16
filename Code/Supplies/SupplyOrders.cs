@@ -74,8 +74,6 @@ public sealed class SupplyOrders : Component
 		var spot = FindLandingSpot();
 		var yaw = DropPoint.IsValid() ? DropPoint.WorldRotation.Yaw() : 0f;
 		SupplyCrate.Spawn( type, spot, Rotation.FromYaw( yaw + Game.Random.Float( -10f, 10f ) ), DropHeight, lifetime: CrateLifetime );
-
-		InternPlayer.Local?.ShowMessage( $"Your {SupplyInfo.Name( type )} arrived at the drop zone." );
 	}
 
 	/// <summary>

@@ -1,7 +1,10 @@
 /// <summary>
 /// A parcel from a delivery. It belongs on one spot of a storage rack, and its labels say which (like "B3"),
 /// with tape in the rack's colour. Some only carry the rack's letter ("B"): those go on any free spot of that rack.
-/// E picks it up, E on its spot puts it away, G puts it down anywhere.
+/// E picks it up (also off a shelf again), E on any free spot puts it there, G puts it down anywhere, on other parcels
+/// too. A loose parcel whose support is taken away falls onto whatever is below it.
+/// Only on its own spot does it count as sorted; anywhere else it just waits to be moved. Its <see cref="Reward"/> is
+/// paid with the rest of the delivery's once every parcel of it is sorted.
 /// </summary>
 public sealed class Parcel : Component, Component.IPressable
 {
@@ -16,9 +19,19 @@ public sealed class Parcel : Component, Component.IPressable
 	public ShelfSlot Target { get; private set; }
 
 	/// <summary>
-	/// The rack spot it sits on once put away, or null.
+	/// The rack spot it sits on, right or wrong, or null.
 	/// </summary>
 	public ShelfSlot Slot { get; private set; }
+
+	/// <summary>
+	/// Sitting on its own spot.
+	/// </summary>
+	public bool IsSorted => Slot.IsValid() && Slot == Target;
+
+	/// <summary>
+	/// Dollars it adds to its delivery's reward.
+	/// </summary>
+	public int Reward { get; private set; }
 
 	public StorageDelivery Delivery { get; private set; }
 
@@ -51,11 +64,6 @@ public sealed class Parcel : Component, Component.IPressable
 	}
 
 	/// <summary>
-	/// "B3" or "rack B", for messages.
-	/// </summary>
-	public string WhereText => AnySpot ? $"rack {Code}" : Code;
-
-	/// <summary>
 	/// On a shelf the parcel stands turned a quarter, so a label on its side faces out of the rack.
 	/// </summary>
 	static readonly Rotation OnShelf = Rotation.FromYaw( 90f );
@@ -64,21 +72,23 @@ public sealed class Parcel : Component, Component.IPressable
 	Rotation _fromRotation, _toRotation;
 	float _duration, _arc;
 	bool _fall, _moving, _vanishing;
-	TimeSince _sinceMove;
+	TimeSince _sinceMove, _sinceSupportCheck;
 
 	/// <summary>
 	/// Called by the delivery right after the parcel is made.
 	/// </summary>
 	/// <param name="anySpot">Print only the rack's letter, so any free spot on it will do.</param>
-	internal void Setup( StorageDelivery delivery, ShelfSlot target, bool anySpot = false )
+	internal void Setup( StorageDelivery delivery, ShelfSlot target, bool anySpot, int reward )
 	{
 		Delivery = delivery;
+		Reward = reward;
 		AnySpot = anySpot;
 		SetTarget( target );
 	}
 
 	/// <summary>
-	/// Make <paramref name="target"/> the spot this parcel belongs on (and keep it free for it), and relabel it.
+	/// Make <paramref name="target"/> the spot this parcel belongs on, and relabel it. The spot stays kept for it
+	/// (<see cref="ShelfSlot.Reserved"/>) for as long as the parcel is around, so no new delivery picks it.
 	/// </summary>
 	internal void SetTarget( ShelfSlot target )
 	{
@@ -119,11 +129,20 @@ public sealed class Parcel : Component, Component.IPressable
 		StartMove( position + Vector3.Up * height, rotation, position, rotation, time, 0f, true );
 	}
 
+	/// <summary>
+	/// Into someone's hands, off the shelf if it was on one (so it no longer counts as sorted).
+	/// </summary>
 	internal void StartCarry()
 	{
+		var wasOn = Slot;
+		if ( Slot.IsValid() && Slot.Parcel == this ) Slot.Parcel = null;
+		Slot = null;
+
 		IsCarried = true;
 		_moving = false;
 		SetCollidersEnabled( false );
+
+		if ( wasOn.IsValid() ) Delivery?.OnParcelMoved( this, null );
 	}
 
 	/// <summary>
@@ -137,7 +156,8 @@ public sealed class Parcel : Component, Component.IPressable
 	}
 
 	/// <summary>
-	/// Onto <paramref name="slot"/>, which <see cref="ShelfSlot.Accepts"/> said is right. It's sorted from now on.
+	/// Onto <paramref name="slot"/>, any free spot. It's sorted when that's its spot (<see cref="ShelfSlot.Accepts"/>),
+	/// otherwise it sits there until someone moves it.
 	/// </summary>
 	internal void Shelve( ShelfSlot slot, InternPlayer player )
 	{
@@ -145,7 +165,7 @@ public sealed class Parcel : Component, Component.IPressable
 
 		// Only a letter on it, so any spot on the rack does: this one becomes ours, and the letter only parcel
 		// that was meant for it (never a numbered one, see ShelfSlot.Accepts) gets our old spot.
-		if ( Target != slot )
+		if ( Target != slot && slot.Accepts( this ) )
 		{
 			var other = slot.Reserved;
 			var oldTarget = Target;
@@ -154,7 +174,6 @@ public sealed class Parcel : Component, Component.IPressable
 			if ( other.IsValid() && other != this ) other.SetTarget( oldTarget );
 		}
 
-		slot.Reserved = null;
 		slot.Parcel = this;
 		Slot = slot;
 		SinceShelved = 0;
@@ -162,7 +181,7 @@ public sealed class Parcel : Component, Component.IPressable
 		SetCollidersEnabled( true );
 		StartMove( WorldPosition, WorldRotation, slot.WorldPosition, slot.WorldRotation * OnShelf, 0.25f, 3f, false );
 
-		Delivery?.OnShelved( this, player );
+		Delivery?.OnParcelMoved( this, player );
 	}
 
 	/// <summary>
@@ -204,7 +223,13 @@ public sealed class Parcel : Component, Component.IPressable
 
 	protected override void OnUpdate()
 	{
-		if ( !_moving || IsCarried ) return;
+		if ( IsCarried ) return;
+
+		if ( !_moving )
+		{
+			if ( !IsShelved && !_vanishing ) KeepSupported();
+			return;
+		}
 
 		var t = _duration <= 0f ? 1f : Math.Clamp( _sinceMove / _duration, 0f, 1f );
 
@@ -222,6 +247,32 @@ public sealed class Parcel : Component, Component.IPressable
 		if ( _vanishing ) GameObject.Destroy();
 	}
 
+	/// <summary>
+	/// Lying loose (on the floor, the pallet, another parcel) with nothing right under it any more, like when the parcel
+	/// below was picked up: fall onto whatever is below now.
+	/// </summary>
+	void KeepSupported()
+	{
+		if ( _sinceSupportCheck < 0.1f ) return;
+		_sinceSupportCheck = 0;
+
+		// The middle of its bottom, a bit smaller than the parcel so the neighbours beside it don't count.
+		var half = new Vector3( Size.x, Size.y, 0f ) * 0.375f;
+		var footprint = new BBox( -half, half + Vector3.Up );
+
+		var bottom = WorldPosition;
+		var tr = Scene.Trace.Box( footprint, bottom + Vector3.Up * 2f, bottom + Vector3.Down * 500f )
+			.IgnoreGameObjectHierarchy( GameObject )
+			.Run();
+
+		if ( !tr.Hit || tr.StartedSolid ) return;
+
+		var drop = bottom.z - tr.EndPosition.z;
+		if ( drop < 0.5f ) return;
+
+		StartMove( bottom, WorldRotation, bottom.WithZ( tr.EndPosition.z ), WorldRotation, MathF.Sqrt( 2f * drop / 800f ), 0f, true );
+	}
+
 	void SetCollidersEnabled( bool enabled )
 	{
 		foreach ( var collider in Components.GetAll<Collider>( FindMode.EverythingInSelfAndDescendants ) )
@@ -232,7 +283,7 @@ public sealed class Parcel : Component, Component.IPressable
 
 	bool IPressable.CanPress( IPressable.Event e )
 	{
-		if ( IsShelved || IsCarried || _moving ) return false;
+		if ( IsCarried || _moving ) return false;
 
 		var player = InternPlayer.From( e.Source );
 		return player is not null && !player.HandsFull && player.ActiveStation is null;

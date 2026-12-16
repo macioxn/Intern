@@ -41,8 +41,6 @@ public sealed class InternPlayer : Component, PlayerController.IEvents
 
 	public TimeSince SinceEarned { get; private set; } = 100f;
 
-	public string Message { get; private set; }
-
 	/// <summary>
 	/// Where the middle of a carried cup is held, from our eyes (forward, left, up as we look). The right hand reaches
 	/// out to it, so others see the cup in our hand, and in first person we still see it in front of us.
@@ -106,13 +104,6 @@ public sealed class InternPlayer : Component, PlayerController.IEvents
 	/// both hands hold it by its sides; it follows our look down only as far as <see cref="CrateLookDown"/>.
 	/// </summary>
 	[Property, Group( "Carrying" )] public Vector3 ParcelCarrySpot { get; set; } = new( 20f, 0f, -15f );
-
-	TimeSince _sinceMessage = 100f;
-
-	/// <summary>
-	/// The last message, while it's still fresh enough to show.
-	/// </summary>
-	public string ActiveMessage => _sinceMessage < 3f ? Message : null;
 
 	GameObject _carried;
 
@@ -281,12 +272,6 @@ public sealed class InternPlayer : Component, PlayerController.IEvents
 		}
 	}
 
-	public void ShowMessage( string message )
-	{
-		Message = message;
-		_sinceMessage = 0;
-	}
-
 	public void AddMoney( int amount )
 	{
 		if ( amount <= 0 ) return;
@@ -367,7 +352,7 @@ public sealed class InternPlayer : Component, PlayerController.IEvents
 	/// </summary>
 	public bool PickUpParcel( Parcel parcel )
 	{
-		if ( HandsFull || !parcel.IsValid() || parcel.IsShelved || parcel.IsCarried ) return false;
+		if ( HandsFull || !parcel.IsValid() || parcel.IsCarried || parcel.IsMoving ) return false;
 
 		HeldParcel = parcel;
 		parcel.StartCarry();
@@ -377,21 +362,13 @@ public sealed class InternPlayer : Component, PlayerController.IEvents
 	}
 
 	/// <summary>
-	/// Put the parcel in our hands onto <paramref name="slot"/> of a storage rack, if that's where it belongs.
+	/// Put the parcel in our hands onto the free <paramref name="slot"/> of a storage rack. Any spot will do; only its
+	/// own spot counts as sorted.
 	/// </summary>
 	public bool ShelveParcel( ShelfSlot slot )
 	{
 		var parcel = HeldParcel;
 		if ( !parcel.IsValid() || !slot.IsValid() || slot.Parcel.IsValid() ) return false;
-
-		if ( !slot.Accepts( parcel ) )
-		{
-			// The right rack, but a numbered parcel is meant for this spot.
-			var kept = parcel.AnySpot && slot.Rack == parcel.Target?.Rack;
-			ShowMessage( kept ? $"Another parcel is meant for {slot.Code}. Try a different spot on rack {slot.Rack.Letter}."
-				: $"Wrong spot. This parcel goes on {parcel.WhereText}." );
-			return false;
-		}
 
 		HeldParcel = null;
 		parcel.Shelve( slot, this );

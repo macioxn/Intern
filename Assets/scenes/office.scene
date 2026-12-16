@@ -720,6 +720,7 @@
           "__enabled": true,
           "Flags": 0,
           "AutoScreenScale": true,
+          "HideInScreenshots": false,
           "OnComponentDestroy": null,
           "OnComponentDisabled": null,
           "OnComponentEnabled": null,
@@ -3408,7 +3409,7 @@
           "Children": []
         },
         {
-          "__guid": "32631ee2-44c0-4e86-be9a-abcf565eeb85",
+          "__guid": "8e47caa6-ce0c-4e23-a726-03f848820df6",
           "__version": 2,
           "Flags": 0,
           "Name": "Clothing - blue_shirt",
@@ -3425,7 +3426,7 @@
           "Components": [
             {
               "__type": "Sandbox.SkinnedModelRenderer",
-              "__guid": "cfcda711-3c49-451d-9e90-7b6e5f009f1e",
+              "__guid": "9aa97fe6-20f4-4b06-b3b5-55bc5279c9da",
               "__enabled": true,
               "Flags": 0,
               "Animation": {
@@ -3481,7 +3482,7 @@
           "Children": []
         },
         {
-          "__guid": "09ebcd82-94e5-43e5-9619-feb3a10546f6",
+          "__guid": "45fd5372-5932-4a06-b3bc-8349ef24950c",
           "__version": 2,
           "Flags": 0,
           "Name": "Clothing - trousers.smart",
@@ -3498,7 +3499,7 @@
           "Components": [
             {
               "__type": "Sandbox.SkinnedModelRenderer",
-              "__guid": "150c505b-ef54-48ab-960a-c693f6f44aeb",
+              "__guid": "121745df-9e45-4f11-b4d5-a1c0159feef3",
               "__enabled": true,
               "Flags": 0,
               "Animation": {
@@ -3554,7 +3555,7 @@
           "Children": []
         },
         {
-          "__guid": "f85af7f7-22d6-42c2-8443-8219fc236fec",
+          "__guid": "8e1351aa-1dc1-4d5d-889d-8cef8588d8bf",
           "__version": 2,
           "Flags": 0,
           "Name": "Clothing - flat_shoes",
@@ -3571,7 +3572,7 @@
           "Components": [
             {
               "__type": "Sandbox.SkinnedModelRenderer",
-              "__guid": "75955071-a8ef-4f80-a0f9-59c4f1dd3157",
+              "__guid": "f34ca720-bc29-4dfe-81de-a4a0ba4cddf0",
               "__enabled": true,
               "Flags": 0,
               "Animation": {
@@ -3627,7 +3628,7 @@
           "Children": []
         },
         {
-          "__guid": "5641abd2-08ca-403e-8b9f-111da78aecea",
+          "__guid": "d9a9a5b8-ba1c-4eb7-abc3-dedaf366018c",
           "__version": 2,
           "Flags": 0,
           "Name": "Clothing - hair_shortscruffy_brown",
@@ -3644,7 +3645,7 @@
           "Components": [
             {
               "__type": "Sandbox.SkinnedModelRenderer",
-              "__guid": "43ce416b-fe54-4c73-8722-40988f2bef89",
+              "__guid": "10fdb24f-5b92-488a-9e86-9da4376b27e9",
               "__enabled": true,
               "Flags": 0,
               "Animation": {
@@ -3700,7 +3701,7 @@
           "Children": []
         },
         {
-          "__guid": "3d36eea2-25ba-4e8f-9b6f-d3d892f0708e",
+          "__guid": "7e8b6649-e2ea-489c-afdb-a7f2eb042750",
           "__version": 2,
           "Flags": 0,
           "Name": "Clothing - nerdy_glasses",
@@ -3717,7 +3718,7 @@
           "Components": [
             {
               "__type": "Sandbox.SkinnedModelRenderer",
-              "__guid": "0fc44556-c223-4039-a3d0-0bd28919064e",
+              "__guid": "458abc9a-ab7a-4127-824c-5ccb6c2e25c0",
               "__enabled": true,
               "Flags": 0,
               "Animation": {
@@ -4583,7 +4584,7 @@
           "Children": []
         },
         {
-          "__guid": "69211dfd-7c19-4faf-a3ef-f4d33bf7e882",
+          "__guid": "ed73f252-b69b-40d5-acfe-d9b17e9957ba",
           "__version": 2,
           "Flags": 0,
           "Name": "Clothing - polo_shirt_white",
@@ -4600,7 +4601,7 @@
           "Components": [
             {
               "__type": "Sandbox.SkinnedModelRenderer",
-              "__guid": "ae4e55d6-d4f5-4bbd-9650-0fe5ddd6e73a",
+              "__guid": "22b30e0d-5c58-4ef4-8d5c-a046f55ad402",
               "__enabled": true,
               "Flags": 0,
               "Animation": {
@@ -4656,7 +4657,7 @@
           "Children": []
         },
         {
-          "__guid": "76ce80e5-adc9-4401-bcb3-ead871418050",
+          "__guid": "dfdde368-9c0d-47ff-9ee9-90086331a0e5",
           "__version": 2,
           "Flags": 0,
           "Name": "Clothing - cardigan_colored",
@@ -4673,7 +4674,7 @@
           "Components": [
             {
               "__type": "Sandbox.SkinnedModelRenderer",
-              "__guid": "5ea32ad5-069a-4ba7-a6ba-50a622271899",
+              "__guid": "63df1310-2067-4a56-9b7c-59704433ab66",
               "__enabled": true,
               "Flags": 0,
               "Animation": {
@@ -4729,7 +4730,7 @@
           "Children": []
         },
         {
-          "__guid": "77490b08-cf5b-42b2-af1e-06652dcd84ad",
+          "__guid": "7f07812e-0b46-4f90-86ad-10aa237eb8e2",
           "__version": 2,
           "Flags": 0,
           "Name": "Clothing - trousers.smart",
@@ -4746,7 +4747,7 @@
           "Components": [
             {
               "__type": "Sandbox.SkinnedModelRenderer",
-              "__guid": "942d1d8a-bded-4a4a-b7b6-83eedb00a9db",
+              "__guid": "dc6f7298-7ea8-4b10-911b-93d129fa6350",
               "__enabled": true,
               "Flags": 0,
               "Animation": {
@@ -4802,7 +4803,7 @@
           "Children": []
         },
         {
-          "__guid": "cab240cc-bd09-4584-a658-36e29b6c6474",
+          "__guid": "ba07856d-b61e-471d-82da-81003f4435c5",
           "__version": 2,
           "Flags": 0,
           "Name": "Clothing - flat_shoes",
@@ -4819,7 +4820,7 @@
           "Components": [
             {
               "__type": "Sandbox.SkinnedModelRenderer",
-              "__guid": "88660b03-944a-44f7-9476-d1da81507293",
+              "__guid": "00db333c-7474-4d76-9aba-fb1d031cdcfe",
               "__enabled": true,
               "Flags": 0,
               "Animation": {
@@ -4875,7 +4876,7 @@
           "Children": []
         },
         {
-          "__guid": "726eb6bb-aee9-4e6a-b180-4a97b717cd9a",
+          "__guid": "fb85512a-361e-4a18-8cd4-1082f8ea7ade",
           "__version": 2,
           "Flags": 0,
           "Name": "Clothing - hair_bobcut",
@@ -4892,7 +4893,7 @@
           "Components": [
             {
               "__type": "Sandbox.SkinnedModelRenderer",
-              "__guid": "d562f94e-652e-4c04-b869-0e35af0baecc",
+              "__guid": "e3c959b2-705c-4285-ba3a-92a47f5b0168",
               "__enabled": true,
               "Flags": 0,
               "Animation": {
@@ -4948,7 +4949,7 @@
           "Children": []
         },
         {
-          "__guid": "efd86e33-b8ae-49e4-8aef-cc6fd1e44426",
+          "__guid": "a0cc4a21-b9f5-447e-9545-6d124db42afd",
           "__version": 2,
           "Flags": 0,
           "Name": "Clothing - pearl_necklace",
@@ -4965,7 +4966,7 @@
           "Components": [
             {
               "__type": "Sandbox.SkinnedModelRenderer",
-              "__guid": "3f3e006e-afb8-493e-9a08-13dc5614a51c",
+              "__guid": "b612d30d-8f41-42f7-a384-b0160f0219b5",
               "__enabled": true,
               "Flags": 0,
               "Animation": {
@@ -5568,7 +5569,7 @@
           "Children": []
         },
         {
-          "__guid": "7d95cab3-3706-4bda-ae24-5eced62d5835",
+          "__guid": "60b3afae-38dc-4c0c-bdb1-df075894737e",
           "__version": 2,
           "Flags": 0,
           "Name": "Clothing - loose_jumper",
@@ -5585,7 +5586,7 @@
           "Components": [
             {
               "__type": "Sandbox.SkinnedModelRenderer",
-              "__guid": "825ae64a-a199-4efa-90fb-ba82f2ebb722",
+              "__guid": "b4cad36f-5752-4470-a243-4f6ee6083e01",
               "__enabled": true,
               "Flags": 0,
               "Animation": {
@@ -5641,7 +5642,7 @@
           "Children": []
         },
         {
-          "__guid": "3db9397e-a5ae-43ed-b1d7-af030f5aba0c",
+          "__guid": "5c1923b8-cabd-4418-849c-77879df03169",
           "__version": 2,
           "Flags": 0,
           "Name": "Clothing - trousers.smart",
@@ -5658,7 +5659,7 @@
           "Components": [
             {
               "__type": "Sandbox.SkinnedModelRenderer",
-              "__guid": "0c662703-9bb2-4004-8c90-25ebe2604803",
+              "__guid": "3b3a42ec-6685-4514-bffa-57e8f5fed428",
               "__enabled": true,
               "Flags": 0,
               "Animation": {
@@ -5714,7 +5715,7 @@
           "Children": []
         },
         {
-          "__guid": "f6e07940-ad72-4fe7-acdc-bba4be793f85",
+          "__guid": "a2d63f1a-f5a3-477d-90e2-81d0d938dc52",
           "__version": 2,
           "Flags": 0,
           "Name": "Clothing - flat_shoes",
@@ -5731,7 +5732,7 @@
           "Components": [
             {
               "__type": "Sandbox.SkinnedModelRenderer",
-              "__guid": "246fc35e-a04e-4572-b2ff-5f82c9c9ac2e",
+              "__guid": "38743bfc-b831-4f23-bf73-f32ed40a0f17",
               "__enabled": true,
               "Flags": 0,
               "Animation": {
@@ -5787,7 +5788,7 @@
           "Children": []
         },
         {
-          "__guid": "9fd927e1-75e9-4abc-a2c0-f842e15b884e",
+          "__guid": "fd21dcd9-af7b-4660-a75b-8f7ce776aafe",
           "__version": 2,
           "Flags": 0,
           "Name": "Clothing - hair_tight_ponytail_brown",
@@ -5804,7 +5805,7 @@
           "Components": [
             {
               "__type": "Sandbox.SkinnedModelRenderer",
-              "__guid": "794a5f13-8405-45c4-9020-c04de37767d6",
+              "__guid": "49e34180-b843-41d4-81c3-70e3158a3aa2",
               "__enabled": true,
               "Flags": 0,
               "Animation": {
@@ -5860,7 +5861,7 @@
           "Children": []
         },
         {
-          "__guid": "5b516991-10f7-42f0-be52-f45bd3876e2d",
+          "__guid": "7151f9dd-f68c-4c4f-a616-8a9ca4527c3a",
           "__version": 2,
           "Flags": 0,
           "Name": "Clothing - vintage_necklace",
@@ -5877,7 +5878,7 @@
           "Components": [
             {
               "__type": "Sandbox.SkinnedModelRenderer",
-              "__guid": "648aa4d2-4a10-4702-b810-01a088723c7d",
+              "__guid": "1854ced1-f60c-4ab2-b992-858b87f36756",
               "__enabled": true,
               "Flags": 0,
               "Animation": {
@@ -6745,7 +6746,7 @@
           "Children": []
         },
         {
-          "__guid": "7405fc1d-485a-4d2e-ba9b-d1f05ddc5ad4",
+          "__guid": "c7ebfeeb-5317-4457-b13d-28f434db5951",
           "__version": 2,
           "Flags": 0,
           "Name": "Clothing - polo_shirt_white",
@@ -6762,7 +6763,7 @@
           "Components": [
             {
               "__type": "Sandbox.SkinnedModelRenderer",
-              "__guid": "fb8c8a06-363c-485b-8a64-223f365b07a4",
+              "__guid": "fd9f8611-55b8-4c6a-a4ab-05e7c0ec1cc3",
               "__enabled": true,
               "Flags": 0,
               "Animation": {
@@ -6818,7 +6819,7 @@
           "Children": []
         },
         {
-          "__guid": "12e74d2c-2b83-45c8-aa4b-35d6c98e1ec2",
+          "__guid": "9490e0e7-0f56-4a77-a5a7-508356bb252a",
           "__version": 2,
           "Flags": 0,
           "Name": "Clothing - jeans_black",
@@ -6835,7 +6836,7 @@
           "Components": [
             {
               "__type": "Sandbox.SkinnedModelRenderer",
-              "__guid": "f9d52abb-ba43-4775-bac7-eb8b55d63469",
+              "__guid": "a96b1dd6-9831-4a65-a61b-2076a41fa486",
               "__enabled": true,
               "Flags": 0,
               "Animation": {
@@ -6891,7 +6892,7 @@
           "Children": []
         },
         {
-          "__guid": "a7c0d713-88d6-4e99-9d79-05f3fb4e91d6",
+          "__guid": "68db2f98-672f-4c88-a64a-32e6a3dc5144",
           "__version": 2,
           "Flags": 0,
           "Name": "Clothing - sneakers",
@@ -6908,7 +6909,7 @@
           "Components": [
             {
               "__type": "Sandbox.SkinnedModelRenderer",
-              "__guid": "7709106d-3017-443d-8860-9d7292820d52",
+              "__guid": "3f37349f-5355-465a-93fd-af723b412e35",
               "__enabled": true,
               "Flags": 0,
               "Animation": {
@@ -6964,7 +6965,7 @@
           "Children": []
         },
         {
-          "__guid": "93d2fd7d-7086-45de-b917-6e47ae8d889a",
+          "__guid": "63cf6f84-2189-4e5c-8025-e8efac26ec42",
           "__version": 2,
           "Flags": 0,
           "Name": "Clothing - short_dreadlocks",
@@ -6981,7 +6982,7 @@
           "Components": [
             {
               "__type": "Sandbox.SkinnedModelRenderer",
-              "__guid": "54be8003-cbef-42f2-9ef4-66eaaf52f895",
+              "__guid": "1dc95b51-9f41-4255-bcf4-185f623cb5da",
               "__enabled": true,
               "Flags": 0,
               "Animation": {
@@ -7037,7 +7038,7 @@
           "Children": []
         },
         {
-          "__guid": "615b2c3c-df24-43c5-b00f-c3e422b9c635",
+          "__guid": "91eb445c-cca4-4c0b-89d6-4bd166da7879",
           "__version": 2,
           "Flags": 0,
           "Name": "Clothing - goatee",
@@ -7054,7 +7055,7 @@
           "Components": [
             {
               "__type": "Sandbox.SkinnedModelRenderer",
-              "__guid": "853c5e58-7e95-41f6-afa0-6a4febf664f0",
+              "__guid": "f1c21490-aab7-4950-b803-0a1370574f44",
               "__enabled": true,
               "Flags": 0,
               "Animation": {
@@ -7110,7 +7111,7 @@
           "Children": []
         },
         {
-          "__guid": "c94fe9f2-0a3d-4806-ab8d-80d1b496b016",
+          "__guid": "9c1c9a57-a2ba-40f7-89dc-c93176752a7a",
           "__version": 2,
           "Flags": 0,
           "Name": "Clothing - modern_watch_black",
@@ -7127,7 +7128,7 @@
           "Components": [
             {
               "__type": "Sandbox.SkinnedModelRenderer",
-              "__guid": "e9c67fac-2279-4ef1-b104-648933224691",
+              "__guid": "9b73c790-38c5-4f20-baaa-b7ad18cf68c9",
               "__enabled": true,
               "Flags": 0,
               "Animation": {
@@ -7724,7 +7725,7 @@
           "Children": []
         },
         {
-          "__guid": "58656b38-810b-4462-bdbf-691b706bdd01",
+          "__guid": "86d55113-229f-46be-adec-dcca312ddaa2",
           "__version": 2,
           "Flags": 0,
           "Name": "Clothing - flannel_shirt",
@@ -7741,7 +7742,7 @@
           "Components": [
             {
               "__type": "Sandbox.SkinnedModelRenderer",
-              "__guid": "5d75bb23-761d-40db-81b1-895dda7850dc",
+              "__guid": "dcc6ba4e-c563-4645-b87e-c5bda63b5b9e",
               "__enabled": true,
               "Flags": 0,
               "Animation": {
@@ -7797,7 +7798,7 @@
           "Children": []
         },
         {
-          "__guid": "4cb60142-a6ae-4d0f-90b5-72e70f944cb5",
+          "__guid": "c00ae50c-4f1a-4621-9c6e-ae17dbb3e2a8",
           "__version": 2,
           "Flags": 0,
           "Name": "Clothing - jeans",
@@ -7814,7 +7815,7 @@
           "Components": [
             {
               "__type": "Sandbox.SkinnedModelRenderer",
-              "__guid": "ddcc06d1-949a-4416-b3cc-5d400814b3ed",
+              "__guid": "135221e6-9d2e-40f4-b520-1703a13a3b6c",
               "__enabled": true,
               "Flags": 0,
               "Animation": {
@@ -7870,7 +7871,7 @@
           "Children": []
         },
         {
-          "__guid": "2cee8d9f-c718-4f37-b848-ce3e2a087460",
+          "__guid": "24129949-87a7-403f-862e-9b4c93b0ed3a",
           "__version": 2,
           "Flags": 0,
           "Name": "Clothing - trainers",
@@ -7887,7 +7888,7 @@
           "Components": [
             {
               "__type": "Sandbox.SkinnedModelRenderer",
-              "__guid": "59257101-7d2d-4463-a932-1bc8abb5eb6b",
+              "__guid": "dd7da404-87af-485d-9ba4-8e8d44901923",
               "__enabled": true,
               "Flags": 0,
               "Animation": {
@@ -7943,7 +7944,7 @@
           "Children": []
         },
         {
-          "__guid": "21b34a37-a1d4-496c-9ea8-f63a857aaa26",
+          "__guid": "60a916ed-60a8-4b00-a60f-6db41af22074",
           "__version": 2,
           "Flags": 0,
           "Name": "Clothing - hair_messy_bun",
@@ -7960,7 +7961,7 @@
           "Components": [
             {
               "__type": "Sandbox.SkinnedModelRenderer",
-              "__guid": "552215dd-8db5-4634-9848-527c20b99084",
+              "__guid": "66aa25b1-73a6-4d8c-9504-0a4a293f3061",
               "__enabled": true,
               "Flags": 0,
               "Animation": {
@@ -8826,7 +8827,7 @@
           "Children": []
         },
         {
-          "__guid": "3a7b268d-ed3d-47d1-8b10-a5174816fc9f",
+          "__guid": "4bacf6dd-9918-4598-86af-1150afd6efd1",
           "__version": 2,
           "Flags": 0,
           "Name": "Clothing - waistcoat_and_shirt",
@@ -8843,7 +8844,7 @@
           "Components": [
             {
               "__type": "Sandbox.SkinnedModelRenderer",
-              "__guid": "8f43b3be-4e58-49d4-bbc7-bfcae539ed7a",
+              "__guid": "4992b1cd-0aa6-48a5-8db5-9d358df6652c",
               "__enabled": true,
               "Flags": 0,
               "Animation": {
@@ -8899,7 +8900,7 @@
           "Children": []
         },
         {
-          "__guid": "9c9fe3cc-730a-4906-a998-2544fbbdf716",
+          "__guid": "740e1530-73c6-4f04-96f6-4fb2a5c01dd2",
           "__version": 2,
           "Flags": 0,
           "Name": "Clothing - trousers.smart",
@@ -8916,7 +8917,7 @@
           "Components": [
             {
               "__type": "Sandbox.SkinnedModelRenderer",
-              "__guid": "369d2f46-5e5f-4e4e-9832-3f3825f43ba8",
+              "__guid": "af9635a9-0988-4550-9474-930d301ab2fe",
               "__enabled": true,
               "Flags": 0,
               "Animation": {
@@ -8972,7 +8973,7 @@
           "Children": []
         },
         {
-          "__guid": "c92e8948-79d6-4d26-b7e9-6832b807f62e",
+          "__guid": "aed7c60c-1075-4669-83a2-797b476c99e9",
           "__version": 2,
           "Flags": 0,
           "Name": "Clothing - flat_shoes",
@@ -8989,7 +8990,7 @@
           "Components": [
             {
               "__type": "Sandbox.SkinnedModelRenderer",
-              "__guid": "5d96fe7f-7a5a-47de-a3ac-cb65b792ab3b",
+              "__guid": "fd698835-da54-4071-8c19-76f0d598b854",
               "__enabled": true,
               "Flags": 0,
               "Animation": {
@@ -9045,7 +9046,7 @@
           "Children": []
         },
         {
-          "__guid": "268612e9-d106-4fd2-b1e7-e17e20ddd72f",
+          "__guid": "d6ff750e-48eb-40c5-a64f-2943c73f2017",
           "__version": 2,
           "Flags": 0,
           "Name": "Clothing - hair_slicked_back_balding",
@@ -9062,7 +9063,7 @@
           "Components": [
             {
               "__type": "Sandbox.SkinnedModelRenderer",
-              "__guid": "90162a01-c045-4d7f-a50e-7a7b4d60aa3e",
+              "__guid": "50996f85-7bc6-4a90-ba63-9fd3fb7a4664",
               "__enabled": true,
               "Flags": 0,
               "Animation": {
@@ -9118,7 +9119,7 @@
           "Children": []
         },
         {
-          "__guid": "1e88885e-c0e4-41af-94a2-86063e40b9c0",
+          "__guid": "1096fae1-b610-4b89-8c8a-dd5653f83405",
           "__version": 2,
           "Flags": 0,
           "Name": "Clothing - moustache",
@@ -9135,7 +9136,7 @@
           "Components": [
             {
               "__type": "Sandbox.SkinnedModelRenderer",
-              "__guid": "6af45993-9f7e-4cd3-8898-63769f37aa17",
+              "__guid": "7c472521-b6d9-41da-912f-9cab92479149",
               "__enabled": true,
               "Flags": 0,
               "Animation": {
@@ -9191,7 +9192,7 @@
           "Children": []
         },
         {
-          "__guid": "447f8354-5b11-474d-abf3-3af750e96ed0",
+          "__guid": "694d829d-dc44-4c15-a25b-1c9503999a63",
           "__version": 2,
           "Flags": 0,
           "Name": "Clothing - modern_watch",
@@ -9208,7 +9209,7 @@
           "Components": [
             {
               "__type": "Sandbox.SkinnedModelRenderer",
-              "__guid": "ffc86b67-870b-42f1-8b53-5c5025c20751",
+              "__guid": "043ac2c6-5f5d-4053-a13d-03cc0b92e658",
               "__enabled": true,
               "Flags": 0,
               "Animation": {
@@ -10087,11 +10088,14 @@
             "go": "43697474-9028-4be8-9f6f-3ae0fa6976b3"
           },
           "FirstDelay": 20,
+          "GridSize": 3,
           "LetterOnlyChance": 0.35,
           "MaxGap": 180,
-          "MaxParcels": 7,
+          "MaxParcels": 15,
+          "MaxReward": 5,
           "MinGap": 90,
-          "MinParcels": 4,
+          "MinParcels": 2,
+          "MinReward": 1,
           "OnComponentDestroy": null,
           "OnComponentDisabled": null,
           "OnComponentEnabled": null,
@@ -10102,8 +10106,6 @@
             "_type": "gameobject",
             "prefab": "prefabs/parcel.prefab"
           },
-          "PayPerParcel": 1,
-          "SortedBonus": 4,
           "Spacing": 19
         }
       ],

@@ -37,7 +37,10 @@
 				<div class="task-bar">
 					<div class="task-fill" style="width: @(DeliveryPercent)%;"></div>
 				</div>
-				<div class="task-count">Sorted @Delivery.Sorted/@Delivery.Total</div>
+				<div class="task-row task-count">
+					<div>Sorted @Delivery.Sorted/@Delivery.Total</div>
+					<div class="task-reward">$@Delivery.Reward</div>
+				</div>
 			</div>
 		}
 
@@ -55,11 +58,6 @@
 			</div>
 		}
 	</div>
-
-	@if ( Message is not null )
-	{
-		<div class="message">@Message</div>
-	}
 
 	@if ( Station is not null )
 	{
@@ -238,8 +236,6 @@
 	/// </summary>
 	const float NewOrderTime = 3f;
 
-	string Message => Station?.ActiveMessage ?? Player?.ActiveMessage;
-
 	/// <summary>
 	/// The Upgrades button shows at the coffee machine, where the cursor is free to click it.
 	/// </summary>
@@ -409,7 +405,6 @@
 		hash.Add( Station?.IsInside );
 		hash.Add( ShowUpgradesButton );
 		hash.Add( UpgradesOpen );
-		hash.Add( Message );
 		hash.Add( Prompt );
 		hash.Add( CarryingName );
 		hash.Add( Player?.Money );
@@ -417,6 +412,7 @@
 		var delivery = Delivery;
 		hash.Add( delivery?.Sorted );
 		hash.Add( delivery?.Total );
+		hash.Add( delivery?.Reward );
 
 		foreach ( var order in OrdersOnTheWay )
 		{
