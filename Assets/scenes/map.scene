@@ -13929,7 +13929,7 @@
           "__version": 2,
           "Flags": 0,
           "Name": "Intern Desk",
-          "Position": "-8,222,0",
+          "Position": "-58,222,0",
           "Rotation": "0,0,0,1",
           "Scale": "1,1,1",
           "Tags": "",
@@ -14848,7 +14848,7 @@
           "__version": 2,
           "Flags": 0,
           "Name": "Supply Rack",
-          "Position": "-72,226,0",
+          "Position": "-122,226,0",
           "Rotation": "0,0,-0.707106769,0.707106769",
           "Scale": "1,1,1",
           "Tags": "",
@@ -43202,7 +43202,7 @@
               "Children": []
             },
             {
-              "__guid": "1263b439-4654-45b6-a6a5-05b974eb8a8a",
+              "__guid": "dacf15ee-d41d-4d28-b6e5-761256508baf",
               "__version": 2,
               "Flags": 0,
               "Name": "Basement Ceiling (ground slab)",
@@ -43219,7 +43219,7 @@
               "Components": [],
               "Children": [
                 {
-                  "__guid": "568feef8-eb24-493a-9ddd-cc616a444e70",
+                  "__guid": "1357a2d3-15d1-4057-b7c0-4c0bb35705a8",
                   "__version": 2,
                   "Flags": 0,
                   "Name": "Slab West",
@@ -43236,7 +43236,7 @@
                   "Components": [
                     {
                       "__type": "Sandbox.MeshComponent",
-                      "__guid": "1ad5bff2-1cff-40b6-9344-675c61bc10b3",
+                      "__guid": "9730b49c-4b00-4bfe-af5b-6bf20bfe4984",
                       "__enabled": true,
                       "Flags": 0,
                       "ColliderFlags": 0,
@@ -43250,7 +43250,7 @@
                       "LightmapOffset": null,
                       "Mesh": {
                         "Data": {
-                          "$blob": "2fb8d6be-6db5-8b7e-ae6d-25656d11795b"
+                          "$blob": "10ceca39-04f5-8443-b42c-c28596ebb3fd"
                         },
                         "Materials": [
                           "materials/concrete/floor/concrete_polished_01.vmat",
@@ -43279,11 +43279,11 @@
                   "Children": []
                 },
                 {
-                  "__guid": "ea18218f-412f-495a-89cc-fc4a726685d4",
+                  "__guid": "9f0eebf3-679f-460f-a0d3-c1e306da3e02",
                   "__version": 2,
                   "Flags": 0,
                   "Name": "Slab East",
-                  "Position": "384,-830.5,-4",
+                  "Position": "424,-830.5,-4",
                   "Rotation": "0,0,0,1",
                   "Scale": "1,1,1",
                   "Tags": "world",
@@ -43296,7 +43296,7 @@
                   "Components": [
                     {
                       "__type": "Sandbox.MeshComponent",
-                      "__guid": "38bb98cc-06d0-4291-adb2-f31bb4cabadc",
+                      "__guid": "51b8cc03-5393-475a-beae-29b4cf2174ef",
                       "__enabled": true,
                       "Flags": 0,
                       "ColliderFlags": 0,
@@ -43310,7 +43310,7 @@
                       "LightmapOffset": null,
                       "Mesh": {
                         "Data": {
-                          "$blob": "69f1ed8e-65d9-8457-9b47-3840b18c887e"
+                          "$blob": "7be03f9b-6089-8f8b-a251-c028d98dc2e6"
                         },
                         "Materials": [
                           "materials/concrete/floor/concrete_polished_01.vmat",
@@ -43339,11 +43339,11 @@
                   "Children": []
                 },
                 {
-                  "__guid": "235bcb32-294a-42a3-b31e-4b4502ee1b41",
+                  "__guid": "6a862975-5eef-4cf3-b3bf-f9e7c75e74cc",
                   "__version": 2,
                   "Flags": 0,
-                  "Name": "Slab Middle Back",
-                  "Position": "300,-910.5,-4",
+                  "Name": "Slab South",
+                  "Position": "340,-945.25,-4",
                   "Rotation": "0,0,0,1",
                   "Scale": "1,1,1",
                   "Tags": "world",
@@ -43356,7 +43356,7 @@
                   "Components": [
                     {
                       "__type": "Sandbox.MeshComponent",
-                      "__guid": "94d0096d-7fb0-4554-9cb9-3e2c873203e6",
+                      "__guid": "47ab5d56-1b46-4484-9336-40eda2d35992",
                       "__enabled": true,
                       "Flags": 0,
                       "ColliderFlags": 0,
@@ -43370,7 +43370,7 @@
                       "LightmapOffset": null,
                       "Mesh": {
                         "Data": {
-                          "$blob": "f9bb218b-c6c7-8878-90eb-bcdec58a911f"
+                          "$blob": "3d9c3328-28f7-8f04-9327-3fbad65aee1d"
                         },
                         "Materials": [
                           "materials/concrete/floor/concrete_polished_01.vmat",
@@ -43399,11 +43399,11 @@
                   "Children": []
                 },
                 {
-                  "__guid": "c7aa9f0e-781e-4f9a-ad5d-4456deadc073",
+                  "__guid": "aeedc0ce-7a23-4f5d-a139-8e022bebd3ee",
                   "__version": 2,
                   "Flags": 0,
-                  "Name": "Slab Landing",
-                  "Position": "300,-516,-4",
+                  "Name": "Slab Door Landing",
+                  "Position": "302,-532,-4",
                   "Rotation": "0,0,0,1",
                   "Scale": "1,1,1",
                   "Tags": "world",
@@ -43416,7 +43416,7 @@
                   "Components": [
                     {
                       "__type": "Sandbox.MeshComponent",
-                      "__guid": "627a8cc1-21a3-428b-8f83-4b8e33b25e20",
+                      "__guid": "99384b6d-71f7-42ff-881f-7139a4737c82",
                       "__enabled": true,
                       "Flags": 0,
                       "ColliderFlags": 0,
@@ -43430,7 +43430,7 @@
                       "LightmapOffset": null,
                       "Mesh": {
                         "Data": {
-                          "$blob": "eebcf7a4-f9cd-8017-9904-151891ad57c4"
+                          "$blob": "c1195fc8-fe50-8fbe-99d6-34381bb4fb5f"
                         },
                         "Materials": [
                           "materials/concrete/floor/concrete_polished_01.vmat",
@@ -44208,7 +44208,7 @@
               "Children": []
             },
             {
-              "__guid": "1c42c165-159f-4cfa-99e7-b428e1600364",
+              "__guid": "79adec2d-922a-4059-a106-d5229682b9e2",
               "__version": 2,
               "Flags": 0,
               "Name": "Ground Grass West",
@@ -44225,7 +44225,7 @@
               "Components": [
                 {
                   "__type": "Sandbox.ModelRenderer",
-                  "__guid": "dd90d49a-dd7d-493a-93c1-c9789d8f6935",
+                  "__guid": "9f7593d3-e0e1-4ae8-9d06-f6186159330c",
                   "__enabled": true,
                   "Flags": 0,
                   "BodyGroups": 18446744073709551615,
@@ -44261,13 +44261,13 @@
               "Children": []
             },
             {
-              "__guid": "a6bfbc85-ae48-4278-9242-2be409319c83",
+              "__guid": "92d019b7-e792-4fe8-a382-eb6358939659",
               "__version": 2,
               "Flags": 0,
               "Name": "Ground Grass East",
-              "Position": "1624,50,-2.5",
+              "Position": "1664,50,-2.5",
               "Rotation": "0,0,0,1",
-              "Scale": "51.0400009,102,0.0599999987",
+              "Scale": "49.4399986,102,0.0599999987",
               "Tags": "",
               "Enabled": true,
               "NetworkMode": 2,
@@ -44278,7 +44278,7 @@
               "Components": [
                 {
                   "__type": "Sandbox.ModelRenderer",
-                  "__guid": "92815159-c6d9-46b4-a856-99da78a744a2",
+                  "__guid": "1d2cd164-e240-42ef-a85c-62d6ecf6ee63",
                   "__enabled": true,
                   "Flags": 0,
                   "BodyGroups": 18446744073709551615,
@@ -44314,13 +44314,13 @@
               "Children": []
             },
             {
-              "__guid": "3ae77c31-4dbf-4538-910c-71ce02cecbb2",
+              "__guid": "b6b9d602-09a5-4038-bbc8-eb079ec070c8",
               "__version": 2,
               "Flags": 0,
               "Name": "Ground Grass South",
-              "Position": "300,-1588,-2.5",
+              "Position": "340,-1622.75,-2.5",
               "Rotation": "0,0,0,1",
-              "Scale": "1.91999996,36.4799995,0.0599999987",
+              "Scale": "3.51999998,35.0900002,0.0599999987",
               "Tags": "",
               "Enabled": true,
               "NetworkMode": 2,
@@ -44331,7 +44331,7 @@
               "Components": [
                 {
                   "__type": "Sandbox.ModelRenderer",
-                  "__guid": "a3a9241f-114f-4147-952e-a9bf57ced734",
+                  "__guid": "f58cdaa7-6062-4d78-af8e-e978371537ca",
                   "__enabled": true,
                   "Flags": 0,
                   "BodyGroups": 18446744073709551615,
@@ -44367,13 +44367,13 @@
               "Children": []
             },
             {
-              "__guid": "45b9890e-15df-4c63-9153-6b56e032b951",
+              "__guid": "7c98fef4-fa60-4d03-aa62-ca20a168911d",
               "__version": 2,
               "Flags": 0,
               "Name": "Ground Grass North",
-              "Position": "300,1046,-2.5",
+              "Position": "340,1046,-2.5",
               "Rotation": "0,0,0,1",
-              "Scale": "1.91999996,62.1599998,0.0599999987",
+              "Scale": "3.51999998,62.1599998,0.0599999987",
               "Tags": "",
               "Enabled": true,
               "NetworkMode": 2,
@@ -44384,7 +44384,7 @@
               "Components": [
                 {
                   "__type": "Sandbox.ModelRenderer",
-                  "__guid": "6dd13ba1-0ed7-4284-827a-5802df57ef8a",
+                  "__guid": "673f2a87-36f2-4619-9500-267cbc852870",
                   "__enabled": true,
                   "Flags": 0,
                   "BodyGroups": 18446744073709551615,
@@ -63150,7 +63150,7 @@
                   "__version": 2,
                   "Flags": 0,
                   "Name": "Storage Bulkhead 4",
-                  "Position": "385,-620,-8",
+                  "Position": "310,-800,-8",
                   "Rotation": "0,1,0,-4.37113883E-08",
                   "Scale": "1,1,1",
                   "Tags": "",
@@ -67514,369 +67514,10 @@
               "Children": []
             },
             {
-              "__guid": "c8db5ad7-97ab-4ec6-9062-db27757881a9",
+              "__guid": "4f9b17be-96b2-4df3-b936-4cf315189b36",
               "__version": 2,
               "Flags": 0,
-              "Name": "Stairwell Wall West (above ground)",
-              "Position": "256,-592,68",
-              "Rotation": "0,0,0,1",
-              "Scale": "1,1,1",
-              "Tags": "world",
-              "Enabled": true,
-              "NetworkMode": 2,
-              "NetworkFlags": 0,
-              "NetworkOrphaned": 0,
-              "NetworkTransmit": true,
-              "OwnerTransfer": 1,
-              "Components": [
-                {
-                  "__type": "Sandbox.MeshComponent",
-                  "__guid": "3b7b9a6b-23df-441e-9792-5ddb0c2031ee",
-                  "__enabled": true,
-                  "Flags": 0,
-                  "ColliderFlags": 0,
-                  "Collision": "Mesh",
-                  "Color": "1,0.94,0.85,1",
-                  "DisabledInLowQuality": false,
-                  "Elasticity": null,
-                  "Friction": null,
-                  "HideInGame": false,
-                  "IsTrigger": false,
-                  "LightmapOffset": null,
-                  "Mesh": {
-                    "Data": {
-                      "$blob": "dc378f10-bfa0-8673-8a6a-326a13b239af"
-                    },
-                    "Materials": [
-                      "materials/concrete/floor/concrete_polished_01.vmat",
-                      "materials/generic/wall_brick_new.vmat"
-                    ]
-                  },
-                  "OnComponentDestroy": null,
-                  "OnComponentDisabled": null,
-                  "OnComponentEnabled": null,
-                  "OnComponentFixedUpdate": null,
-                  "OnComponentStart": null,
-                  "OnComponentUpdate": null,
-                  "OnObjectTriggerEnter": null,
-                  "OnObjectTriggerExit": null,
-                  "OnTriggerEnter": null,
-                  "OnTriggerExit": null,
-                  "RenderOrder": 0,
-                  "RenderType": "On",
-                  "RollingResistance": null,
-                  "SmoothingAngle": 0,
-                  "Static": true,
-                  "Surface": null,
-                  "SurfaceVelocity": "0,0,0"
-                }
-              ],
-              "Children": []
-            },
-            {
-              "__guid": "c8bdf665-654c-4910-8d32-80fd3f4d6204",
-              "__version": 2,
-              "Flags": 0,
-              "Name": "Stairwell Wall East (above ground)",
-              "Position": "344,-592,68",
-              "Rotation": "0,0,0,1",
-              "Scale": "1,1,1",
-              "Tags": "world",
-              "Enabled": true,
-              "NetworkMode": 2,
-              "NetworkFlags": 0,
-              "NetworkOrphaned": 0,
-              "NetworkTransmit": true,
-              "OwnerTransfer": 1,
-              "Components": [
-                {
-                  "__type": "Sandbox.MeshComponent",
-                  "__guid": "cb792a4e-3ddf-4621-9dec-0be7912d6497",
-                  "__enabled": true,
-                  "Flags": 0,
-                  "ColliderFlags": 0,
-                  "Collision": "Mesh",
-                  "Color": "1,0.94,0.85,1",
-                  "DisabledInLowQuality": false,
-                  "Elasticity": null,
-                  "Friction": null,
-                  "HideInGame": false,
-                  "IsTrigger": false,
-                  "LightmapOffset": null,
-                  "Mesh": {
-                    "Data": {
-                      "$blob": "d5b60bf5-3197-8775-bd6c-41acf84cb8d6"
-                    },
-                    "Materials": [
-                      "materials/concrete/floor/concrete_polished_01.vmat",
-                      "materials/generic/wall_brick_new.vmat"
-                    ]
-                  },
-                  "OnComponentDestroy": null,
-                  "OnComponentDisabled": null,
-                  "OnComponentEnabled": null,
-                  "OnComponentFixedUpdate": null,
-                  "OnComponentStart": null,
-                  "OnComponentUpdate": null,
-                  "OnObjectTriggerEnter": null,
-                  "OnObjectTriggerExit": null,
-                  "OnTriggerEnter": null,
-                  "OnTriggerExit": null,
-                  "RenderOrder": 0,
-                  "RenderType": "On",
-                  "RollingResistance": null,
-                  "SmoothingAngle": 0,
-                  "Static": true,
-                  "Surface": null,
-                  "SurfaceVelocity": "0,0,0"
-                }
-              ],
-              "Children": []
-            },
-            {
-              "__guid": "56f8d5cf-00e2-4699-95df-66a669531230",
-              "__version": 2,
-              "Flags": 0,
-              "Name": "Stairwell Wall Back (above ground)",
-              "Position": "300,-672,68",
-              "Rotation": "0,0,0,1",
-              "Scale": "1,1,1",
-              "Tags": "world",
-              "Enabled": true,
-              "NetworkMode": 2,
-              "NetworkFlags": 0,
-              "NetworkOrphaned": 0,
-              "NetworkTransmit": true,
-              "OwnerTransfer": 1,
-              "Components": [
-                {
-                  "__type": "Sandbox.MeshComponent",
-                  "__guid": "ab67ecec-67f5-4cae-9e53-e7b7ee41ad29",
-                  "__enabled": true,
-                  "Flags": 0,
-                  "ColliderFlags": 0,
-                  "Collision": "Mesh",
-                  "Color": "1,0.94,0.85,1",
-                  "DisabledInLowQuality": false,
-                  "Elasticity": null,
-                  "Friction": null,
-                  "HideInGame": false,
-                  "IsTrigger": false,
-                  "LightmapOffset": null,
-                  "Mesh": {
-                    "Data": {
-                      "$blob": "3163a411-e137-8311-b0a2-d163f0c2bbef"
-                    },
-                    "Materials": [
-                      "materials/concrete/floor/concrete_polished_01.vmat",
-                      "materials/generic/wall_brick_new.vmat"
-                    ]
-                  },
-                  "OnComponentDestroy": null,
-                  "OnComponentDisabled": null,
-                  "OnComponentEnabled": null,
-                  "OnComponentFixedUpdate": null,
-                  "OnComponentStart": null,
-                  "OnComponentUpdate": null,
-                  "OnObjectTriggerEnter": null,
-                  "OnObjectTriggerExit": null,
-                  "OnTriggerEnter": null,
-                  "OnTriggerExit": null,
-                  "RenderOrder": 0,
-                  "RenderType": "On",
-                  "RollingResistance": null,
-                  "SmoothingAngle": 0,
-                  "Static": true,
-                  "Surface": null,
-                  "SurfaceVelocity": "0,0,0"
-                }
-              ],
-              "Children": []
-            },
-            {
-              "__guid": "0b24e4c7-5d23-4216-8c9c-712aef577b5b",
-              "__version": 2,
-              "Flags": 0,
-              "Name": "Stairwell Roof",
-              "Position": "300,-592,148",
-              "Rotation": "0,0,0,1",
-              "Scale": "1,1,1",
-              "Tags": "world",
-              "Enabled": true,
-              "NetworkMode": 2,
-              "NetworkFlags": 0,
-              "NetworkOrphaned": 0,
-              "NetworkTransmit": true,
-              "OwnerTransfer": 1,
-              "Components": [
-                {
-                  "__type": "Sandbox.MeshComponent",
-                  "__guid": "1ab6b097-fa21-4720-a10c-126fe1728e9d",
-                  "__enabled": true,
-                  "Flags": 0,
-                  "ColliderFlags": 0,
-                  "Collision": "Mesh",
-                  "Color": "1,1,1,1",
-                  "DisabledInLowQuality": false,
-                  "Elasticity": null,
-                  "Friction": null,
-                  "HideInGame": false,
-                  "IsTrigger": false,
-                  "LightmapOffset": null,
-                  "Mesh": {
-                    "Data": {
-                      "$blob": "d62c9c7e-73de-8be4-a201-1a1926c83e20"
-                    },
-                    "Materials": [
-                      "materials/concrete/floor/concrete_polished_01.vmat",
-                      "materials/concrete/ceiling/concrete_ceiling.vmat",
-                      "materials/generic/wall_brick_new.vmat"
-                    ]
-                  },
-                  "OnComponentDestroy": null,
-                  "OnComponentDisabled": null,
-                  "OnComponentEnabled": null,
-                  "OnComponentFixedUpdate": null,
-                  "OnComponentStart": null,
-                  "OnComponentUpdate": null,
-                  "OnObjectTriggerEnter": null,
-                  "OnObjectTriggerExit": null,
-                  "OnTriggerEnter": null,
-                  "OnTriggerExit": null,
-                  "RenderOrder": 0,
-                  "RenderType": "On",
-                  "RollingResistance": null,
-                  "SmoothingAngle": 0,
-                  "Static": true,
-                  "Surface": null,
-                  "SurfaceVelocity": "0,0,0"
-                }
-              ],
-              "Children": []
-            },
-            {
-              "__guid": "03ccab6c-6252-49cd-b16a-ad64ad2d758f",
-              "__version": 2,
-              "Flags": 0,
-              "Name": "Stair Wall West (basement)",
-              "Position": "256,-624.75,-80",
-              "Rotation": "0,0,0,1",
-              "Scale": "1,1,1",
-              "Tags": "world",
-              "Enabled": true,
-              "NetworkMode": 2,
-              "NetworkFlags": 0,
-              "NetworkOrphaned": 0,
-              "NetworkTransmit": true,
-              "OwnerTransfer": 1,
-              "Components": [
-                {
-                  "__type": "Sandbox.MeshComponent",
-                  "__guid": "09896645-6d9d-4443-95b1-20540768e14e",
-                  "__enabled": true,
-                  "Flags": 0,
-                  "ColliderFlags": 0,
-                  "Collision": "Mesh",
-                  "Color": "1,0.94,0.85,1",
-                  "DisabledInLowQuality": false,
-                  "Elasticity": null,
-                  "Friction": null,
-                  "HideInGame": false,
-                  "IsTrigger": false,
-                  "LightmapOffset": null,
-                  "Mesh": {
-                    "Data": {
-                      "$blob": "e0b27e04-ac78-8422-a410-cf4e62a7a7f2"
-                    },
-                    "Materials": [
-                      "materials/concrete/floor/concrete_polished_01.vmat"
-                    ]
-                  },
-                  "OnComponentDestroy": null,
-                  "OnComponentDisabled": null,
-                  "OnComponentEnabled": null,
-                  "OnComponentFixedUpdate": null,
-                  "OnComponentStart": null,
-                  "OnComponentUpdate": null,
-                  "OnObjectTriggerEnter": null,
-                  "OnObjectTriggerExit": null,
-                  "OnTriggerEnter": null,
-                  "OnTriggerExit": null,
-                  "RenderOrder": 0,
-                  "RenderType": "On",
-                  "RollingResistance": null,
-                  "SmoothingAngle": 0,
-                  "Static": true,
-                  "Surface": null,
-                  "SurfaceVelocity": "0,0,0"
-                }
-              ],
-              "Children": []
-            },
-            {
-              "__guid": "14453493-fe49-4678-8cec-ce3953ec90ca",
-              "__version": 2,
-              "Flags": 0,
-              "Name": "Stair Wall East (basement)",
-              "Position": "344,-624.75,-80",
-              "Rotation": "0,0,0,1",
-              "Scale": "1,1,1",
-              "Tags": "world",
-              "Enabled": true,
-              "NetworkMode": 2,
-              "NetworkFlags": 0,
-              "NetworkOrphaned": 0,
-              "NetworkTransmit": true,
-              "OwnerTransfer": 1,
-              "Components": [
-                {
-                  "__type": "Sandbox.MeshComponent",
-                  "__guid": "033511bf-9a40-4abe-b5a8-81d31e3d8eb4",
-                  "__enabled": true,
-                  "Flags": 0,
-                  "ColliderFlags": 0,
-                  "Collision": "Mesh",
-                  "Color": "1,0.94,0.85,1",
-                  "DisabledInLowQuality": false,
-                  "Elasticity": null,
-                  "Friction": null,
-                  "HideInGame": false,
-                  "IsTrigger": false,
-                  "LightmapOffset": null,
-                  "Mesh": {
-                    "Data": {
-                      "$blob": "e0b27e04-ac78-8422-a410-cf4e62a7a7f2"
-                    },
-                    "Materials": [
-                      "materials/concrete/floor/concrete_polished_01.vmat"
-                    ]
-                  },
-                  "OnComponentDestroy": null,
-                  "OnComponentDisabled": null,
-                  "OnComponentEnabled": null,
-                  "OnComponentFixedUpdate": null,
-                  "OnComponentStart": null,
-                  "OnComponentUpdate": null,
-                  "OnObjectTriggerEnter": null,
-                  "OnObjectTriggerExit": null,
-                  "OnTriggerEnter": null,
-                  "OnTriggerExit": null,
-                  "RenderOrder": 0,
-                  "RenderType": "On",
-                  "RollingResistance": null,
-                  "SmoothingAngle": 0,
-                  "Static": true,
-                  "Surface": null,
-                  "SurfaceVelocity": "0,0,0"
-                }
-              ],
-              "Children": []
-            },
-            {
-              "__guid": "90fe09b4-d063-481b-bd40-746294a774d4",
-              "__version": 2,
-              "Flags": 0,
-              "Name": "Basement Stairs",
+              "Name": "Switchback Stairs",
               "Position": "0,0,0",
               "Rotation": "0,0,0,1",
               "Scale": "1,1,1",
@@ -67890,11 +67531,11 @@
               "Components": [],
               "Children": [
                 {
-                  "__guid": "573faa6d-f5e1-44b2-a601-21931584e399",
+                  "__guid": "5d6eab00-0c0f-489d-b720-817275689bff",
                   "__version": 2,
                   "Flags": 0,
-                  "Name": "Basement Step 1",
-                  "Position": "300,-531.25,-80.75",
+                  "Name": "Flight 1 Step 1",
+                  "Position": "298,-563.25,-80.75",
                   "Rotation": "0,0,0,1",
                   "Scale": "1,1,1",
                   "Tags": "world",
@@ -67907,7 +67548,7 @@
                   "Components": [
                     {
                       "__type": "Sandbox.MeshComponent",
-                      "__guid": "2d2e639c-acb3-476a-b906-ebc739981886",
+                      "__guid": "a4693370-2f0a-4099-9df4-8be9a950a72e",
                       "__enabled": true,
                       "Flags": 0,
                       "ColliderFlags": 0,
@@ -67921,7 +67562,7 @@
                       "LightmapOffset": null,
                       "Mesh": {
                         "Data": {
-                          "$blob": "fa28f147-b438-8256-acbb-99990fde7133"
+                          "$blob": "77204307-10e0-8d36-b4a3-e46c8a7e4c02"
                         },
                         "Materials": [
                           "materials/concrete/floor/concrete_polished_01.vmat"
@@ -67949,11 +67590,11 @@
                   "Children": []
                 },
                 {
-                  "__guid": "ea757527-9781-4225-a37f-5b58e4b6b55a",
+                  "__guid": "f262039e-279e-4f2f-81f6-1bdbfe607e57",
                   "__version": 2,
                   "Flags": 0,
-                  "Name": "Basement Step 2",
-                  "Position": "300,-545.75,-85.5",
+                  "Name": "Flight 1 Step 2",
+                  "Position": "298,-577.75,-85.5",
                   "Rotation": "0,0,0,1",
                   "Scale": "1,1,1",
                   "Tags": "world",
@@ -67966,7 +67607,7 @@
                   "Components": [
                     {
                       "__type": "Sandbox.MeshComponent",
-                      "__guid": "08e1f7d8-7c53-412f-94ec-c77c4865ea7e",
+                      "__guid": "d4aa8d47-0ae0-4ccc-b15b-8ad2ebcfb785",
                       "__enabled": true,
                       "Flags": 0,
                       "ColliderFlags": 0,
@@ -67980,7 +67621,7 @@
                       "LightmapOffset": null,
                       "Mesh": {
                         "Data": {
-                          "$blob": "26f39e78-1e22-8e9c-bee4-ca2240953db3"
+                          "$blob": "16580777-3850-8f8e-a7cf-9fd65dd5798f"
                         },
                         "Materials": [
                           "materials/concrete/floor/concrete_polished_01.vmat"
@@ -68008,11 +67649,11 @@
                   "Children": []
                 },
                 {
-                  "__guid": "a783f5e1-09a0-48c3-8823-6fd39d48b9e7",
+                  "__guid": "415b8bc2-05c7-4697-bea5-48d81306a9a3",
                   "__version": 2,
                   "Flags": 0,
-                  "Name": "Basement Step 3",
-                  "Position": "300,-560.25,-90.25",
+                  "Name": "Flight 1 Step 3",
+                  "Position": "298,-592.25,-90.25",
                   "Rotation": "0,0,0,1",
                   "Scale": "1,1,1",
                   "Tags": "world",
@@ -68025,7 +67666,7 @@
                   "Components": [
                     {
                       "__type": "Sandbox.MeshComponent",
-                      "__guid": "724d6ecd-70b7-4017-a00a-bb7e326d2b0b",
+                      "__guid": "cd4524d2-27fa-489d-956e-f23629d80184",
                       "__enabled": true,
                       "Flags": 0,
                       "ColliderFlags": 0,
@@ -68039,7 +67680,7 @@
                       "LightmapOffset": null,
                       "Mesh": {
                         "Data": {
-                          "$blob": "d08df020-acd7-8173-aa51-09d1d9ded1c7"
+                          "$blob": "a34f283a-e77e-8b7e-bbb9-3bd923e3e263"
                         },
                         "Materials": [
                           "materials/concrete/floor/concrete_polished_01.vmat"
@@ -68067,11 +67708,11 @@
                   "Children": []
                 },
                 {
-                  "__guid": "adcba134-9b8f-4b59-bb7e-a99c73b99ee9",
+                  "__guid": "e2b01b07-9206-46ea-bacb-a9573ac2806b",
                   "__version": 2,
                   "Flags": 0,
-                  "Name": "Basement Step 4",
-                  "Position": "300,-574.75,-95",
+                  "Name": "Flight 1 Step 4",
+                  "Position": "298,-606.75,-95",
                   "Rotation": "0,0,0,1",
                   "Scale": "1,1,1",
                   "Tags": "world",
@@ -68084,7 +67725,7 @@
                   "Components": [
                     {
                       "__type": "Sandbox.MeshComponent",
-                      "__guid": "1879c33f-b538-43c8-a9fe-8f981cf52483",
+                      "__guid": "e2324766-f3d3-4e60-8d97-73cb29a6ace9",
                       "__enabled": true,
                       "Flags": 0,
                       "ColliderFlags": 0,
@@ -68098,7 +67739,7 @@
                       "LightmapOffset": null,
                       "Mesh": {
                         "Data": {
-                          "$blob": "1d54253f-0475-8a2f-a243-2f920fb70136"
+                          "$blob": "53ba7b37-b684-8179-bf8b-69cbf761dc86"
                         },
                         "Materials": [
                           "materials/concrete/floor/concrete_polished_01.vmat"
@@ -68126,11 +67767,11 @@
                   "Children": []
                 },
                 {
-                  "__guid": "2cec24d3-a4ef-4279-ba05-8b0c971e6059",
+                  "__guid": "5eefe4d2-584b-47a8-b477-d7b8900416ee",
                   "__version": 2,
                   "Flags": 0,
-                  "Name": "Basement Step 5",
-                  "Position": "300,-589.25,-99.75",
+                  "Name": "Flight 1 Step 5",
+                  "Position": "298,-621.25,-99.75",
                   "Rotation": "0,0,0,1",
                   "Scale": "1,1,1",
                   "Tags": "world",
@@ -68143,7 +67784,7 @@
                   "Components": [
                     {
                       "__type": "Sandbox.MeshComponent",
-                      "__guid": "41d4ad04-4273-4a60-9bfb-a3b594278eca",
+                      "__guid": "958d46e8-165b-4f35-88c9-639ee34f87e6",
                       "__enabled": true,
                       "Flags": 0,
                       "ColliderFlags": 0,
@@ -68157,7 +67798,7 @@
                       "LightmapOffset": null,
                       "Mesh": {
                         "Data": {
-                          "$blob": "880a294c-6936-8a80-a5a6-fa704a6d19bc"
+                          "$blob": "3a1c679e-9f00-8778-8220-2b63d8ad751f"
                         },
                         "Materials": [
                           "materials/concrete/floor/concrete_polished_01.vmat"
@@ -68185,11 +67826,11 @@
                   "Children": []
                 },
                 {
-                  "__guid": "9e45f466-0f54-4343-aa5e-82ae9733a764",
+                  "__guid": "c2e073c1-a9e4-4cfa-8c4b-93c0396ab3ca",
                   "__version": 2,
                   "Flags": 0,
-                  "Name": "Basement Step 6",
-                  "Position": "300,-603.75,-104.5",
+                  "Name": "Flight 1 Step 6",
+                  "Position": "298,-635.75,-104.5",
                   "Rotation": "0,0,0,1",
                   "Scale": "1,1,1",
                   "Tags": "world",
@@ -68202,7 +67843,7 @@
                   "Components": [
                     {
                       "__type": "Sandbox.MeshComponent",
-                      "__guid": "6d5f7e79-5aa0-438b-836c-e9488b7bec74",
+                      "__guid": "57342e94-b7e8-44de-9d5f-2561ce8d9f37",
                       "__enabled": true,
                       "Flags": 0,
                       "ColliderFlags": 0,
@@ -68216,7 +67857,7 @@
                       "LightmapOffset": null,
                       "Mesh": {
                         "Data": {
-                          "$blob": "e03a7deb-2894-8cbc-8eb2-8122a9f904b6"
+                          "$blob": "1deff748-8348-8873-9bb6-3ac0d2835d00"
                         },
                         "Materials": [
                           "materials/concrete/floor/concrete_polished_01.vmat"
@@ -68244,11 +67885,11 @@
                   "Children": []
                 },
                 {
-                  "__guid": "cfbe9087-5b98-4b21-bbd9-f380d5bd6915",
+                  "__guid": "3403f957-a59b-43ec-8327-93c50c48cb99",
                   "__version": 2,
                   "Flags": 0,
-                  "Name": "Basement Step 7",
-                  "Position": "300,-618.25,-109.25",
+                  "Name": "Flight 1 Step 7",
+                  "Position": "298,-650.25,-109.25",
                   "Rotation": "0,0,0,1",
                   "Scale": "1,1,1",
                   "Tags": "world",
@@ -68261,7 +67902,7 @@
                   "Components": [
                     {
                       "__type": "Sandbox.MeshComponent",
-                      "__guid": "205c9384-5782-4324-b659-e430cfd4671b",
+                      "__guid": "073e2d78-0f50-4499-9775-366ba9031ede",
                       "__enabled": true,
                       "Flags": 0,
                       "ColliderFlags": 0,
@@ -68275,7 +67916,7 @@
                       "LightmapOffset": null,
                       "Mesh": {
                         "Data": {
-                          "$blob": "b8ccc8e0-ca98-8b0a-8198-9ddd6ea85a04"
+                          "$blob": "7152e76f-ec71-8c5c-8a24-23a6f5ee02fe"
                         },
                         "Materials": [
                           "materials/concrete/floor/concrete_polished_01.vmat"
@@ -68303,11 +67944,11 @@
                   "Children": []
                 },
                 {
-                  "__guid": "10579675-b528-4e8f-9d1a-f779c192f66a",
+                  "__guid": "547aac51-eecf-4178-80c4-a5218fcc507a",
                   "__version": 2,
                   "Flags": 0,
-                  "Name": "Basement Step 8",
-                  "Position": "300,-632.75,-114",
+                  "Name": "Half Landing",
+                  "Position": "340,-697.5,-114",
                   "Rotation": "0,0,0,1",
                   "Scale": "1,1,1",
                   "Tags": "world",
@@ -68320,7 +67961,7 @@
                   "Components": [
                     {
                       "__type": "Sandbox.MeshComponent",
-                      "__guid": "be22c099-7262-4dcf-abcf-535d7dc3d887",
+                      "__guid": "92fa0b3a-6824-4788-80ac-2741bba5d8a2",
                       "__enabled": true,
                       "Flags": 0,
                       "ColliderFlags": 0,
@@ -68334,7 +67975,7 @@
                       "LightmapOffset": null,
                       "Mesh": {
                         "Data": {
-                          "$blob": "4d4d4b30-85bd-89bb-84ff-07d096de971c"
+                          "$blob": "2e4aeaf7-a699-8810-a4ef-6d72f0f8e354"
                         },
                         "Materials": [
                           "materials/concrete/floor/concrete_polished_01.vmat"
@@ -68362,11 +68003,11 @@
                   "Children": []
                 },
                 {
-                  "__guid": "316ba03e-c312-4d1f-ab66-ace9d443f5ea",
+                  "__guid": "caadcb08-fdd7-4c63-8f2f-87995e5f9661",
                   "__version": 2,
                   "Flags": 0,
-                  "Name": "Basement Step 9",
-                  "Position": "300,-647.25,-118.75",
+                  "Name": "Flight 2 Step 1",
+                  "Position": "382,-650.25,-118.75",
                   "Rotation": "0,0,0,1",
                   "Scale": "1,1,1",
                   "Tags": "world",
@@ -68379,7 +68020,7 @@
                   "Components": [
                     {
                       "__type": "Sandbox.MeshComponent",
-                      "__guid": "fb02e34a-b2e1-41c1-a182-e71a8bc2d48e",
+                      "__guid": "d4df3747-d1fd-48a4-85ac-c4da2b48a568",
                       "__enabled": true,
                       "Flags": 0,
                       "ColliderFlags": 0,
@@ -68393,7 +68034,7 @@
                       "LightmapOffset": null,
                       "Mesh": {
                         "Data": {
-                          "$blob": "e195a48a-76d1-8efc-8888-4d53154d9d16"
+                          "$blob": "e1b4ccf7-8563-88cd-a4f0-f1c88b51e223"
                         },
                         "Materials": [
                           "materials/concrete/floor/concrete_polished_01.vmat"
@@ -68421,11 +68062,11 @@
                   "Children": []
                 },
                 {
-                  "__guid": "360df70d-d1ed-4019-a4fb-903b4ecc304e",
+                  "__guid": "b18b93fc-6283-4ce8-82ad-6fe6559feda7",
                   "__version": 2,
                   "Flags": 0,
-                  "Name": "Basement Step 10",
-                  "Position": "300,-661.75,-123.5",
+                  "Name": "Flight 2 Step 2",
+                  "Position": "382,-635.75,-123.5",
                   "Rotation": "0,0,0,1",
                   "Scale": "1,1,1",
                   "Tags": "world",
@@ -68438,7 +68079,7 @@
                   "Components": [
                     {
                       "__type": "Sandbox.MeshComponent",
-                      "__guid": "d3f49092-6a9c-4018-b7df-4645d286300b",
+                      "__guid": "5a6d0dc1-fa5f-4a51-a393-ab046f1c5b1e",
                       "__enabled": true,
                       "Flags": 0,
                       "ColliderFlags": 0,
@@ -68452,7 +68093,7 @@
                       "LightmapOffset": null,
                       "Mesh": {
                         "Data": {
-                          "$blob": "fc0b518f-ffc5-80cb-bb40-949b1fdeb5c1"
+                          "$blob": "e28be224-976c-8ae3-8c3b-b2833b479181"
                         },
                         "Materials": [
                           "materials/concrete/floor/concrete_polished_01.vmat"
@@ -68480,11 +68121,11 @@
                   "Children": []
                 },
                 {
-                  "__guid": "f3fa261f-40a6-40c9-b939-2fd298852c2b",
+                  "__guid": "927472fd-f4d1-4d3b-93a1-6159dfd81659",
                   "__version": 2,
                   "Flags": 0,
-                  "Name": "Basement Step 11",
-                  "Position": "300,-676.25,-128.25",
+                  "Name": "Flight 2 Step 3",
+                  "Position": "382,-621.25,-128.25",
                   "Rotation": "0,0,0,1",
                   "Scale": "1,1,1",
                   "Tags": "world",
@@ -68497,7 +68138,7 @@
                   "Components": [
                     {
                       "__type": "Sandbox.MeshComponent",
-                      "__guid": "e6b5d858-a420-4b9b-83b9-6fd1a2abf0b4",
+                      "__guid": "14e46247-5a98-4d86-8d19-9acb0bb4e70f",
                       "__enabled": true,
                       "Flags": 0,
                       "ColliderFlags": 0,
@@ -68511,7 +68152,7 @@
                       "LightmapOffset": null,
                       "Mesh": {
                         "Data": {
-                          "$blob": "b39db7c6-5349-8c11-81df-3f2170a0c2b6"
+                          "$blob": "c6d8eb13-504b-8a9a-8939-0a1d578548bd"
                         },
                         "Materials": [
                           "materials/concrete/floor/concrete_polished_01.vmat"
@@ -68539,11 +68180,11 @@
                   "Children": []
                 },
                 {
-                  "__guid": "a928edc4-a2cb-49ba-a30f-be4f8e19013b",
+                  "__guid": "71b799d0-e74a-4983-bf2c-80d09cafb26e",
                   "__version": 2,
                   "Flags": 0,
-                  "Name": "Basement Step 12",
-                  "Position": "300,-690.75,-133",
+                  "Name": "Flight 2 Step 4",
+                  "Position": "382,-606.75,-133",
                   "Rotation": "0,0,0,1",
                   "Scale": "1,1,1",
                   "Tags": "world",
@@ -68556,7 +68197,7 @@
                   "Components": [
                     {
                       "__type": "Sandbox.MeshComponent",
-                      "__guid": "546cf6e9-aab3-4f82-8937-85f227ecb039",
+                      "__guid": "90148503-598f-47e5-a34d-824cca11e295",
                       "__enabled": true,
                       "Flags": 0,
                       "ColliderFlags": 0,
@@ -68570,7 +68211,7 @@
                       "LightmapOffset": null,
                       "Mesh": {
                         "Data": {
-                          "$blob": "cb9e2179-0c68-8d8e-9687-01208c6c1410"
+                          "$blob": "d9b9f041-c3ea-88c2-9c73-c28773527ef4"
                         },
                         "Materials": [
                           "materials/concrete/floor/concrete_polished_01.vmat"
@@ -68598,11 +68239,11 @@
                   "Children": []
                 },
                 {
-                  "__guid": "8c6f12d7-0ccf-45f6-b493-9b0c906a18a2",
+                  "__guid": "94b0fa65-809c-44b6-a1c6-f4a5aa3bfe6e",
                   "__version": 2,
                   "Flags": 0,
-                  "Name": "Basement Step 13",
-                  "Position": "300,-705.25,-137.75",
+                  "Name": "Flight 2 Step 5",
+                  "Position": "382,-592.25,-137.75",
                   "Rotation": "0,0,0,1",
                   "Scale": "1,1,1",
                   "Tags": "world",
@@ -68615,7 +68256,7 @@
                   "Components": [
                     {
                       "__type": "Sandbox.MeshComponent",
-                      "__guid": "8e32be74-35c2-45e1-8a12-59174c86faee",
+                      "__guid": "57dcc344-df41-47cd-9ee6-aeedc15fef46",
                       "__enabled": true,
                       "Flags": 0,
                       "ColliderFlags": 0,
@@ -68629,7 +68270,7 @@
                       "LightmapOffset": null,
                       "Mesh": {
                         "Data": {
-                          "$blob": "7e4d9ada-efa8-8eb4-9e73-e27bd6f28388"
+                          "$blob": "99a51ec1-dabc-8906-8b99-739cdc18ac33"
                         },
                         "Materials": [
                           "materials/concrete/floor/concrete_polished_01.vmat"
@@ -68657,11 +68298,11 @@
                   "Children": []
                 },
                 {
-                  "__guid": "1e253586-0fb8-4520-8244-fc71d5eedb5f",
+                  "__guid": "b83e88f4-0521-44c7-9dfa-110aab920ac0",
                   "__version": 2,
                   "Flags": 0,
-                  "Name": "Basement Step 14",
-                  "Position": "300,-719.75,-142.5",
+                  "Name": "Flight 2 Step 6",
+                  "Position": "382,-577.75,-142.5",
                   "Rotation": "0,0,0,1",
                   "Scale": "1,1,1",
                   "Tags": "world",
@@ -68674,7 +68315,7 @@
                   "Components": [
                     {
                       "__type": "Sandbox.MeshComponent",
-                      "__guid": "9e2809fe-26fc-4fec-9480-8ef02463a13b",
+                      "__guid": "54ede6a0-86ee-4399-b84d-c7a7c11088fa",
                       "__enabled": true,
                       "Flags": 0,
                       "ColliderFlags": 0,
@@ -68688,7 +68329,7 @@
                       "LightmapOffset": null,
                       "Mesh": {
                         "Data": {
-                          "$blob": "fb0ed6d6-6b7c-8221-b40e-1b0195e8ee33"
+                          "$blob": "b9560ef9-0e0a-8192-9be3-e637c970db2c"
                         },
                         "Materials": [
                           "materials/concrete/floor/concrete_polished_01.vmat"
@@ -68716,11 +68357,11 @@
                   "Children": []
                 },
                 {
-                  "__guid": "a7ee5ed5-8bc3-4747-b560-e7fb777980a0",
+                  "__guid": "c40a79a7-15de-4620-bf33-d47a9d9ee730",
                   "__version": 2,
                   "Flags": 0,
-                  "Name": "Basement Step 15",
-                  "Position": "300,-734.25,-147.25",
+                  "Name": "Flight 2 Step 7",
+                  "Position": "382,-563.25,-147.25",
                   "Rotation": "0,0,0,1",
                   "Scale": "1,1,1",
                   "Tags": "world",
@@ -68733,7 +68374,7 @@
                   "Components": [
                     {
                       "__type": "Sandbox.MeshComponent",
-                      "__guid": "8b18773c-10fd-47a4-9c1e-cabf09464f77",
+                      "__guid": "2e17ab54-b1a7-43a7-82a4-2ff84e65a90e",
                       "__enabled": true,
                       "Flags": 0,
                       "ColliderFlags": 0,
@@ -68747,7 +68388,7 @@
                       "LightmapOffset": null,
                       "Mesh": {
                         "Data": {
-                          "$blob": "9c18cb7f-6100-8b8d-8984-a18dd43800e0"
+                          "$blob": "1c086314-801e-8db6-8a0b-bc1cef14de2f"
                         },
                         "Materials": [
                           "materials/concrete/floor/concrete_polished_01.vmat"
@@ -68773,67 +68414,16 @@
                     }
                   ],
                   "Children": []
-                }
-              ]
-            },
-            {
-              "__guid": "c2fff3dc-6961-4e8a-8e01-e4a854ad0e83",
-              "__version": 2,
-              "Flags": 0,
-              "Name": "Stairwell Halogen",
-              "Position": "300,-590,144",
-              "Rotation": "0,0,0,1",
-              "Scale": "1,1,1",
-              "Tags": "",
-              "Enabled": true,
-              "NetworkMode": 2,
-              "NetworkFlags": 0,
-              "NetworkOrphaned": 0,
-              "NetworkTransmit": true,
-              "OwnerTransfer": 1,
-              "Components": [
+                },
                 {
-                  "__type": "Sandbox.ModelRenderer",
-                  "__guid": "b26f3e1e-172d-4d3c-b530-e87805f3ceea",
-                  "__enabled": true,
-                  "Flags": 0,
-                  "BodyGroups": 18446744073709551615,
-                  "CreateAttachments": false,
-                  "LightmapOffset": null,
-                  "LodOverride": null,
-                  "MaterialGroup": null,
-                  "MaterialOverride": null,
-                  "Materials": null,
-                  "Model": {
-                    "Id": "0dc6efd8-00fc-0000-ce00-000000000000",
-                    "Path": "models/sbox_props/ceiling_halogen/ceiling_halogen.vmdl"
-                  },
-                  "OnComponentDestroy": null,
-                  "OnComponentDisabled": null,
-                  "OnComponentEnabled": null,
-                  "OnComponentFixedUpdate": null,
-                  "OnComponentStart": null,
-                  "OnComponentUpdate": null,
-                  "RenderOptions": {
-                    "GameLayer": true,
-                    "OverlayLayer": false,
-                    "BloomLayer": false,
-                    "AfterUILayer": false
-                  },
-                  "RenderType": "Off",
-                  "Tint": "1,1,1,1"
-                }
-              ],
-              "Children": [
-                {
-                  "__guid": "720bbe7d-fec2-4f65-bb6d-46938159c11a",
+                  "__guid": "3a7ba702-ba19-4527-aee8-0034e9afe3f7",
                   "__version": 2,
                   "Flags": 0,
-                  "Name": "Light",
-                  "Position": "-5.24536631E-07,0,6",
-                  "Rotation": "0,-1,0,-4.37113883E-08",
+                  "Name": "Centre Wall",
+                  "Position": "340,-606.75,-4",
+                  "Rotation": "0,0,0,1",
                   "Scale": "1,1,1",
-                  "Tags": "light_point,light",
+                  "Tags": "world",
                   "Enabled": true,
                   "NetworkMode": 2,
                   "NetworkFlags": 0,
@@ -68842,135 +68432,671 @@
                   "OwnerTransfer": 1,
                   "Components": [
                     {
-                      "__type": "Sandbox.PointLight",
-                      "__guid": "604baac8-cb09-47de-9ebb-bd649e395730",
+                      "__type": "Sandbox.MeshComponent",
+                      "__guid": "d6d72bec-4a55-49f3-93d2-1a3e2d09d09d",
                       "__enabled": true,
                       "Flags": 0,
-                      "__version": 1,
-                      "AnimationCurve": [
+                      "ColliderFlags": 0,
+                      "Collision": "Mesh",
+                      "Color": "1,0.94,0.85,1",
+                      "DisabledInLowQuality": false,
+                      "Elasticity": null,
+                      "Friction": null,
+                      "HideInGame": false,
+                      "IsTrigger": false,
+                      "LightmapOffset": null,
+                      "Mesh": {
+                        "Data": {
+                          "$blob": "cc60550b-f429-8e73-958c-ea4609785f99"
+                        },
+                        "Materials": [
+                          "materials/concrete/floor/concrete_polished_01.vmat"
+                        ]
+                      },
+                      "OnComponentDestroy": null,
+                      "OnComponentDisabled": null,
+                      "OnComponentEnabled": null,
+                      "OnComponentFixedUpdate": null,
+                      "OnComponentStart": null,
+                      "OnComponentUpdate": null,
+                      "OnObjectTriggerEnter": null,
+                      "OnObjectTriggerExit": null,
+                      "OnTriggerEnter": null,
+                      "OnTriggerExit": null,
+                      "RenderOrder": 0,
+                      "RenderType": "On",
+                      "RollingResistance": null,
+                      "SmoothingAngle": 0,
+                      "Static": true,
+                      "Surface": null,
+                      "SurfaceVelocity": "0,0,0"
+                    }
+                  ],
+                  "Children": []
+                },
+                {
+                  "__guid": "693e2ac2-3f13-433a-8c6d-6a372edb6487",
+                  "__version": 2,
+                  "Flags": 0,
+                  "Name": "Centre Wall Upper",
+                  "Position": "340,-532,72",
+                  "Rotation": "0,0,0,1",
+                  "Scale": "1,1,1",
+                  "Tags": "world",
+                  "Enabled": true,
+                  "NetworkMode": 2,
+                  "NetworkFlags": 0,
+                  "NetworkOrphaned": 0,
+                  "NetworkTransmit": true,
+                  "OwnerTransfer": 1,
+                  "Components": [
+                    {
+                      "__type": "Sandbox.MeshComponent",
+                      "__guid": "a115e42a-5eec-407b-bf03-66f97e273c7b",
+                      "__enabled": true,
+                      "Flags": 0,
+                      "ColliderFlags": 0,
+                      "Collision": "Mesh",
+                      "Color": "1,0.94,0.85,1",
+                      "DisabledInLowQuality": false,
+                      "Elasticity": null,
+                      "Friction": null,
+                      "HideInGame": false,
+                      "IsTrigger": false,
+                      "LightmapOffset": null,
+                      "Mesh": {
+                        "Data": {
+                          "$blob": "76cf1f2c-783d-8cec-961c-9ca023d2cc9c"
+                        },
+                        "Materials": [
+                          "materials/concrete/floor/concrete_polished_01.vmat"
+                        ]
+                      },
+                      "OnComponentDestroy": null,
+                      "OnComponentDisabled": null,
+                      "OnComponentEnabled": null,
+                      "OnComponentFixedUpdate": null,
+                      "OnComponentStart": null,
+                      "OnComponentUpdate": null,
+                      "OnObjectTriggerEnter": null,
+                      "OnObjectTriggerExit": null,
+                      "OnTriggerEnter": null,
+                      "OnTriggerExit": null,
+                      "RenderOrder": 0,
+                      "RenderType": "On",
+                      "RollingResistance": null,
+                      "SmoothingAngle": 0,
+                      "Static": true,
+                      "Surface": null,
+                      "SurfaceVelocity": "0,0,0"
+                    }
+                  ],
+                  "Children": []
+                },
+                {
+                  "__guid": "48fbdcd8-50bc-43be-8af8-996f4ec28f81",
+                  "__version": 2,
+                  "Flags": 0,
+                  "Name": "Stairwell West Wall (above ground)",
+                  "Position": "256,-626.75,68",
+                  "Rotation": "0,0,0,1",
+                  "Scale": "1,1,1",
+                  "Tags": "world",
+                  "Enabled": true,
+                  "NetworkMode": 2,
+                  "NetworkFlags": 0,
+                  "NetworkOrphaned": 0,
+                  "NetworkTransmit": true,
+                  "OwnerTransfer": 1,
+                  "Components": [
+                    {
+                      "__type": "Sandbox.MeshComponent",
+                      "__guid": "597c6875-684e-442c-a6eb-af10133f94d9",
+                      "__enabled": true,
+                      "Flags": 0,
+                      "ColliderFlags": 0,
+                      "Collision": "Mesh",
+                      "Color": "1,0.94,0.85,1",
+                      "DisabledInLowQuality": false,
+                      "Elasticity": null,
+                      "Friction": null,
+                      "HideInGame": false,
+                      "IsTrigger": false,
+                      "LightmapOffset": null,
+                      "Mesh": {
+                        "Data": {
+                          "$blob": "cf681ff2-0da0-8463-b424-65c229c8aa93"
+                        },
+                        "Materials": [
+                          "materials/concrete/floor/concrete_polished_01.vmat",
+                          "materials/generic/wall_brick_new.vmat"
+                        ]
+                      },
+                      "OnComponentDestroy": null,
+                      "OnComponentDisabled": null,
+                      "OnComponentEnabled": null,
+                      "OnComponentFixedUpdate": null,
+                      "OnComponentStart": null,
+                      "OnComponentUpdate": null,
+                      "OnObjectTriggerEnter": null,
+                      "OnObjectTriggerExit": null,
+                      "OnTriggerEnter": null,
+                      "OnTriggerExit": null,
+                      "RenderOrder": 0,
+                      "RenderType": "On",
+                      "RollingResistance": null,
+                      "SmoothingAngle": 0,
+                      "Static": true,
+                      "Surface": null,
+                      "SurfaceVelocity": "0,0,0"
+                    }
+                  ],
+                  "Children": []
+                },
+                {
+                  "__guid": "6e956858-dbc5-42c0-991b-3e888773095d",
+                  "__version": 2,
+                  "Flags": 0,
+                  "Name": "Stairwell West Wall South",
+                  "Position": "256,-648.75,-80",
+                  "Rotation": "0,0,0,1",
+                  "Scale": "1,1,1",
+                  "Tags": "world",
+                  "Enabled": true,
+                  "NetworkMode": 2,
+                  "NetworkFlags": 0,
+                  "NetworkOrphaned": 0,
+                  "NetworkTransmit": true,
+                  "OwnerTransfer": 1,
+                  "Components": [
+                    {
+                      "__type": "Sandbox.MeshComponent",
+                      "__guid": "ef97278b-6310-45f3-904b-62d4b7ba4489",
+                      "__enabled": true,
+                      "Flags": 0,
+                      "ColliderFlags": 0,
+                      "Collision": "Mesh",
+                      "Color": "1,0.94,0.85,1",
+                      "DisabledInLowQuality": false,
+                      "Elasticity": null,
+                      "Friction": null,
+                      "HideInGame": false,
+                      "IsTrigger": false,
+                      "LightmapOffset": null,
+                      "Mesh": {
+                        "Data": {
+                          "$blob": "59999a28-a6ac-8237-a7d8-55211124d3f7"
+                        },
+                        "Materials": [
+                          "materials/concrete/floor/concrete_polished_01.vmat"
+                        ]
+                      },
+                      "OnComponentDestroy": null,
+                      "OnComponentDisabled": null,
+                      "OnComponentEnabled": null,
+                      "OnComponentFixedUpdate": null,
+                      "OnComponentStart": null,
+                      "OnComponentUpdate": null,
+                      "OnObjectTriggerEnter": null,
+                      "OnObjectTriggerExit": null,
+                      "OnTriggerEnter": null,
+                      "OnTriggerExit": null,
+                      "RenderOrder": 0,
+                      "RenderType": "On",
+                      "RollingResistance": null,
+                      "SmoothingAngle": 0,
+                      "Static": true,
+                      "Surface": null,
+                      "SurfaceVelocity": "0,0,0"
+                    }
+                  ],
+                  "Children": []
+                },
+                {
+                  "__guid": "ba127bf8-dc94-4728-94ea-547cd532f9c7",
+                  "__version": 2,
+                  "Flags": 0,
+                  "Name": "Stairwell West Wall North",
+                  "Position": "256,-510,-80",
+                  "Rotation": "0,0,0,1",
+                  "Scale": "1,1,1",
+                  "Tags": "world",
+                  "Enabled": true,
+                  "NetworkMode": 2,
+                  "NetworkFlags": 0,
+                  "NetworkOrphaned": 0,
+                  "NetworkTransmit": true,
+                  "OwnerTransfer": 1,
+                  "Components": [
+                    {
+                      "__type": "Sandbox.MeshComponent",
+                      "__guid": "a84d09d7-34e4-488f-bee0-4f210887b4ea",
+                      "__enabled": true,
+                      "Flags": 0,
+                      "ColliderFlags": 0,
+                      "Collision": "Mesh",
+                      "Color": "1,0.94,0.85,1",
+                      "DisabledInLowQuality": false,
+                      "Elasticity": null,
+                      "Friction": null,
+                      "HideInGame": false,
+                      "IsTrigger": false,
+                      "LightmapOffset": null,
+                      "Mesh": {
+                        "Data": {
+                          "$blob": "b7543974-eda6-8716-beb3-3c8f58f3b465"
+                        },
+                        "Materials": [
+                          "materials/concrete/floor/concrete_polished_01.vmat"
+                        ]
+                      },
+                      "OnComponentDestroy": null,
+                      "OnComponentDisabled": null,
+                      "OnComponentEnabled": null,
+                      "OnComponentFixedUpdate": null,
+                      "OnComponentStart": null,
+                      "OnComponentUpdate": null,
+                      "OnObjectTriggerEnter": null,
+                      "OnObjectTriggerExit": null,
+                      "OnTriggerEnter": null,
+                      "OnTriggerExit": null,
+                      "RenderOrder": 0,
+                      "RenderType": "On",
+                      "RollingResistance": null,
+                      "SmoothingAngle": 0,
+                      "Static": true,
+                      "Surface": null,
+                      "SurfaceVelocity": "0,0,0"
+                    }
+                  ],
+                  "Children": []
+                },
+                {
+                  "__guid": "3f7b37a6-e759-4359-bdae-d5f276f1f57a",
+                  "__version": 2,
+                  "Flags": 0,
+                  "Name": "Storage Doorway Lintel",
+                  "Position": "256,-532,-32",
+                  "Rotation": "0,0,0,1",
+                  "Scale": "1,1,1",
+                  "Tags": "world",
+                  "Enabled": true,
+                  "NetworkMode": 2,
+                  "NetworkFlags": 0,
+                  "NetworkOrphaned": 0,
+                  "NetworkTransmit": true,
+                  "OwnerTransfer": 1,
+                  "Components": [
+                    {
+                      "__type": "Sandbox.MeshComponent",
+                      "__guid": "929eefb1-1f88-40f3-8043-0e13147130b3",
+                      "__enabled": true,
+                      "Flags": 0,
+                      "ColliderFlags": 0,
+                      "Collision": "Mesh",
+                      "Color": "1,0.94,0.85,1",
+                      "DisabledInLowQuality": false,
+                      "Elasticity": null,
+                      "Friction": null,
+                      "HideInGame": false,
+                      "IsTrigger": false,
+                      "LightmapOffset": null,
+                      "Mesh": {
+                        "Data": {
+                          "$blob": "c5031196-ff7f-81e2-9f64-d38d9a7db232"
+                        },
+                        "Materials": [
+                          "materials/concrete/floor/concrete_polished_01.vmat"
+                        ]
+                      },
+                      "OnComponentDestroy": null,
+                      "OnComponentDisabled": null,
+                      "OnComponentEnabled": null,
+                      "OnComponentFixedUpdate": null,
+                      "OnComponentStart": null,
+                      "OnComponentUpdate": null,
+                      "OnObjectTriggerEnter": null,
+                      "OnObjectTriggerExit": null,
+                      "OnTriggerEnter": null,
+                      "OnTriggerExit": null,
+                      "RenderOrder": 0,
+                      "RenderType": "On",
+                      "RollingResistance": null,
+                      "SmoothingAngle": 0,
+                      "Static": true,
+                      "Surface": null,
+                      "SurfaceVelocity": "0,0,0"
+                    }
+                  ],
+                  "Children": []
+                },
+                {
+                  "__guid": "baa6cd50-cc62-4059-8a9b-4909b1793fcb",
+                  "__version": 2,
+                  "Flags": 0,
+                  "Name": "Stairwell Back Wall",
+                  "Position": "340,-741.5,-4",
+                  "Rotation": "0,0,0,1",
+                  "Scale": "1,1,1",
+                  "Tags": "world",
+                  "Enabled": true,
+                  "NetworkMode": 2,
+                  "NetworkFlags": 0,
+                  "NetworkOrphaned": 0,
+                  "NetworkTransmit": true,
+                  "OwnerTransfer": 1,
+                  "Components": [
+                    {
+                      "__type": "Sandbox.MeshComponent",
+                      "__guid": "76cb8a7a-ba18-45aa-b399-c160c8397fbf",
+                      "__enabled": true,
+                      "Flags": 0,
+                      "ColliderFlags": 0,
+                      "Collision": "Mesh",
+                      "Color": "1,0.94,0.85,1",
+                      "DisabledInLowQuality": false,
+                      "Elasticity": null,
+                      "Friction": null,
+                      "HideInGame": false,
+                      "IsTrigger": false,
+                      "LightmapOffset": null,
+                      "Mesh": {
+                        "Data": {
+                          "$blob": "4fca1689-2e06-88b2-b7c5-757fe5c87d32"
+                        },
+                        "Materials": [
+                          "materials/concrete/floor/concrete_polished_01.vmat",
+                          "materials/generic/wall_brick_new.vmat"
+                        ]
+                      },
+                      "OnComponentDestroy": null,
+                      "OnComponentDisabled": null,
+                      "OnComponentEnabled": null,
+                      "OnComponentFixedUpdate": null,
+                      "OnComponentStart": null,
+                      "OnComponentUpdate": null,
+                      "OnObjectTriggerEnter": null,
+                      "OnObjectTriggerExit": null,
+                      "OnTriggerEnter": null,
+                      "OnTriggerExit": null,
+                      "RenderOrder": 0,
+                      "RenderType": "On",
+                      "RollingResistance": null,
+                      "SmoothingAngle": 0,
+                      "Static": true,
+                      "Surface": null,
+                      "SurfaceVelocity": "0,0,0"
+                    }
+                  ],
+                  "Children": []
+                },
+                {
+                  "__guid": "e4c91dbb-dd73-443f-8ec9-c904aa2ab702",
+                  "__version": 2,
+                  "Flags": 0,
+                  "Name": "Stairwell East Wall (above ground)",
+                  "Position": "424,-622.75,68",
+                  "Rotation": "0,0,0,1",
+                  "Scale": "1,1,1",
+                  "Tags": "world",
+                  "Enabled": true,
+                  "NetworkMode": 2,
+                  "NetworkFlags": 0,
+                  "NetworkOrphaned": 0,
+                  "NetworkTransmit": true,
+                  "OwnerTransfer": 1,
+                  "Components": [
+                    {
+                      "__type": "Sandbox.MeshComponent",
+                      "__guid": "bbaf5b46-dabc-47c0-b37f-95d5fcb3344a",
+                      "__enabled": true,
+                      "Flags": 0,
+                      "ColliderFlags": 0,
+                      "Collision": "Mesh",
+                      "Color": "1,0.94,0.85,1",
+                      "DisabledInLowQuality": false,
+                      "Elasticity": null,
+                      "Friction": null,
+                      "HideInGame": false,
+                      "IsTrigger": false,
+                      "LightmapOffset": null,
+                      "Mesh": {
+                        "Data": {
+                          "$blob": "a41b031b-0d0c-8e43-bb4d-a4a98c7aa9f9"
+                        },
+                        "Materials": [
+                          "materials/concrete/floor/concrete_polished_01.vmat",
+                          "materials/generic/wall_brick_new.vmat"
+                        ]
+                      },
+                      "OnComponentDestroy": null,
+                      "OnComponentDisabled": null,
+                      "OnComponentEnabled": null,
+                      "OnComponentFixedUpdate": null,
+                      "OnComponentStart": null,
+                      "OnComponentUpdate": null,
+                      "OnObjectTriggerEnter": null,
+                      "OnObjectTriggerExit": null,
+                      "OnTriggerEnter": null,
+                      "OnTriggerExit": null,
+                      "RenderOrder": 0,
+                      "RenderType": "On",
+                      "RollingResistance": null,
+                      "SmoothingAngle": 0,
+                      "Static": true,
+                      "Surface": null,
+                      "SurfaceVelocity": "0,0,0"
+                    }
+                  ],
+                  "Children": []
+                },
+                {
+                  "__guid": "1f151f7d-1a7b-47ff-8b24-a9f76cc5e552",
+                  "__version": 2,
+                  "Flags": 0,
+                  "Name": "Stairwell Roof",
+                  "Position": "340,-626.75,148",
+                  "Rotation": "0,0,0,1",
+                  "Scale": "1,1,1",
+                  "Tags": "world",
+                  "Enabled": true,
+                  "NetworkMode": 2,
+                  "NetworkFlags": 0,
+                  "NetworkOrphaned": 0,
+                  "NetworkTransmit": true,
+                  "OwnerTransfer": 1,
+                  "Components": [
+                    {
+                      "__type": "Sandbox.MeshComponent",
+                      "__guid": "d6125a7f-97af-4927-aa12-2a0554dd301a",
+                      "__enabled": true,
+                      "Flags": 0,
+                      "ColliderFlags": 0,
+                      "Collision": "Mesh",
+                      "Color": "1,1,1,1",
+                      "DisabledInLowQuality": false,
+                      "Elasticity": null,
+                      "Friction": null,
+                      "HideInGame": false,
+                      "IsTrigger": false,
+                      "LightmapOffset": null,
+                      "Mesh": {
+                        "Data": {
+                          "$blob": "7b3a664b-664d-83c8-821a-f47c5b71cae6"
+                        },
+                        "Materials": [
+                          "materials/concrete/floor/concrete_polished_01.vmat",
+                          "materials/concrete/ceiling/concrete_ceiling.vmat",
+                          "materials/generic/wall_brick_new.vmat"
+                        ]
+                      },
+                      "OnComponentDestroy": null,
+                      "OnComponentDisabled": null,
+                      "OnComponentEnabled": null,
+                      "OnComponentFixedUpdate": null,
+                      "OnComponentStart": null,
+                      "OnComponentUpdate": null,
+                      "OnObjectTriggerEnter": null,
+                      "OnObjectTriggerExit": null,
+                      "OnTriggerEnter": null,
+                      "OnTriggerExit": null,
+                      "RenderOrder": 0,
+                      "RenderType": "On",
+                      "RollingResistance": null,
+                      "SmoothingAngle": 0,
+                      "Static": true,
+                      "Surface": null,
+                      "SurfaceVelocity": "0,0,0"
+                    }
+                  ],
+                  "Children": []
+                },
+                {
+                  "__guid": "d6860e31-b376-4904-8c9e-72f2a28be1f7",
+                  "__version": 2,
+                  "Flags": 0,
+                  "Name": "Stairwell Halogen Door",
+                  "Position": "300,-530,144",
+                  "Rotation": "0,0,0,1",
+                  "Scale": "1,1,1",
+                  "Tags": "",
+                  "Enabled": true,
+                  "NetworkMode": 2,
+                  "NetworkFlags": 0,
+                  "NetworkOrphaned": 0,
+                  "NetworkTransmit": true,
+                  "OwnerTransfer": 1,
+                  "Components": [
+                    {
+                      "__type": "Sandbox.ModelRenderer",
+                      "__guid": "98d768b9-a0be-4819-851d-f5714eca8b50",
+                      "__enabled": true,
+                      "Flags": 0,
+                      "BodyGroups": 18446744073709551615,
+                      "CreateAttachments": false,
+                      "LightmapOffset": null,
+                      "LodOverride": null,
+                      "MaterialGroup": null,
+                      "MaterialOverride": null,
+                      "Materials": null,
+                      "Model": {
+                        "Id": "0dc6efd8-00fc-0000-ce00-000000000000",
+                        "Path": "models/sbox_props/ceiling_halogen/ceiling_halogen.vmdl"
+                      },
+                      "OnComponentDestroy": null,
+                      "OnComponentDisabled": null,
+                      "OnComponentEnabled": null,
+                      "OnComponentFixedUpdate": null,
+                      "OnComponentStart": null,
+                      "OnComponentUpdate": null,
+                      "RenderOptions": {
+                        "GameLayer": true,
+                        "OverlayLayer": false,
+                        "BloomLayer": false,
+                        "AfterUILayer": false
+                      },
+                      "RenderType": "Off",
+                      "Tint": "1,1,1,1"
+                    }
+                  ],
+                  "Children": [
+                    {
+                      "__guid": "af02683b-bfd5-4f33-96f1-f9f9af847250",
+                      "__version": 2,
+                      "Flags": 0,
+                      "Name": "Light",
+                      "Position": "-5.24536631E-07,0,6",
+                      "Rotation": "0,-1,0,-4.37113883E-08",
+                      "Scale": "1,1,1",
+                      "Tags": "light_point,light",
+                      "Enabled": true,
+                      "NetworkMode": 2,
+                      "NetworkFlags": 0,
+                      "NetworkOrphaned": 0,
+                      "NetworkTransmit": true,
+                      "OwnerTransfer": 1,
+                      "Components": [
                         {
-                          "x": 0,
-                          "y": 0,
-                          "in": 0,
-                          "out": 0,
-                          "mode": "Mirrored"
-                        },
-                        {
-                          "x": 0.5,
-                          "y": 1,
-                          "in": 0,
-                          "out": 0,
-                          "mode": "Mirrored"
-                        },
-                        {
-                          "x": 1,
-                          "y": 0,
-                          "in": 0,
-                          "out": 0,
-                          "mode": "Mirrored"
+                          "__type": "Sandbox.PointLight",
+                          "__guid": "c276704f-07f8-4e2f-9186-635d30249c20",
+                          "__enabled": true,
+                          "Flags": 0,
+                          "__version": 1,
+                          "AnimationCurve": [
+                            {
+                              "x": 0,
+                              "y": 0,
+                              "in": 0,
+                              "out": 0,
+                              "mode": "Mirrored"
+                            },
+                            {
+                              "x": 0.5,
+                              "y": 1,
+                              "in": 0,
+                              "out": 0,
+                              "mode": "Mirrored"
+                            },
+                            {
+                              "x": 1,
+                              "y": 0,
+                              "in": 0,
+                              "out": 0,
+                              "mode": "Mirrored"
+                            }
+                          ],
+                          "AnimationDuration": 2,
+                          "AnimationEnabled": false,
+                          "AnimationGradient": {
+                            "blend": "Linear",
+                            "color": [
+                              {
+                                "t": 0.5,
+                                "c": "1,1,1,1"
+                              }
+                            ],
+                            "alpha": []
+                          },
+                          "AnimationPattern": "Flicker",
+                          "AnimationSpeed": 1,
+                          "AnimationTimeOffset": 0,
+                          "Attenuation": 1,
+                          "BakeLightIndex": -1,
+                          "BakeLightIndexScale": 1,
+                          "ConstantAttenuation": 0,
+                          "Contribution": "Diffuse, Specular, Transmissive",
+                          "FogMode": "Enabled",
+                          "FogStrength": 1,
+                          "Intensity": 1,
+                          "LightColor": "1,0.93,0.82,1",
+                          "LinearAttenuation": 0,
+                          "MixedShadows": false,
+                          "OnComponentDestroy": null,
+                          "OnComponentDisabled": null,
+                          "OnComponentEnabled": null,
+                          "OnComponentFixedUpdate": null,
+                          "OnComponentStart": null,
+                          "OnComponentUpdate": null,
+                          "Radius": 160,
+                          "ShadowBias": 0,
+                          "ShadowHardness": 0,
+                          "Shadows": true,
+                          "Temperature": 6500
                         }
                       ],
-                      "AnimationDuration": 2,
-                      "AnimationEnabled": false,
-                      "AnimationGradient": {
-                        "blend": "Linear",
-                        "color": [
-                          {
-                            "t": 0.5,
-                            "c": "1,1,1,1"
-                          }
-                        ],
-                        "alpha": []
-                      },
-                      "AnimationPattern": "Flicker",
-                      "AnimationSpeed": 1,
-                      "AnimationTimeOffset": 0,
-                      "Attenuation": 1,
-                      "BakeLightIndex": -1,
-                      "BakeLightIndexScale": 1,
-                      "ConstantAttenuation": 0,
-                      "Contribution": "Diffuse, Specular, Transmissive",
-                      "FogMode": "Enabled",
-                      "FogStrength": 1,
-                      "Intensity": 1,
-                      "LightColor": "1,0.93,0.82,1",
-                      "LinearAttenuation": 0,
-                      "MixedShadows": false,
-                      "OnComponentDestroy": null,
-                      "OnComponentDisabled": null,
-                      "OnComponentEnabled": null,
-                      "OnComponentFixedUpdate": null,
-                      "OnComponentStart": null,
-                      "OnComponentUpdate": null,
-                      "Radius": 160,
-                      "ShadowBias": 0,
-                      "ShadowHardness": 0,
-                      "Shadows": true,
-                      "Temperature": 6500
+                      "Children": []
                     }
-                  ],
-                  "Children": []
-                }
-              ]
-            },
-            {
-              "__guid": "bebed200-451a-4c5e-8487-40589bb051be",
-              "__version": 2,
-              "Flags": 0,
-              "Name": "Stair Bottom Bulkhead",
-              "Position": "300,-720,-8",
-              "Rotation": "0,0,0,1",
-              "Scale": "1,1,1",
-              "Tags": "",
-              "Enabled": true,
-              "NetworkMode": 2,
-              "NetworkFlags": 0,
-              "NetworkOrphaned": 0,
-              "NetworkTransmit": true,
-              "OwnerTransfer": 1,
-              "Components": [
+                  ]
+                },
                 {
-                  "__type": "Sandbox.ModelRenderer",
-                  "__guid": "020f2db5-5750-411f-b057-06ccf4eb6add",
-                  "__enabled": true,
-                  "Flags": 0,
-                  "BodyGroups": 18446744073709551615,
-                  "CreateAttachments": false,
-                  "LightmapOffset": null,
-                  "LodOverride": null,
-                  "MaterialGroup": null,
-                  "MaterialOverride": null,
-                  "Materials": null,
-                  "Model": {
-                    "Id": "3c27dae6-7853-4000-8a36-2b7fe7da5873",
-                    "Path": "models/props/bulkhead_light/bulkhead_light.vmdl"
-                  },
-                  "OnComponentDestroy": null,
-                  "OnComponentDisabled": null,
-                  "OnComponentEnabled": null,
-                  "OnComponentFixedUpdate": null,
-                  "OnComponentStart": null,
-                  "OnComponentUpdate": null,
-                  "RenderOptions": {
-                    "GameLayer": true,
-                    "OverlayLayer": false,
-                    "BloomLayer": false,
-                    "AfterUILayer": false
-                  },
-                  "RenderType": "Off",
-                  "Tint": "1,1,1,1"
-                }
-              ],
-              "Children": [
-                {
-                  "__guid": "5879f91f-e5a7-4792-88c3-c313270ceeb9",
+                  "__guid": "40048a3e-d5a2-4663-8799-fb95dd33896d",
                   "__version": 2,
                   "Flags": 0,
-                  "Name": "Light",
-                  "Position": "-6.99382213E-07,0,8",
-                  "Rotation": "0,-1,0,-4.37113883E-08",
+                  "Name": "Stairwell Halogen Landing",
+                  "Position": "340,-700,144",
+                  "Rotation": "0,0,0,1",
                   "Scale": "1,1,1",
-                  "Tags": "light_point,light",
+                  "Tags": "",
                   "Enabled": true,
                   "NetworkMode": 2,
                   "NetworkFlags": 0,
@@ -68979,71 +69105,476 @@
                   "OwnerTransfer": 1,
                   "Components": [
                     {
-                      "__type": "Sandbox.PointLight",
-                      "__guid": "b71b57c4-8f01-48e5-b9f8-3bc73d528d80",
+                      "__type": "Sandbox.ModelRenderer",
+                      "__guid": "991ace93-c9f4-433b-a996-acacd0957bd1",
                       "__enabled": true,
                       "Flags": 0,
-                      "__version": 1,
-                      "AnimationCurve": [
-                        {
-                          "x": 0,
-                          "y": 0,
-                          "in": 0,
-                          "out": 0,
-                          "mode": "Mirrored"
-                        },
-                        {
-                          "x": 0.5,
-                          "y": 1,
-                          "in": 0,
-                          "out": 0,
-                          "mode": "Mirrored"
-                        },
-                        {
-                          "x": 1,
-                          "y": 0,
-                          "in": 0,
-                          "out": 0,
-                          "mode": "Mirrored"
-                        }
-                      ],
-                      "AnimationDuration": 2,
-                      "AnimationEnabled": false,
-                      "AnimationGradient": {
-                        "blend": "Linear",
-                        "color": [
-                          {
-                            "t": 0.5,
-                            "c": "1,1,1,1"
-                          }
-                        ],
-                        "alpha": []
+                      "BodyGroups": 18446744073709551615,
+                      "CreateAttachments": false,
+                      "LightmapOffset": null,
+                      "LodOverride": null,
+                      "MaterialGroup": null,
+                      "MaterialOverride": null,
+                      "Materials": null,
+                      "Model": {
+                        "Id": "0dc6efd8-00fc-0000-ce00-000000000000",
+                        "Path": "models/sbox_props/ceiling_halogen/ceiling_halogen.vmdl"
                       },
-                      "AnimationPattern": "Flicker",
-                      "AnimationSpeed": 1,
-                      "AnimationTimeOffset": 0,
-                      "Attenuation": 1,
-                      "BakeLightIndex": -1,
-                      "BakeLightIndexScale": 1,
-                      "ConstantAttenuation": 0,
-                      "Contribution": "Diffuse, Specular, Transmissive",
-                      "FogMode": "Enabled",
-                      "FogStrength": 1,
-                      "Intensity": 1.2,
-                      "LightColor": "0.95,0.97,1,1",
-                      "LinearAttenuation": 0,
-                      "MixedShadows": false,
                       "OnComponentDestroy": null,
                       "OnComponentDisabled": null,
                       "OnComponentEnabled": null,
                       "OnComponentFixedUpdate": null,
                       "OnComponentStart": null,
                       "OnComponentUpdate": null,
-                      "Radius": 340,
-                      "ShadowBias": 0,
-                      "ShadowHardness": 0,
-                      "Shadows": true,
-                      "Temperature": 6500
+                      "RenderOptions": {
+                        "GameLayer": true,
+                        "OverlayLayer": false,
+                        "BloomLayer": false,
+                        "AfterUILayer": false
+                      },
+                      "RenderType": "Off",
+                      "Tint": "1,1,1,1"
+                    }
+                  ],
+                  "Children": [
+                    {
+                      "__guid": "f00d5c60-cd13-404a-b8c0-f36775967472",
+                      "__version": 2,
+                      "Flags": 0,
+                      "Name": "Light",
+                      "Position": "-5.24536631E-07,0,6",
+                      "Rotation": "0,-1,0,-4.37113883E-08",
+                      "Scale": "1,1,1",
+                      "Tags": "light_point,light",
+                      "Enabled": true,
+                      "NetworkMode": 2,
+                      "NetworkFlags": 0,
+                      "NetworkOrphaned": 0,
+                      "NetworkTransmit": true,
+                      "OwnerTransfer": 1,
+                      "Components": [
+                        {
+                          "__type": "Sandbox.PointLight",
+                          "__guid": "8175b73c-37d4-45c0-bcbd-f6de09ff2dee",
+                          "__enabled": true,
+                          "Flags": 0,
+                          "__version": 1,
+                          "AnimationCurve": [
+                            {
+                              "x": 0,
+                              "y": 0,
+                              "in": 0,
+                              "out": 0,
+                              "mode": "Mirrored"
+                            },
+                            {
+                              "x": 0.5,
+                              "y": 1,
+                              "in": 0,
+                              "out": 0,
+                              "mode": "Mirrored"
+                            },
+                            {
+                              "x": 1,
+                              "y": 0,
+                              "in": 0,
+                              "out": 0,
+                              "mode": "Mirrored"
+                            }
+                          ],
+                          "AnimationDuration": 2,
+                          "AnimationEnabled": false,
+                          "AnimationGradient": {
+                            "blend": "Linear",
+                            "color": [
+                              {
+                                "t": 0.5,
+                                "c": "1,1,1,1"
+                              }
+                            ],
+                            "alpha": []
+                          },
+                          "AnimationPattern": "Flicker",
+                          "AnimationSpeed": 1,
+                          "AnimationTimeOffset": 0,
+                          "Attenuation": 1,
+                          "BakeLightIndex": -1,
+                          "BakeLightIndexScale": 1,
+                          "ConstantAttenuation": 0,
+                          "Contribution": "Diffuse, Specular, Transmissive",
+                          "FogMode": "Enabled",
+                          "FogStrength": 1,
+                          "Intensity": 1,
+                          "LightColor": "1,0.93,0.82,1",
+                          "LinearAttenuation": 0,
+                          "MixedShadows": false,
+                          "OnComponentDestroy": null,
+                          "OnComponentDisabled": null,
+                          "OnComponentEnabled": null,
+                          "OnComponentFixedUpdate": null,
+                          "OnComponentStart": null,
+                          "OnComponentUpdate": null,
+                          "Radius": 160,
+                          "ShadowBias": 0,
+                          "ShadowHardness": 0,
+                          "Shadows": true,
+                          "Temperature": 6500
+                        }
+                      ],
+                      "Children": []
+                    }
+                  ]
+                },
+                {
+                  "__guid": "fe565fc5-f9cd-4795-a8af-0827179dcc7b",
+                  "__version": 2,
+                  "Flags": 0,
+                  "Name": "Stairwell Halogen East",
+                  "Position": "382,-580,144",
+                  "Rotation": "0,0,0,1",
+                  "Scale": "1,1,1",
+                  "Tags": "",
+                  "Enabled": true,
+                  "NetworkMode": 2,
+                  "NetworkFlags": 0,
+                  "NetworkOrphaned": 0,
+                  "NetworkTransmit": true,
+                  "OwnerTransfer": 1,
+                  "Components": [
+                    {
+                      "__type": "Sandbox.ModelRenderer",
+                      "__guid": "2fa5bfe9-902a-4d51-9ae8-3f4c5c2e4a91",
+                      "__enabled": true,
+                      "Flags": 0,
+                      "BodyGroups": 18446744073709551615,
+                      "CreateAttachments": false,
+                      "LightmapOffset": null,
+                      "LodOverride": null,
+                      "MaterialGroup": null,
+                      "MaterialOverride": null,
+                      "Materials": null,
+                      "Model": {
+                        "Id": "0dc6efd8-00fc-0000-ce00-000000000000",
+                        "Path": "models/sbox_props/ceiling_halogen/ceiling_halogen.vmdl"
+                      },
+                      "OnComponentDestroy": null,
+                      "OnComponentDisabled": null,
+                      "OnComponentEnabled": null,
+                      "OnComponentFixedUpdate": null,
+                      "OnComponentStart": null,
+                      "OnComponentUpdate": null,
+                      "RenderOptions": {
+                        "GameLayer": true,
+                        "OverlayLayer": false,
+                        "BloomLayer": false,
+                        "AfterUILayer": false
+                      },
+                      "RenderType": "Off",
+                      "Tint": "1,1,1,1"
+                    }
+                  ],
+                  "Children": [
+                    {
+                      "__guid": "d5671f75-4331-49ba-a051-dfbc07ab7524",
+                      "__version": 2,
+                      "Flags": 0,
+                      "Name": "Light",
+                      "Position": "-5.24536631E-07,0,6",
+                      "Rotation": "0,-1,0,-4.37113883E-08",
+                      "Scale": "1,1,1",
+                      "Tags": "light_point,light",
+                      "Enabled": true,
+                      "NetworkMode": 2,
+                      "NetworkFlags": 0,
+                      "NetworkOrphaned": 0,
+                      "NetworkTransmit": true,
+                      "OwnerTransfer": 1,
+                      "Components": [
+                        {
+                          "__type": "Sandbox.PointLight",
+                          "__guid": "0cb36ea1-d0fa-4b6f-b929-9d7b27057d34",
+                          "__enabled": true,
+                          "Flags": 0,
+                          "__version": 1,
+                          "AnimationCurve": [
+                            {
+                              "x": 0,
+                              "y": 0,
+                              "in": 0,
+                              "out": 0,
+                              "mode": "Mirrored"
+                            },
+                            {
+                              "x": 0.5,
+                              "y": 1,
+                              "in": 0,
+                              "out": 0,
+                              "mode": "Mirrored"
+                            },
+                            {
+                              "x": 1,
+                              "y": 0,
+                              "in": 0,
+                              "out": 0,
+                              "mode": "Mirrored"
+                            }
+                          ],
+                          "AnimationDuration": 2,
+                          "AnimationEnabled": false,
+                          "AnimationGradient": {
+                            "blend": "Linear",
+                            "color": [
+                              {
+                                "t": 0.5,
+                                "c": "1,1,1,1"
+                              }
+                            ],
+                            "alpha": []
+                          },
+                          "AnimationPattern": "Flicker",
+                          "AnimationSpeed": 1,
+                          "AnimationTimeOffset": 0,
+                          "Attenuation": 1,
+                          "BakeLightIndex": -1,
+                          "BakeLightIndexScale": 1,
+                          "ConstantAttenuation": 0,
+                          "Contribution": "Diffuse, Specular, Transmissive",
+                          "FogMode": "Enabled",
+                          "FogStrength": 1,
+                          "Intensity": 1,
+                          "LightColor": "1,0.93,0.82,1",
+                          "LinearAttenuation": 0,
+                          "MixedShadows": false,
+                          "OnComponentDestroy": null,
+                          "OnComponentDisabled": null,
+                          "OnComponentEnabled": null,
+                          "OnComponentFixedUpdate": null,
+                          "OnComponentStart": null,
+                          "OnComponentUpdate": null,
+                          "Radius": 160,
+                          "ShadowBias": 0,
+                          "ShadowHardness": 0,
+                          "Shadows": true,
+                          "Temperature": 6500
+                        }
+                      ],
+                      "Children": []
+                    }
+                  ]
+                },
+                {
+                  "__guid": "11fef912-e8dc-4958-b595-a1d6733d6e6a",
+                  "__version": 2,
+                  "Flags": 0,
+                  "Name": "Passage Bulkhead",
+                  "Position": "300,-532,-8",
+                  "Rotation": "0,0,0,1",
+                  "Scale": "1,1,1",
+                  "Tags": "",
+                  "Enabled": true,
+                  "NetworkMode": 2,
+                  "NetworkFlags": 0,
+                  "NetworkOrphaned": 0,
+                  "NetworkTransmit": true,
+                  "OwnerTransfer": 1,
+                  "Components": [
+                    {
+                      "__type": "Sandbox.ModelRenderer",
+                      "__guid": "70cdb770-e4a0-4dc1-953c-42cf35ecc491",
+                      "__enabled": true,
+                      "Flags": 0,
+                      "BodyGroups": 18446744073709551615,
+                      "CreateAttachments": false,
+                      "LightmapOffset": null,
+                      "LodOverride": null,
+                      "MaterialGroup": null,
+                      "MaterialOverride": null,
+                      "Materials": null,
+                      "Model": {
+                        "Id": "3c27dae6-7853-4000-8a36-2b7fe7da5873",
+                        "Path": "models/props/bulkhead_light/bulkhead_light.vmdl"
+                      },
+                      "OnComponentDestroy": null,
+                      "OnComponentDisabled": null,
+                      "OnComponentEnabled": null,
+                      "OnComponentFixedUpdate": null,
+                      "OnComponentStart": null,
+                      "OnComponentUpdate": null,
+                      "RenderOptions": {
+                        "GameLayer": true,
+                        "OverlayLayer": false,
+                        "BloomLayer": false,
+                        "AfterUILayer": false
+                      },
+                      "RenderType": "Off",
+                      "Tint": "1,1,1,1"
+                    }
+                  ],
+                  "Children": [
+                    {
+                      "__guid": "e5d4cfbe-99ed-45c3-8972-eaa22571befc",
+                      "__version": 2,
+                      "Flags": 0,
+                      "Name": "Light",
+                      "Position": "-6.99382213E-07,0,8",
+                      "Rotation": "0,-1,0,-4.37113883E-08",
+                      "Scale": "1,1,1",
+                      "Tags": "light_point,light",
+                      "Enabled": true,
+                      "NetworkMode": 2,
+                      "NetworkFlags": 0,
+                      "NetworkOrphaned": 0,
+                      "NetworkTransmit": true,
+                      "OwnerTransfer": 1,
+                      "Components": [
+                        {
+                          "__type": "Sandbox.PointLight",
+                          "__guid": "696a4d6f-46b2-40bc-abfa-67e534a5b13b",
+                          "__enabled": true,
+                          "Flags": 0,
+                          "__version": 1,
+                          "AnimationCurve": [
+                            {
+                              "x": 0,
+                              "y": 0,
+                              "in": 0,
+                              "out": 0,
+                              "mode": "Mirrored"
+                            },
+                            {
+                              "x": 0.5,
+                              "y": 1,
+                              "in": 0,
+                              "out": 0,
+                              "mode": "Mirrored"
+                            },
+                            {
+                              "x": 1,
+                              "y": 0,
+                              "in": 0,
+                              "out": 0,
+                              "mode": "Mirrored"
+                            }
+                          ],
+                          "AnimationDuration": 2,
+                          "AnimationEnabled": false,
+                          "AnimationGradient": {
+                            "blend": "Linear",
+                            "color": [
+                              {
+                                "t": 0.5,
+                                "c": "1,1,1,1"
+                              }
+                            ],
+                            "alpha": []
+                          },
+                          "AnimationPattern": "Flicker",
+                          "AnimationSpeed": 1,
+                          "AnimationTimeOffset": 0,
+                          "Attenuation": 1,
+                          "BakeLightIndex": -1,
+                          "BakeLightIndexScale": 1,
+                          "ConstantAttenuation": 0,
+                          "Contribution": "Diffuse, Specular, Transmissive",
+                          "FogMode": "Enabled",
+                          "FogStrength": 1,
+                          "Intensity": 1.2,
+                          "LightColor": "0.95,0.97,1,1",
+                          "LinearAttenuation": 0,
+                          "MixedShadows": false,
+                          "OnComponentDestroy": null,
+                          "OnComponentDisabled": null,
+                          "OnComponentEnabled": null,
+                          "OnComponentFixedUpdate": null,
+                          "OnComponentStart": null,
+                          "OnComponentUpdate": null,
+                          "Radius": 340,
+                          "ShadowBias": 0,
+                          "ShadowHardness": 0,
+                          "Shadows": true,
+                          "Temperature": 6500
+                        }
+                      ],
+                      "Children": []
+                    }
+                  ]
+                },
+                {
+                  "__guid": "1716ae81-f547-4860-83ba-5a14f1e335c8",
+                  "__version": 2,
+                  "Flags": 0,
+                  "Name": "Storage Sign (basement)",
+                  "Position": "261,-532,-30",
+                  "Rotation": "0,0,0.99999994,-5.96046448E-08",
+                  "Scale": "1,1,1",
+                  "Tags": "",
+                  "Enabled": true,
+                  "NetworkMode": 2,
+                  "NetworkFlags": 0,
+                  "NetworkOrphaned": 0,
+                  "NetworkTransmit": true,
+                  "OwnerTransfer": 1,
+                  "Components": [
+                    {
+                      "__type": "Sandbox.TextRenderer",
+                      "__guid": "05319d9f-0d03-4b59-a461-0a1136d247bd",
+                      "__enabled": true,
+                      "Flags": 0,
+                      "__version": 2,
+                      "Billboard": "None",
+                      "BlendMode": "Normal",
+                      "FogStrength": 1,
+                      "HorizontalAlignment": "Center",
+                      "OnComponentDestroy": null,
+                      "OnComponentDisabled": null,
+                      "OnComponentEnabled": null,
+                      "OnComponentFixedUpdate": null,
+                      "OnComponentStart": null,
+                      "OnComponentUpdate": null,
+                      "RenderOptions": {
+                        "GameLayer": true,
+                        "OverlayLayer": false,
+                        "BloomLayer": false,
+                        "AfterUILayer": false
+                      },
+                      "Scale": 0.16,
+                      "TextScope": {
+                        "Text": "Storage",
+                        "TextColor": "0.1,0.1,0.12,1",
+                        "FontName": "Poppins",
+                        "FontSize": 64,
+                        "FontWeight": 800,
+                        "FontItalic": false,
+                        "FontVariantNumeric": "Normal",
+                        "LineHeight": 1,
+                        "LetterSpacing": 0,
+                        "WordSpacing": 0,
+                        "FilterMode": "Bilinear",
+                        "FontSmooth": "Auto",
+                        "Outline": {
+                          "Enabled": false,
+                          "Size": 4,
+                          "Color": "0,0,1,1"
+                        },
+                        "Shadow": {
+                          "Enabled": false,
+                          "Size": 4,
+                          "Color": "0,0,0,1",
+                          "Offset": "4,4"
+                        },
+                        "OutlineUnder": {
+                          "Enabled": false,
+                          "Size": 4,
+                          "Color": "0,1,0,1"
+                        },
+                        "ShadowUnder": {
+                          "Enabled": false,
+                          "Size": 4,
+                          "Color": "0,0,0,1",
+                          "Offset": "4,4"
+                        }
+                      },
+                      "VerticalAlignment": "Center"
                     }
                   ],
                   "Children": []
