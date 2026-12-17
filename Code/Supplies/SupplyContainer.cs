@@ -15,6 +15,12 @@ public sealed class SupplyContainer : Component, Component.IPressable
 	/// </summary>
 	[Property] public GameObject FillVisual { get; set; }
 
+	/// <summary>
+	/// Optional pieces shown one by one as the stock goes up, the rest hidden (cups in a stack, sugar cubes in a bowl).
+	/// Only changes the look; works next to or instead of <see cref="FillVisual"/>.
+	/// </summary>
+	[Property] public List<GameObject> FillItems { get; set; }
+
 	public bool IsEmpty => Amount <= 0;
 	public bool IsFull => Amount >= Capacity;
 
@@ -68,6 +74,8 @@ public sealed class SupplyContainer : Component, Component.IPressable
 
 	void UpdateVisual()
 	{
+		UpdateFillItems();
+
 		if ( !_visualReady || !FillVisual.IsValid() ) return;
 
 		var fraction = Capacity > 0 ? Math.Clamp( (float)Amount / Capacity, 0f, 1f ) : 0f;
@@ -77,5 +85,18 @@ public sealed class SupplyContainer : Component, Component.IPressable
 		var fullHeight = 50f * _visualScale.z;
 		FillVisual.LocalScale = _visualScale.WithZ( _visualScale.z * fraction );
 		FillVisual.LocalPosition = _visualPosition.WithZ( _visualPosition.z - fullHeight * (1f - fraction) * 0.5f );
+	}
+
+	void UpdateFillItems()
+	{
+		if ( FillItems is null || FillItems.Count == 0 ) return;
+
+		var fraction = Capacity > 0 ? Math.Clamp( (float)Amount / Capacity, 0f, 1f ) : 0f;
+		var shown = Amount <= 0 ? 0 : Math.Max( 1, (int)MathF.Round( fraction * FillItems.Count ) );
+
+		for ( var i = 0; i < FillItems.Count; i++ )
+		{
+			if ( FillItems[i].IsValid() ) FillItems[i].Enabled = i < shown;
+		}
 	}
 }

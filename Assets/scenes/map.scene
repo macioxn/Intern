@@ -696,7 +696,7 @@
           ],
           "Children": [
             {
-              "__guid": "f6b18284-be2a-492e-9603-a0eb040a8c53",
+              "__guid": "09aee0c2-5a4e-47a0-89ff-2b87b3fdc5b0",
               "__version": 2,
               "Flags": 0,
               "Name": "Clothing - slippers",
@@ -713,7 +713,7 @@
               "Components": [
                 {
                   "__type": "Sandbox.SkinnedModelRenderer",
-                  "__guid": "f5fbe57d-328b-4d2d-bd03-078539481275",
+                  "__guid": "349de654-acbb-4e3c-8bad-bc37af96cf10",
                   "__enabled": true,
                   "Flags": 0,
                   "Animation": {
@@ -769,7 +769,7 @@
               "Children": []
             },
             {
-              "__guid": "e3b456fc-db68-4d77-8f03-e7b35f09a496",
+              "__guid": "bf33c14d-c7ef-4c5f-b42b-7679e041f756",
               "__version": 2,
               "Flags": 0,
               "Name": "Clothing - modern_watch",
@@ -786,7 +786,7 @@
               "Components": [
                 {
                   "__type": "Sandbox.SkinnedModelRenderer",
-                  "__guid": "caa31fd6-daec-4ce6-ab98-391e1beecbe4",
+                  "__guid": "017a024d-29d2-408f-8f9f-6c581db1119b",
                   "__enabled": true,
                   "Flags": 0,
                   "Animation": {
@@ -842,7 +842,7 @@
               "Children": []
             },
             {
-              "__guid": "19523f67-c90d-4a92-83af-4e9dd0c8b611",
+              "__guid": "f66013ef-f8a4-408b-a875-d2fc18b9fd85",
               "__version": 2,
               "Flags": 0,
               "Name": "Clothing - box_crab",
@@ -859,7 +859,7 @@
               "Components": [
                 {
                   "__type": "Sandbox.SkinnedModelRenderer",
-                  "__guid": "5b7f558b-f1ab-4169-bd30-7b4ac10650cd",
+                  "__guid": "d1f44f96-a97e-4d29-b87a-cbd2fb5755d8",
                   "__enabled": true,
                   "Flags": 0,
                   "Animation": {
@@ -915,7 +915,7 @@
               "Children": []
             },
             {
-              "__guid": "0d98297f-97c6-4218-9251-09fa02d6aa3a",
+              "__guid": "a2e79254-45f1-496e-843d-cd003cec44f5",
               "__version": 2,
               "Flags": 0,
               "Name": "Clothing - lab_rats_jumpsuit",
@@ -932,7 +932,7 @@
               "Components": [
                 {
                   "__type": "Sandbox.SkinnedModelRenderer",
-                  "__guid": "0f9130e4-e86e-4381-b644-4a38d42bc659",
+                  "__guid": "f40180bd-5ec9-400a-849a-aafeeda5649d",
                   "__enabled": true,
                   "Flags": 0,
                   "Animation": {
@@ -988,7 +988,7 @@
               "Children": []
             },
             {
-              "__guid": "ff67a1cb-108c-4158-9cc1-707fe0d2e044",
+              "__guid": "674b5684-6aac-4da0-a551-4ab1bb484b51",
               "__version": 2,
               "Flags": 0,
               "Name": "Clothing - lousy_tshirt",
@@ -1005,7 +1005,7 @@
               "Components": [
                 {
                   "__type": "Sandbox.SkinnedModelRenderer",
-                  "__guid": "3bd8efa6-caa2-467b-955a-c8390b16e91e",
+                  "__guid": "c543bf25-7b02-4da8-badc-c30d3148fe1f",
                   "__enabled": true,
                   "Flags": 0,
                   "Animation": {
@@ -1845,10 +1845,49 @@
               "Flags": 0,
               "Amount": 10,
               "Capacity": 10,
-              "FillVisual": {
-                "_type": "gameobject",
-                "go": "ef67b8b1-4b36-43a1-9b8b-a9ee49432418"
-              },
+              "FillItems": [
+                {
+                  "_type": "gameobject",
+                  "go": "ddead00a-3057-4885-b7d0-355cf82540a3"
+                },
+                {
+                  "_type": "gameobject",
+                  "go": "1a4e6f03-ec27-40ee-8d98-7b1a325599f8"
+                },
+                {
+                  "_type": "gameobject",
+                  "go": "b8868f43-f45e-4533-92c9-f09f618cc3db"
+                },
+                {
+                  "_type": "gameobject",
+                  "go": "e269ada5-4b0d-4aa1-853f-be94aeaafc18"
+                },
+                {
+                  "_type": "gameobject",
+                  "go": "43caf128-b0a1-4fb2-9970-8d18748c81ac"
+                },
+                {
+                  "_type": "gameobject",
+                  "go": "56865426-eefd-41ed-bd42-987f2a6884c1"
+                },
+                {
+                  "_type": "gameobject",
+                  "go": "1756f7b5-b22d-4ba1-aef0-de6f40cbc521"
+                },
+                {
+                  "_type": "gameobject",
+                  "go": "24289173-55de-4d07-8ed5-7e7667a9a2c0"
+                },
+                {
+                  "_type": "gameobject",
+                  "go": "ccc450fa-9dc0-48c4-a63b-0da33e43eafe"
+                },
+                {
+                  "_type": "gameobject",
+                  "go": "e1840503-ce83-4cd1-95c4-e89ace30ed80"
+                }
+              ],
+              "FillVisual": null,
               "OnComponentDestroy": null,
               "OnComponentDisabled": null,
               "OnComponentEnabled": null,
@@ -1862,7 +1901,7 @@
               "__guid": "8c13fadf-6dee-4485-8445-5e4dc0c985a4",
               "__enabled": true,
               "Flags": 0,
-              "Center": "0,0,3.5",
+              "Center": "0,0,6.30000019",
               "ColliderFlags": 0,
               "Elasticity": null,
               "Friction": null,
@@ -1878,7 +1917,7 @@
               "OnTriggerEnter": null,
               "OnTriggerExit": null,
               "RollingResistance": null,
-              "Scale": "5,5,7",
+              "Scale": "4.19999981,4.19999981,12.6000004",
               "Static": true,
               "Surface": null,
               "SurfaceVelocity": "0,0,0"
@@ -1894,7 +1933,7 @@
               "Rotation": "0,0,0,1",
               "Scale": "0.108000003,0.108000003,0.00400000019",
               "Tags": "",
-              "Enabled": true,
+              "Enabled": false,
               "NetworkMode": 2,
               "NetworkFlags": 0,
               "NetworkOrphaned": 0,
@@ -1947,7 +1986,7 @@
               "Rotation": "0,0,0,1",
               "Scale": "0.0839999989,0.0839999989,0.140000001",
               "Tags": "",
-              "Enabled": true,
+              "Enabled": false,
               "NetworkMode": 2,
               "NetworkFlags": 0,
               "NetworkOrphaned": 0,
@@ -1987,6 +2026,506 @@
                   },
                   "RenderType": "On",
                   "Tint": "0.93,0.93,0.9,1"
+                }
+              ],
+              "Children": []
+            },
+            {
+              "__guid": "ddead00a-3057-4885-b7d0-355cf82540a3",
+              "__version": 2,
+              "Flags": 0,
+              "Name": "Cup 1",
+              "Position": "0,0,0",
+              "Rotation": "0,0,0.930417597,0.366501212",
+              "Scale": "1,1,1",
+              "Tags": "",
+              "Enabled": true,
+              "NetworkMode": 2,
+              "NetworkFlags": 0,
+              "NetworkOrphaned": 0,
+              "NetworkTransmit": true,
+              "OwnerTransfer": 1,
+              "Components": [
+                {
+                  "__type": "Sandbox.ModelRenderer",
+                  "__guid": "b7d36434-62d2-4d1e-b9d3-65bb4d8510b3",
+                  "__enabled": true,
+                  "Flags": 0,
+                  "BodyGroups": 18446744073709551615,
+                  "CreateAttachments": false,
+                  "LightmapOffset": null,
+                  "LodOverride": null,
+                  "MaterialGroup": null,
+                  "MaterialOverride": null,
+                  "Materials": null,
+                  "Model": {
+                    "Id": "9825cbce-515d-4167-8bd5-85d0a79cbe52",
+                    "Path": "models/props/coffee_cup/coffee_cup.vmdl"
+                  },
+                  "OnComponentDestroy": null,
+                  "OnComponentDisabled": null,
+                  "OnComponentEnabled": null,
+                  "OnComponentFixedUpdate": null,
+                  "OnComponentStart": null,
+                  "OnComponentUpdate": null,
+                  "RenderOptions": {
+                    "GameLayer": true,
+                    "OverlayLayer": false,
+                    "BloomLayer": false,
+                    "AfterUILayer": false
+                  },
+                  "RenderType": "On",
+                  "Tint": "1,1,1,1"
+                }
+              ],
+              "Children": []
+            },
+            {
+              "__guid": "1a4e6f03-ec27-40ee-8d98-7b1a325599f8",
+              "__version": 2,
+              "Flags": 0,
+              "Name": "Cup 2",
+              "Position": "0,0,0.699999988",
+              "Rotation": "-0,0,0.398749053,-0.917060077",
+              "Scale": "1,1,1",
+              "Tags": "",
+              "Enabled": true,
+              "NetworkMode": 2,
+              "NetworkFlags": 0,
+              "NetworkOrphaned": 0,
+              "NetworkTransmit": true,
+              "OwnerTransfer": 1,
+              "Components": [
+                {
+                  "__type": "Sandbox.ModelRenderer",
+                  "__guid": "c52adc2f-c260-417f-9e91-76433daa39da",
+                  "__enabled": true,
+                  "Flags": 0,
+                  "BodyGroups": 18446744073709551615,
+                  "CreateAttachments": false,
+                  "LightmapOffset": null,
+                  "LodOverride": null,
+                  "MaterialGroup": null,
+                  "MaterialOverride": null,
+                  "Materials": null,
+                  "Model": {
+                    "Id": "9825cbce-515d-4167-8bd5-85d0a79cbe52",
+                    "Path": "models/props/coffee_cup/coffee_cup.vmdl"
+                  },
+                  "OnComponentDestroy": null,
+                  "OnComponentDisabled": null,
+                  "OnComponentEnabled": null,
+                  "OnComponentFixedUpdate": null,
+                  "OnComponentStart": null,
+                  "OnComponentUpdate": null,
+                  "RenderOptions": {
+                    "GameLayer": true,
+                    "OverlayLayer": false,
+                    "BloomLayer": false,
+                    "AfterUILayer": false
+                  },
+                  "RenderType": "On",
+                  "Tint": "1,1,1,1"
+                }
+              ],
+              "Children": []
+            },
+            {
+              "__guid": "b8868f43-f45e-4533-92c9-f09f618cc3db",
+              "__version": 2,
+              "Flags": 0,
+              "Name": "Cup 3",
+              "Position": "0,0,1.39999998",
+              "Rotation": "-0,0,0.878817141,-0.477158725",
+              "Scale": "1,1,1",
+              "Tags": "",
+              "Enabled": true,
+              "NetworkMode": 2,
+              "NetworkFlags": 0,
+              "NetworkOrphaned": 0,
+              "NetworkTransmit": true,
+              "OwnerTransfer": 1,
+              "Components": [
+                {
+                  "__type": "Sandbox.ModelRenderer",
+                  "__guid": "6ac9499c-87db-44f6-9b3a-5efa5ede7155",
+                  "__enabled": true,
+                  "Flags": 0,
+                  "BodyGroups": 18446744073709551615,
+                  "CreateAttachments": false,
+                  "LightmapOffset": null,
+                  "LodOverride": null,
+                  "MaterialGroup": null,
+                  "MaterialOverride": null,
+                  "Materials": null,
+                  "Model": {
+                    "Id": "9825cbce-515d-4167-8bd5-85d0a79cbe52",
+                    "Path": "models/props/coffee_cup/coffee_cup.vmdl"
+                  },
+                  "OnComponentDestroy": null,
+                  "OnComponentDisabled": null,
+                  "OnComponentEnabled": null,
+                  "OnComponentFixedUpdate": null,
+                  "OnComponentStart": null,
+                  "OnComponentUpdate": null,
+                  "RenderOptions": {
+                    "GameLayer": true,
+                    "OverlayLayer": false,
+                    "BloomLayer": false,
+                    "AfterUILayer": false
+                  },
+                  "RenderType": "On",
+                  "Tint": "1,1,1,1"
+                }
+              ],
+              "Children": []
+            },
+            {
+              "__guid": "e269ada5-4b0d-4aa1-853f-be94aeaafc18",
+              "__version": 2,
+              "Flags": 0,
+              "Name": "Cup 4",
+              "Position": "0,0,2.0999999",
+              "Rotation": "0,0,0.156434476,0.987688363",
+              "Scale": "1,1,1",
+              "Tags": "",
+              "Enabled": true,
+              "NetworkMode": 2,
+              "NetworkFlags": 0,
+              "NetworkOrphaned": 0,
+              "NetworkTransmit": true,
+              "OwnerTransfer": 1,
+              "Components": [
+                {
+                  "__type": "Sandbox.ModelRenderer",
+                  "__guid": "5f29549d-e138-44e4-8c20-675d8ef25eec",
+                  "__enabled": true,
+                  "Flags": 0,
+                  "BodyGroups": 18446744073709551615,
+                  "CreateAttachments": false,
+                  "LightmapOffset": null,
+                  "LodOverride": null,
+                  "MaterialGroup": null,
+                  "MaterialOverride": null,
+                  "Materials": null,
+                  "Model": {
+                    "Id": "9825cbce-515d-4167-8bd5-85d0a79cbe52",
+                    "Path": "models/props/coffee_cup/coffee_cup.vmdl"
+                  },
+                  "OnComponentDestroy": null,
+                  "OnComponentDisabled": null,
+                  "OnComponentEnabled": null,
+                  "OnComponentFixedUpdate": null,
+                  "OnComponentStart": null,
+                  "OnComponentUpdate": null,
+                  "RenderOptions": {
+                    "GameLayer": true,
+                    "OverlayLayer": false,
+                    "BloomLayer": false,
+                    "AfterUILayer": false
+                  },
+                  "RenderType": "On",
+                  "Tint": "1,1,1,1"
+                }
+              ],
+              "Children": []
+            },
+            {
+              "__guid": "43caf128-b0a1-4fb2-9970-8d18748c81ac",
+              "__version": 2,
+              "Flags": 0,
+              "Name": "Cup 5",
+              "Position": "0,0,2.79999995",
+              "Rotation": "0,0,0.909961283,0.414693266",
+              "Scale": "1,1,1",
+              "Tags": "",
+              "Enabled": true,
+              "NetworkMode": 2,
+              "NetworkFlags": 0,
+              "NetworkOrphaned": 0,
+              "NetworkTransmit": true,
+              "OwnerTransfer": 1,
+              "Components": [
+                {
+                  "__type": "Sandbox.ModelRenderer",
+                  "__guid": "d7176ad7-fd55-4eb9-a5b8-198b7b6cf9d0",
+                  "__enabled": true,
+                  "Flags": 0,
+                  "BodyGroups": 18446744073709551615,
+                  "CreateAttachments": false,
+                  "LightmapOffset": null,
+                  "LodOverride": null,
+                  "MaterialGroup": null,
+                  "MaterialOverride": null,
+                  "Materials": null,
+                  "Model": {
+                    "Id": "9825cbce-515d-4167-8bd5-85d0a79cbe52",
+                    "Path": "models/props/coffee_cup/coffee_cup.vmdl"
+                  },
+                  "OnComponentDestroy": null,
+                  "OnComponentDisabled": null,
+                  "OnComponentEnabled": null,
+                  "OnComponentFixedUpdate": null,
+                  "OnComponentStart": null,
+                  "OnComponentUpdate": null,
+                  "RenderOptions": {
+                    "GameLayer": true,
+                    "OverlayLayer": false,
+                    "BloomLayer": false,
+                    "AfterUILayer": false
+                  },
+                  "RenderType": "On",
+                  "Tint": "1,1,1,1"
+                }
+              ],
+              "Children": []
+            },
+            {
+              "__guid": "56865426-eefd-41ed-bd42-987f2a6884c1",
+              "__version": 2,
+              "Flags": 0,
+              "Name": "Cup 6",
+              "Position": "0,0,3.5",
+              "Rotation": "-0,0,0.852640212,-0.522498488",
+              "Scale": "1,1,1",
+              "Tags": "",
+              "Enabled": true,
+              "NetworkMode": 2,
+              "NetworkFlags": 0,
+              "NetworkOrphaned": 0,
+              "NetworkTransmit": true,
+              "OwnerTransfer": 1,
+              "Components": [
+                {
+                  "__type": "Sandbox.ModelRenderer",
+                  "__guid": "a24f551f-f743-4bca-8f5c-0bf983ccbe24",
+                  "__enabled": true,
+                  "Flags": 0,
+                  "BodyGroups": 18446744073709551615,
+                  "CreateAttachments": false,
+                  "LightmapOffset": null,
+                  "LodOverride": null,
+                  "MaterialGroup": null,
+                  "MaterialOverride": null,
+                  "Materials": null,
+                  "Model": {
+                    "Id": "9825cbce-515d-4167-8bd5-85d0a79cbe52",
+                    "Path": "models/props/coffee_cup/coffee_cup.vmdl"
+                  },
+                  "OnComponentDestroy": null,
+                  "OnComponentDisabled": null,
+                  "OnComponentEnabled": null,
+                  "OnComponentFixedUpdate": null,
+                  "OnComponentStart": null,
+                  "OnComponentUpdate": null,
+                  "RenderOptions": {
+                    "GameLayer": true,
+                    "OverlayLayer": false,
+                    "BloomLayer": false,
+                    "AfterUILayer": false
+                  },
+                  "RenderType": "On",
+                  "Tint": "1,1,1,1"
+                }
+              ],
+              "Children": []
+            },
+            {
+              "__guid": "1756f7b5-b22d-4ba1-aef0-de6f40cbc521",
+              "__version": 2,
+              "Flags": 0,
+              "Name": "Cup 7",
+              "Position": "0,0,4.19999981",
+              "Rotation": "0,0,0.1305262,0.991444886",
+              "Scale": "1,1,1",
+              "Tags": "",
+              "Enabled": true,
+              "NetworkMode": 2,
+              "NetworkFlags": 0,
+              "NetworkOrphaned": 0,
+              "NetworkTransmit": true,
+              "OwnerTransfer": 1,
+              "Components": [
+                {
+                  "__type": "Sandbox.ModelRenderer",
+                  "__guid": "d2553339-7edf-463e-a8e3-6dbf81d284ca",
+                  "__enabled": true,
+                  "Flags": 0,
+                  "BodyGroups": 18446744073709551615,
+                  "CreateAttachments": false,
+                  "LightmapOffset": null,
+                  "LodOverride": null,
+                  "MaterialGroup": null,
+                  "MaterialOverride": null,
+                  "Materials": null,
+                  "Model": {
+                    "Id": "9825cbce-515d-4167-8bd5-85d0a79cbe52",
+                    "Path": "models/props/coffee_cup/coffee_cup.vmdl"
+                  },
+                  "OnComponentDestroy": null,
+                  "OnComponentDisabled": null,
+                  "OnComponentEnabled": null,
+                  "OnComponentFixedUpdate": null,
+                  "OnComponentStart": null,
+                  "OnComponentUpdate": null,
+                  "RenderOptions": {
+                    "GameLayer": true,
+                    "OverlayLayer": false,
+                    "BloomLayer": false,
+                    "AfterUILayer": false
+                  },
+                  "RenderType": "On",
+                  "Tint": "1,1,1,1"
+                }
+              ],
+              "Children": []
+            },
+            {
+              "__guid": "24289173-55de-4d07-8ed5-7e7667a9a2c0",
+              "__version": 2,
+              "Flags": 0,
+              "Name": "Cup 8",
+              "Position": "0,0,4.9000001",
+              "Rotation": "-0,0,0.147809431,-0.989015877",
+              "Scale": "1,1,1",
+              "Tags": "",
+              "Enabled": true,
+              "NetworkMode": 2,
+              "NetworkFlags": 0,
+              "NetworkOrphaned": 0,
+              "NetworkTransmit": true,
+              "OwnerTransfer": 1,
+              "Components": [
+                {
+                  "__type": "Sandbox.ModelRenderer",
+                  "__guid": "ae54eaf3-9196-4dcd-9553-b05f2f1eb4ef",
+                  "__enabled": true,
+                  "Flags": 0,
+                  "BodyGroups": 18446744073709551615,
+                  "CreateAttachments": false,
+                  "LightmapOffset": null,
+                  "LodOverride": null,
+                  "MaterialGroup": null,
+                  "MaterialOverride": null,
+                  "Materials": null,
+                  "Model": {
+                    "Id": "9825cbce-515d-4167-8bd5-85d0a79cbe52",
+                    "Path": "models/props/coffee_cup/coffee_cup.vmdl"
+                  },
+                  "OnComponentDestroy": null,
+                  "OnComponentDisabled": null,
+                  "OnComponentEnabled": null,
+                  "OnComponentFixedUpdate": null,
+                  "OnComponentStart": null,
+                  "OnComponentUpdate": null,
+                  "RenderOptions": {
+                    "GameLayer": true,
+                    "OverlayLayer": false,
+                    "BloomLayer": false,
+                    "AfterUILayer": false
+                  },
+                  "RenderType": "On",
+                  "Tint": "1,1,1,1"
+                }
+              ],
+              "Children": []
+            },
+            {
+              "__guid": "ccc450fa-9dc0-48c4-a63b-0da33e43eafe",
+              "__version": 2,
+              "Flags": 0,
+              "Name": "Cup 9",
+              "Position": "0,0,5.5999999",
+              "Rotation": "-0,0,0.477158725,-0.878817141",
+              "Scale": "1,1,1",
+              "Tags": "",
+              "Enabled": true,
+              "NetworkMode": 2,
+              "NetworkFlags": 0,
+              "NetworkOrphaned": 0,
+              "NetworkTransmit": true,
+              "OwnerTransfer": 1,
+              "Components": [
+                {
+                  "__type": "Sandbox.ModelRenderer",
+                  "__guid": "a400926b-bcd8-4a0d-a027-b5f58426cec6",
+                  "__enabled": true,
+                  "Flags": 0,
+                  "BodyGroups": 18446744073709551615,
+                  "CreateAttachments": false,
+                  "LightmapOffset": null,
+                  "LodOverride": null,
+                  "MaterialGroup": null,
+                  "MaterialOverride": null,
+                  "Materials": null,
+                  "Model": {
+                    "Id": "9825cbce-515d-4167-8bd5-85d0a79cbe52",
+                    "Path": "models/props/coffee_cup/coffee_cup.vmdl"
+                  },
+                  "OnComponentDestroy": null,
+                  "OnComponentDisabled": null,
+                  "OnComponentEnabled": null,
+                  "OnComponentFixedUpdate": null,
+                  "OnComponentStart": null,
+                  "OnComponentUpdate": null,
+                  "RenderOptions": {
+                    "GameLayer": true,
+                    "OverlayLayer": false,
+                    "BloomLayer": false,
+                    "AfterUILayer": false
+                  },
+                  "RenderType": "On",
+                  "Tint": "1,1,1,1"
+                }
+              ],
+              "Children": []
+            },
+            {
+              "__guid": "e1840503-ce83-4cd1-95c4-e89ace30ed80",
+              "__version": 2,
+              "Flags": 0,
+              "Name": "Cup 10",
+              "Position": "0,0,6.29999971",
+              "Rotation": "-0,0,0.446197748,-0.894934416",
+              "Scale": "1,1,1",
+              "Tags": "",
+              "Enabled": true,
+              "NetworkMode": 2,
+              "NetworkFlags": 0,
+              "NetworkOrphaned": 0,
+              "NetworkTransmit": true,
+              "OwnerTransfer": 1,
+              "Components": [
+                {
+                  "__type": "Sandbox.ModelRenderer",
+                  "__guid": "77a3a308-a59b-4a2a-8487-03ef9ba685dc",
+                  "__enabled": true,
+                  "Flags": 0,
+                  "BodyGroups": 18446744073709551615,
+                  "CreateAttachments": false,
+                  "LightmapOffset": null,
+                  "LodOverride": null,
+                  "MaterialGroup": null,
+                  "MaterialOverride": null,
+                  "Materials": null,
+                  "Model": {
+                    "Id": "9825cbce-515d-4167-8bd5-85d0a79cbe52",
+                    "Path": "models/props/coffee_cup/coffee_cup.vmdl"
+                  },
+                  "OnComponentDestroy": null,
+                  "OnComponentDisabled": null,
+                  "OnComponentEnabled": null,
+                  "OnComponentFixedUpdate": null,
+                  "OnComponentStart": null,
+                  "OnComponentUpdate": null,
+                  "RenderOptions": {
+                    "GameLayer": true,
+                    "OverlayLayer": false,
+                    "BloomLayer": false,
+                    "AfterUILayer": false
+                  },
+                  "RenderType": "On",
+                  "Tint": "1,1,1,1"
                 }
               ],
               "Children": []
@@ -2033,10 +2572,49 @@
               "Flags": 0,
               "Amount": 10,
               "Capacity": 10,
-              "FillVisual": {
-                "_type": "gameobject",
-                "go": "fae96f8f-5656-4551-9815-d9867b0ef2af"
-              },
+              "FillItems": [
+                {
+                  "_type": "gameobject",
+                  "go": "48788b75-56d8-4b1e-9454-6fd45fc6be57"
+                },
+                {
+                  "_type": "gameobject",
+                  "go": "d07e930c-4ba4-4d3d-b87c-d1a8ead5e2d6"
+                },
+                {
+                  "_type": "gameobject",
+                  "go": "53ab7c39-846c-4cc6-831d-0a3070efeae8"
+                },
+                {
+                  "_type": "gameobject",
+                  "go": "90dace0c-5560-47be-8dd9-c4306a5dcf68"
+                },
+                {
+                  "_type": "gameobject",
+                  "go": "4b723013-554b-475f-8131-cfaa4291c291"
+                },
+                {
+                  "_type": "gameobject",
+                  "go": "6ab09afc-0ad5-4f9f-9881-e3c8aafe81d6"
+                },
+                {
+                  "_type": "gameobject",
+                  "go": "d3e76d7e-dcb9-40f0-8e96-5f98099a2db5"
+                },
+                {
+                  "_type": "gameobject",
+                  "go": "9fe16457-7fa9-45c0-b4de-ed82f4f98dde"
+                },
+                {
+                  "_type": "gameobject",
+                  "go": "1ab12033-644f-4666-90a8-a4af351e6a65"
+                },
+                {
+                  "_type": "gameobject",
+                  "go": "9c8ed32c-f008-4d5e-af02-25038abd2314"
+                }
+              ],
+              "FillVisual": null,
               "OnComponentDestroy": null,
               "OnComponentDisabled": null,
               "OnComponentEnabled": null,
@@ -2050,7 +2628,7 @@
               "__guid": "50395446-0d37-45e2-acd4-41d167e2979e",
               "__enabled": true,
               "Flags": 0,
-              "Center": "0,0,1.60000002",
+              "Center": "0,0,1.89999998",
               "ColliderFlags": 0,
               "Elasticity": null,
               "Friction": null,
@@ -2066,7 +2644,7 @@
               "OnTriggerEnter": null,
               "OnTriggerExit": null,
               "RollingResistance": null,
-              "Scale": "5.4000001,5.4000001,3.20000005",
+              "Scale": "4.4000001,4.4000001,3.79999995",
               "Static": true,
               "Surface": null,
               "SurfaceVelocity": "0,0,0"
@@ -2082,7 +2660,7 @@
               "Rotation": "0,0,0,1",
               "Scale": "0.108000003,0.108000003,0.00400000019",
               "Tags": "",
-              "Enabled": true,
+              "Enabled": false,
               "NetworkMode": 2,
               "NetworkFlags": 0,
               "NetworkOrphaned": 0,
@@ -2135,7 +2713,7 @@
               "Rotation": "0,0,0,1",
               "Scale": "0.0860000029,0.0860000029,0.0599999987",
               "Tags": "",
-              "Enabled": true,
+              "Enabled": false,
               "NetworkMode": 2,
               "NetworkFlags": 0,
               "NetworkOrphaned": 0,
@@ -2175,6 +2753,506 @@
                   },
                   "RenderType": "On",
                   "Tint": "0.3,0.3,0.33,1"
+                }
+              ],
+              "Children": []
+            },
+            {
+              "__guid": "48788b75-56d8-4b1e-9454-6fd45fc6be57",
+              "__version": 2,
+              "Flags": 0,
+              "Name": "Lid 1",
+              "Position": "0,0,0",
+              "Rotation": "0,0,0.986285627,0.165047571",
+              "Scale": "1,1,1",
+              "Tags": "",
+              "Enabled": true,
+              "NetworkMode": 2,
+              "NetworkFlags": 0,
+              "NetworkOrphaned": 0,
+              "NetworkTransmit": true,
+              "OwnerTransfer": 1,
+              "Components": [
+                {
+                  "__type": "Sandbox.ModelRenderer",
+                  "__guid": "bb207f98-9655-41ec-a736-0c8dd37f36f2",
+                  "__enabled": true,
+                  "Flags": 0,
+                  "BodyGroups": 18446744073709551615,
+                  "CreateAttachments": false,
+                  "LightmapOffset": null,
+                  "LodOverride": null,
+                  "MaterialGroup": null,
+                  "MaterialOverride": null,
+                  "Materials": null,
+                  "Model": {
+                    "Id": "6f1f4090-e3d0-4129-9049-034b3df246af",
+                    "Path": "models/props/coffee_cup/coffee_cup_lid.vmdl"
+                  },
+                  "OnComponentDestroy": null,
+                  "OnComponentDisabled": null,
+                  "OnComponentEnabled": null,
+                  "OnComponentFixedUpdate": null,
+                  "OnComponentStart": null,
+                  "OnComponentUpdate": null,
+                  "RenderOptions": {
+                    "GameLayer": true,
+                    "OverlayLayer": false,
+                    "BloomLayer": false,
+                    "AfterUILayer": false
+                  },
+                  "RenderType": "On",
+                  "Tint": "1,1,1,1"
+                }
+              ],
+              "Children": []
+            },
+            {
+              "__guid": "d07e930c-4ba4-4d3d-b87c-d1a8ead5e2d6",
+              "__version": 2,
+              "Flags": 0,
+              "Name": "Lid 2",
+              "Position": "0,0,0.319999993",
+              "Rotation": "-0,0,0.216439724,-0.976296008",
+              "Scale": "1,1,1",
+              "Tags": "",
+              "Enabled": true,
+              "NetworkMode": 2,
+              "NetworkFlags": 0,
+              "NetworkOrphaned": 0,
+              "NetworkTransmit": true,
+              "OwnerTransfer": 1,
+              "Components": [
+                {
+                  "__type": "Sandbox.ModelRenderer",
+                  "__guid": "54a7574e-95ac-47ea-9c39-b7d1e08db7db",
+                  "__enabled": true,
+                  "Flags": 0,
+                  "BodyGroups": 18446744073709551615,
+                  "CreateAttachments": false,
+                  "LightmapOffset": null,
+                  "LodOverride": null,
+                  "MaterialGroup": null,
+                  "MaterialOverride": null,
+                  "Materials": null,
+                  "Model": {
+                    "Id": "6f1f4090-e3d0-4129-9049-034b3df246af",
+                    "Path": "models/props/coffee_cup/coffee_cup_lid.vmdl"
+                  },
+                  "OnComponentDestroy": null,
+                  "OnComponentDisabled": null,
+                  "OnComponentEnabled": null,
+                  "OnComponentFixedUpdate": null,
+                  "OnComponentStart": null,
+                  "OnComponentUpdate": null,
+                  "RenderOptions": {
+                    "GameLayer": true,
+                    "OverlayLayer": false,
+                    "BloomLayer": false,
+                    "AfterUILayer": false
+                  },
+                  "RenderType": "On",
+                  "Tint": "1,1,1,1"
+                }
+              ],
+              "Children": []
+            },
+            {
+              "__guid": "53ab7c39-846c-4cc6-831d-0a3070efeae8",
+              "__version": 2,
+              "Flags": 0,
+              "Name": "Lid 3",
+              "Position": "0,0,0.639999986",
+              "Rotation": "0,0,0.98480773,0.173648223",
+              "Scale": "1,1,1",
+              "Tags": "",
+              "Enabled": true,
+              "NetworkMode": 2,
+              "NetworkFlags": 0,
+              "NetworkOrphaned": 0,
+              "NetworkTransmit": true,
+              "OwnerTransfer": 1,
+              "Components": [
+                {
+                  "__type": "Sandbox.ModelRenderer",
+                  "__guid": "6595cd19-b797-41ff-9c90-c79b9d5087e5",
+                  "__enabled": true,
+                  "Flags": 0,
+                  "BodyGroups": 18446744073709551615,
+                  "CreateAttachments": false,
+                  "LightmapOffset": null,
+                  "LodOverride": null,
+                  "MaterialGroup": null,
+                  "MaterialOverride": null,
+                  "Materials": null,
+                  "Model": {
+                    "Id": "6f1f4090-e3d0-4129-9049-034b3df246af",
+                    "Path": "models/props/coffee_cup/coffee_cup_lid.vmdl"
+                  },
+                  "OnComponentDestroy": null,
+                  "OnComponentDisabled": null,
+                  "OnComponentEnabled": null,
+                  "OnComponentFixedUpdate": null,
+                  "OnComponentStart": null,
+                  "OnComponentUpdate": null,
+                  "RenderOptions": {
+                    "GameLayer": true,
+                    "OverlayLayer": false,
+                    "BloomLayer": false,
+                    "AfterUILayer": false
+                  },
+                  "RenderType": "On",
+                  "Tint": "1,1,1,1"
+                }
+              ],
+              "Children": []
+            },
+            {
+              "__guid": "90dace0c-5560-47be-8dd9-c4306a5dcf68",
+              "__version": 2,
+              "Flags": 0,
+              "Name": "Lid 4",
+              "Position": "0,0,0.959999979",
+              "Rotation": "0,0,0.342020124,0.939692616",
+              "Scale": "1,1,1",
+              "Tags": "",
+              "Enabled": true,
+              "NetworkMode": 2,
+              "NetworkFlags": 0,
+              "NetworkOrphaned": 0,
+              "NetworkTransmit": true,
+              "OwnerTransfer": 1,
+              "Components": [
+                {
+                  "__type": "Sandbox.ModelRenderer",
+                  "__guid": "017036db-dcdc-40b9-bda1-9762ab4944cf",
+                  "__enabled": true,
+                  "Flags": 0,
+                  "BodyGroups": 18446744073709551615,
+                  "CreateAttachments": false,
+                  "LightmapOffset": null,
+                  "LodOverride": null,
+                  "MaterialGroup": null,
+                  "MaterialOverride": null,
+                  "Materials": null,
+                  "Model": {
+                    "Id": "6f1f4090-e3d0-4129-9049-034b3df246af",
+                    "Path": "models/props/coffee_cup/coffee_cup_lid.vmdl"
+                  },
+                  "OnComponentDestroy": null,
+                  "OnComponentDisabled": null,
+                  "OnComponentEnabled": null,
+                  "OnComponentFixedUpdate": null,
+                  "OnComponentStart": null,
+                  "OnComponentUpdate": null,
+                  "RenderOptions": {
+                    "GameLayer": true,
+                    "OverlayLayer": false,
+                    "BloomLayer": false,
+                    "AfterUILayer": false
+                  },
+                  "RenderType": "On",
+                  "Tint": "1,1,1,1"
+                }
+              ],
+              "Children": []
+            },
+            {
+              "__guid": "4b723013-554b-475f-8131-cfaa4291c291",
+              "__version": 2,
+              "Flags": 0,
+              "Name": "Lid 5",
+              "Position": "0,0,1.27999997",
+              "Rotation": "-0,0,0.366501153,-0.930417597",
+              "Scale": "1,1,1",
+              "Tags": "",
+              "Enabled": true,
+              "NetworkMode": 2,
+              "NetworkFlags": 0,
+              "NetworkOrphaned": 0,
+              "NetworkTransmit": true,
+              "OwnerTransfer": 1,
+              "Components": [
+                {
+                  "__type": "Sandbox.ModelRenderer",
+                  "__guid": "6a696af2-4012-47d6-a419-b63c72c191c6",
+                  "__enabled": true,
+                  "Flags": 0,
+                  "BodyGroups": 18446744073709551615,
+                  "CreateAttachments": false,
+                  "LightmapOffset": null,
+                  "LodOverride": null,
+                  "MaterialGroup": null,
+                  "MaterialOverride": null,
+                  "Materials": null,
+                  "Model": {
+                    "Id": "6f1f4090-e3d0-4129-9049-034b3df246af",
+                    "Path": "models/props/coffee_cup/coffee_cup_lid.vmdl"
+                  },
+                  "OnComponentDestroy": null,
+                  "OnComponentDisabled": null,
+                  "OnComponentEnabled": null,
+                  "OnComponentFixedUpdate": null,
+                  "OnComponentStart": null,
+                  "OnComponentUpdate": null,
+                  "RenderOptions": {
+                    "GameLayer": true,
+                    "OverlayLayer": false,
+                    "BloomLayer": false,
+                    "AfterUILayer": false
+                  },
+                  "RenderType": "On",
+                  "Tint": "1,1,1,1"
+                }
+              ],
+              "Children": []
+            },
+            {
+              "__guid": "6ab09afc-0ad5-4f9f-9881-e3c8aafe81d6",
+              "__version": 2,
+              "Flags": 0,
+              "Name": "Lid 6",
+              "Position": "0,0,1.5999999",
+              "Rotation": "0,0,0.95105654,0.309016973",
+              "Scale": "1,1,1",
+              "Tags": "",
+              "Enabled": true,
+              "NetworkMode": 2,
+              "NetworkFlags": 0,
+              "NetworkOrphaned": 0,
+              "NetworkTransmit": true,
+              "OwnerTransfer": 1,
+              "Components": [
+                {
+                  "__type": "Sandbox.ModelRenderer",
+                  "__guid": "151baee8-8723-45d5-b860-a41f29c679c8",
+                  "__enabled": true,
+                  "Flags": 0,
+                  "BodyGroups": 18446744073709551615,
+                  "CreateAttachments": false,
+                  "LightmapOffset": null,
+                  "LodOverride": null,
+                  "MaterialGroup": null,
+                  "MaterialOverride": null,
+                  "Materials": null,
+                  "Model": {
+                    "Id": "6f1f4090-e3d0-4129-9049-034b3df246af",
+                    "Path": "models/props/coffee_cup/coffee_cup_lid.vmdl"
+                  },
+                  "OnComponentDestroy": null,
+                  "OnComponentDisabled": null,
+                  "OnComponentEnabled": null,
+                  "OnComponentFixedUpdate": null,
+                  "OnComponentStart": null,
+                  "OnComponentUpdate": null,
+                  "RenderOptions": {
+                    "GameLayer": true,
+                    "OverlayLayer": false,
+                    "BloomLayer": false,
+                    "AfterUILayer": false
+                  },
+                  "RenderType": "On",
+                  "Tint": "1,1,1,1"
+                }
+              ],
+              "Children": []
+            },
+            {
+              "__guid": "d3e76d7e-dcb9-40f0-8e96-5f98099a2db5",
+              "__version": 2,
+              "Flags": 0,
+              "Name": "Lid 7",
+              "Position": "0,0,1.91999996",
+              "Rotation": "-0,0,0.58070296,-0.814115524",
+              "Scale": "1,1,1",
+              "Tags": "",
+              "Enabled": true,
+              "NetworkMode": 2,
+              "NetworkFlags": 0,
+              "NetworkOrphaned": 0,
+              "NetworkTransmit": true,
+              "OwnerTransfer": 1,
+              "Components": [
+                {
+                  "__type": "Sandbox.ModelRenderer",
+                  "__guid": "ea557eac-4629-415c-8526-dbc6ab3d2f96",
+                  "__enabled": true,
+                  "Flags": 0,
+                  "BodyGroups": 18446744073709551615,
+                  "CreateAttachments": false,
+                  "LightmapOffset": null,
+                  "LodOverride": null,
+                  "MaterialGroup": null,
+                  "MaterialOverride": null,
+                  "Materials": null,
+                  "Model": {
+                    "Id": "6f1f4090-e3d0-4129-9049-034b3df246af",
+                    "Path": "models/props/coffee_cup/coffee_cup_lid.vmdl"
+                  },
+                  "OnComponentDestroy": null,
+                  "OnComponentDisabled": null,
+                  "OnComponentEnabled": null,
+                  "OnComponentFixedUpdate": null,
+                  "OnComponentStart": null,
+                  "OnComponentUpdate": null,
+                  "RenderOptions": {
+                    "GameLayer": true,
+                    "OverlayLayer": false,
+                    "BloomLayer": false,
+                    "AfterUILayer": false
+                  },
+                  "RenderType": "On",
+                  "Tint": "1,1,1,1"
+                }
+              ],
+              "Children": []
+            },
+            {
+              "__guid": "9fe16457-7fa9-45c0-b4de-ed82f4f98dde",
+              "__version": 2,
+              "Flags": 0,
+              "Name": "Lid 8",
+              "Position": "0,0,2.24000001",
+              "Rotation": "0,0,0.866025448,0.49999997",
+              "Scale": "1,1,1",
+              "Tags": "",
+              "Enabled": true,
+              "NetworkMode": 2,
+              "NetworkFlags": 0,
+              "NetworkOrphaned": 0,
+              "NetworkTransmit": true,
+              "OwnerTransfer": 1,
+              "Components": [
+                {
+                  "__type": "Sandbox.ModelRenderer",
+                  "__guid": "4482e9f2-440d-4f12-ac2e-b1dcff077179",
+                  "__enabled": true,
+                  "Flags": 0,
+                  "BodyGroups": 18446744073709551615,
+                  "CreateAttachments": false,
+                  "LightmapOffset": null,
+                  "LodOverride": null,
+                  "MaterialGroup": null,
+                  "MaterialOverride": null,
+                  "Materials": null,
+                  "Model": {
+                    "Id": "6f1f4090-e3d0-4129-9049-034b3df246af",
+                    "Path": "models/props/coffee_cup/coffee_cup_lid.vmdl"
+                  },
+                  "OnComponentDestroy": null,
+                  "OnComponentDisabled": null,
+                  "OnComponentEnabled": null,
+                  "OnComponentFixedUpdate": null,
+                  "OnComponentStart": null,
+                  "OnComponentUpdate": null,
+                  "RenderOptions": {
+                    "GameLayer": true,
+                    "OverlayLayer": false,
+                    "BloomLayer": false,
+                    "AfterUILayer": false
+                  },
+                  "RenderType": "On",
+                  "Tint": "1,1,1,1"
+                }
+              ],
+              "Children": []
+            },
+            {
+              "__guid": "1ab12033-644f-4666-90a8-a4af351e6a65",
+              "__version": 2,
+              "Flags": 0,
+              "Name": "Lid 9",
+              "Position": "0,0,2.55999994",
+              "Rotation": "-0,0,0.406736583,-0.913545489",
+              "Scale": "1,1,1",
+              "Tags": "",
+              "Enabled": true,
+              "NetworkMode": 2,
+              "NetworkFlags": 0,
+              "NetworkOrphaned": 0,
+              "NetworkTransmit": true,
+              "OwnerTransfer": 1,
+              "Components": [
+                {
+                  "__type": "Sandbox.ModelRenderer",
+                  "__guid": "b29263d3-4dea-4151-8ff0-c6a14857d732",
+                  "__enabled": true,
+                  "Flags": 0,
+                  "BodyGroups": 18446744073709551615,
+                  "CreateAttachments": false,
+                  "LightmapOffset": null,
+                  "LodOverride": null,
+                  "MaterialGroup": null,
+                  "MaterialOverride": null,
+                  "Materials": null,
+                  "Model": {
+                    "Id": "6f1f4090-e3d0-4129-9049-034b3df246af",
+                    "Path": "models/props/coffee_cup/coffee_cup_lid.vmdl"
+                  },
+                  "OnComponentDestroy": null,
+                  "OnComponentDisabled": null,
+                  "OnComponentEnabled": null,
+                  "OnComponentFixedUpdate": null,
+                  "OnComponentStart": null,
+                  "OnComponentUpdate": null,
+                  "RenderOptions": {
+                    "GameLayer": true,
+                    "OverlayLayer": false,
+                    "BloomLayer": false,
+                    "AfterUILayer": false
+                  },
+                  "RenderType": "On",
+                  "Tint": "1,1,1,1"
+                }
+              ],
+              "Children": []
+            },
+            {
+              "__guid": "9c8ed32c-f008-4d5e-af02-25038abd2314",
+              "__version": 2,
+              "Flags": 0,
+              "Name": "Lid 10",
+              "Position": "0,0,2.87999988",
+              "Rotation": "0,0,0.0784590989,0.996917307",
+              "Scale": "1,1,1",
+              "Tags": "",
+              "Enabled": true,
+              "NetworkMode": 2,
+              "NetworkFlags": 0,
+              "NetworkOrphaned": 0,
+              "NetworkTransmit": true,
+              "OwnerTransfer": 1,
+              "Components": [
+                {
+                  "__type": "Sandbox.ModelRenderer",
+                  "__guid": "5aa600d4-5c37-4120-950b-aedcd772ee93",
+                  "__enabled": true,
+                  "Flags": 0,
+                  "BodyGroups": 18446744073709551615,
+                  "CreateAttachments": false,
+                  "LightmapOffset": null,
+                  "LodOverride": null,
+                  "MaterialGroup": null,
+                  "MaterialOverride": null,
+                  "Materials": null,
+                  "Model": {
+                    "Id": "6f1f4090-e3d0-4129-9049-034b3df246af",
+                    "Path": "models/props/coffee_cup/coffee_cup_lid.vmdl"
+                  },
+                  "OnComponentDestroy": null,
+                  "OnComponentDisabled": null,
+                  "OnComponentEnabled": null,
+                  "OnComponentFixedUpdate": null,
+                  "OnComponentStart": null,
+                  "OnComponentUpdate": null,
+                  "RenderOptions": {
+                    "GameLayer": true,
+                    "OverlayLayer": false,
+                    "BloomLayer": false,
+                    "AfterUILayer": false
+                  },
+                  "RenderType": "On",
+                  "Tint": "1,1,1,1"
                 }
               ],
               "Children": []
@@ -2332,10 +3410,89 @@
               "Flags": 0,
               "Amount": 20,
               "Capacity": 20,
-              "FillVisual": {
-                "_type": "gameobject",
-                "go": "042f55c1-b067-460f-a046-3dccce0a16a4"
-              },
+              "FillItems": [
+                {
+                  "_type": "gameobject",
+                  "go": "a35957a7-4171-4114-aefe-ea612247337f"
+                },
+                {
+                  "_type": "gameobject",
+                  "go": "f23b6fde-80f3-4d91-ab3d-5325d0884667"
+                },
+                {
+                  "_type": "gameobject",
+                  "go": "fb094c62-50f1-49ac-ad1f-3b85f338cf2c"
+                },
+                {
+                  "_type": "gameobject",
+                  "go": "6a488e17-68b0-40f2-b356-cf2a319ffae3"
+                },
+                {
+                  "_type": "gameobject",
+                  "go": "99ca8ef2-1b61-43ac-95c2-0df9b6978d47"
+                },
+                {
+                  "_type": "gameobject",
+                  "go": "522f9064-218c-497d-8d9e-9774f6fe0ce1"
+                },
+                {
+                  "_type": "gameobject",
+                  "go": "412b7c0c-ed27-4216-bdd7-da522b1ff5cb"
+                },
+                {
+                  "_type": "gameobject",
+                  "go": "4c424f15-e213-4efd-a1ff-b53a17d4976c"
+                },
+                {
+                  "_type": "gameobject",
+                  "go": "57a74f01-8ee7-4b09-8dc4-d45cf57b0efa"
+                },
+                {
+                  "_type": "gameobject",
+                  "go": "d19dd815-592d-48f9-abca-23f7fb764ea3"
+                },
+                {
+                  "_type": "gameobject",
+                  "go": "50bec271-0a6c-4bdc-be24-4330727d3148"
+                },
+                {
+                  "_type": "gameobject",
+                  "go": "f40b44a0-c766-4694-bf34-49958a710c28"
+                },
+                {
+                  "_type": "gameobject",
+                  "go": "664d9f76-b45a-4d50-9ecb-04cb4ccddc0f"
+                },
+                {
+                  "_type": "gameobject",
+                  "go": "d5492b83-453d-4b37-ba7e-3af16893daa6"
+                },
+                {
+                  "_type": "gameobject",
+                  "go": "3ec5a83e-15bc-4fa6-818c-a85254b872c0"
+                },
+                {
+                  "_type": "gameobject",
+                  "go": "4f9dfbcb-36f8-4318-91b2-47ea04fbc1ca"
+                },
+                {
+                  "_type": "gameobject",
+                  "go": "0a8735a8-f2ea-49f7-98b4-ba67c466bd5b"
+                },
+                {
+                  "_type": "gameobject",
+                  "go": "5579fd35-2ea7-40c8-85a9-8d64a78c33c4"
+                },
+                {
+                  "_type": "gameobject",
+                  "go": "88ae3276-11f2-47f3-98c4-1660a7287568"
+                },
+                {
+                  "_type": "gameobject",
+                  "go": "d8359567-b302-484a-97c0-f5fe3eacbeb2"
+                }
+              ],
+              "FillVisual": null,
               "OnComponentDestroy": null,
               "OnComponentDisabled": null,
               "OnComponentEnabled": null,
@@ -2349,7 +3506,7 @@
               "__guid": "809f2cfa-d835-4c66-b89c-a1c45219116e",
               "__enabled": true,
               "Flags": 0,
-              "Center": "0,0,2.5",
+              "Center": "0,0,1.29999995",
               "ColliderFlags": 0,
               "Elasticity": null,
               "Friction": null,
@@ -2365,7 +3522,7 @@
               "OnTriggerEnter": null,
               "OnTriggerExit": null,
               "RollingResistance": null,
-              "Scale": "5,5,5",
+              "Scale": "5.19999981,6.9000001,2.5999999",
               "Static": true,
               "Surface": null,
               "SurfaceVelocity": "0,0,0"
@@ -2381,7 +3538,7 @@
               "Rotation": "0,0,0,1",
               "Scale": "0.100000001,0.100000001,0.0120000001",
               "Tags": "",
-              "Enabled": true,
+              "Enabled": false,
               "NetworkMode": 2,
               "NetworkFlags": 0,
               "NetworkOrphaned": 0,
@@ -2434,7 +3591,7 @@
               "Rotation": "0,0,0,1",
               "Scale": "0.0920000002,0.0920000002,0.0879999995",
               "Tags": "",
-              "Enabled": true,
+              "Enabled": false,
               "NetworkMode": 2,
               "NetworkFlags": 0,
               "NetworkOrphaned": 0,
@@ -2474,6 +3631,1056 @@
                   },
                   "RenderType": "On",
                   "Tint": "0.97,0.97,0.97,1"
+                }
+              ],
+              "Children": []
+            },
+            {
+              "__guid": "9f3c8e35-4c13-4fdd-af7a-feeea84dfde8",
+              "__version": 2,
+              "Flags": 0,
+              "Name": "Tray",
+              "Position": "0,0,0",
+              "Rotation": "0,0,0,1",
+              "Scale": "0.319999993,0.319999993,0.319999993",
+              "Tags": "",
+              "Enabled": true,
+              "NetworkMode": 2,
+              "NetworkFlags": 0,
+              "NetworkOrphaned": 0,
+              "NetworkTransmit": true,
+              "OwnerTransfer": 1,
+              "Components": [
+                {
+                  "__type": "Sandbox.ModelRenderer",
+                  "__guid": "b065945f-ad64-44a9-bdfe-2106036909cf",
+                  "__enabled": true,
+                  "Flags": 0,
+                  "BodyGroups": 18446744073709551615,
+                  "CreateAttachments": false,
+                  "LightmapOffset": null,
+                  "LodOverride": null,
+                  "MaterialGroup": null,
+                  "MaterialOverride": null,
+                  "Materials": null,
+                  "Model": {
+                    "Id": "9f22e845-0c7a-4424-afa2-0a176b4f1eb3",
+                    "Path": "models/props/trim_sheets/storage/plastic_tray_01.vmdl"
+                  },
+                  "OnComponentDestroy": null,
+                  "OnComponentDisabled": null,
+                  "OnComponentEnabled": null,
+                  "OnComponentFixedUpdate": null,
+                  "OnComponentStart": null,
+                  "OnComponentUpdate": null,
+                  "RenderOptions": {
+                    "GameLayer": true,
+                    "OverlayLayer": false,
+                    "BloomLayer": false,
+                    "AfterUILayer": false
+                  },
+                  "RenderType": "On",
+                  "Tint": "1,1,1,1"
+                }
+              ],
+              "Children": []
+            },
+            {
+              "__guid": "a35957a7-4171-4114-aefe-ea612247337f",
+              "__version": 2,
+              "Flags": 0,
+              "Name": "Sugar Cube 1",
+              "Position": "-1.12535977,-1.72465098,0.875",
+              "Rotation": "0,0,-0.0567037202,0.998391032",
+              "Scale": "0.0209999997,0.0209999997,0.0209999997",
+              "Tags": "",
+              "Enabled": true,
+              "NetworkMode": 2,
+              "NetworkFlags": 0,
+              "NetworkOrphaned": 0,
+              "NetworkTransmit": true,
+              "OwnerTransfer": 1,
+              "Components": [
+                {
+                  "__type": "Sandbox.ModelRenderer",
+                  "__guid": "31931355-c9af-45e6-8058-868318ee5b98",
+                  "__enabled": true,
+                  "Flags": 0,
+                  "BodyGroups": 18446744073709551615,
+                  "CreateAttachments": false,
+                  "LightmapOffset": null,
+                  "LodOverride": null,
+                  "MaterialGroup": null,
+                  "MaterialOverride": null,
+                  "Materials": null,
+                  "Model": {
+                    "Id": "8a84e5a0-01f8-0000-f0db-b088f8010000",
+                    "Path": "models/dev/box.vmdl"
+                  },
+                  "OnComponentDestroy": null,
+                  "OnComponentDisabled": null,
+                  "OnComponentEnabled": null,
+                  "OnComponentFixedUpdate": null,
+                  "OnComponentStart": null,
+                  "OnComponentUpdate": null,
+                  "RenderOptions": {
+                    "GameLayer": true,
+                    "OverlayLayer": false,
+                    "BloomLayer": false,
+                    "AfterUILayer": false
+                  },
+                  "RenderType": "On",
+                  "Tint": "0.97,0.97,0.95,1"
+                }
+              ],
+              "Children": []
+            },
+            {
+              "__guid": "f23b6fde-80f3-4d91-ab3d-5325d0884667",
+              "__version": 2,
+              "Flags": 0,
+              "Name": "Sugar Cube 2",
+              "Position": "-1.15763438,-0.591182172,0.875",
+              "Rotation": "0,0,-0.0821880773,0.99661684",
+              "Scale": "0.0209999997,0.0209999997,0.0209999997",
+              "Tags": "",
+              "Enabled": true,
+              "NetworkMode": 2,
+              "NetworkFlags": 0,
+              "NetworkOrphaned": 0,
+              "NetworkTransmit": true,
+              "OwnerTransfer": 1,
+              "Components": [
+                {
+                  "__type": "Sandbox.ModelRenderer",
+                  "__guid": "ba1bb063-d484-4d05-bdcf-438de53cc88a",
+                  "__enabled": true,
+                  "Flags": 0,
+                  "BodyGroups": 18446744073709551615,
+                  "CreateAttachments": false,
+                  "LightmapOffset": null,
+                  "LodOverride": null,
+                  "MaterialGroup": null,
+                  "MaterialOverride": null,
+                  "Materials": null,
+                  "Model": {
+                    "Id": "8a84e5a0-01f8-0000-f0db-b088f8010000",
+                    "Path": "models/dev/box.vmdl"
+                  },
+                  "OnComponentDestroy": null,
+                  "OnComponentDisabled": null,
+                  "OnComponentEnabled": null,
+                  "OnComponentFixedUpdate": null,
+                  "OnComponentStart": null,
+                  "OnComponentUpdate": null,
+                  "RenderOptions": {
+                    "GameLayer": true,
+                    "OverlayLayer": false,
+                    "BloomLayer": false,
+                    "AfterUILayer": false
+                  },
+                  "RenderType": "On",
+                  "Tint": "0.97,0.97,0.95,1"
+                }
+              ],
+              "Children": []
+            },
+            {
+              "__guid": "fb094c62-50f1-49ac-ad1f-3b85f338cf2c",
+              "__version": 2,
+              "Flags": 0,
+              "Name": "Sugar Cube 3",
+              "Position": "-1.10071516,0.520485103,0.875",
+              "Rotation": "0,0,-0.0034371689,0.999994099",
+              "Scale": "0.0209999997,0.0209999997,0.0209999997",
+              "Tags": "",
+              "Enabled": true,
+              "NetworkMode": 2,
+              "NetworkFlags": 0,
+              "NetworkOrphaned": 0,
+              "NetworkTransmit": true,
+              "OwnerTransfer": 1,
+              "Components": [
+                {
+                  "__type": "Sandbox.ModelRenderer",
+                  "__guid": "0b20eb6a-3f72-4011-b012-a93c7bb64317",
+                  "__enabled": true,
+                  "Flags": 0,
+                  "BodyGroups": 18446744073709551615,
+                  "CreateAttachments": false,
+                  "LightmapOffset": null,
+                  "LodOverride": null,
+                  "MaterialGroup": null,
+                  "MaterialOverride": null,
+                  "Materials": null,
+                  "Model": {
+                    "Id": "8a84e5a0-01f8-0000-f0db-b088f8010000",
+                    "Path": "models/dev/box.vmdl"
+                  },
+                  "OnComponentDestroy": null,
+                  "OnComponentDisabled": null,
+                  "OnComponentEnabled": null,
+                  "OnComponentFixedUpdate": null,
+                  "OnComponentStart": null,
+                  "OnComponentUpdate": null,
+                  "RenderOptions": {
+                    "GameLayer": true,
+                    "OverlayLayer": false,
+                    "BloomLayer": false,
+                    "AfterUILayer": false
+                  },
+                  "RenderType": "On",
+                  "Tint": "0.97,0.97,0.95,1"
+                }
+              ],
+              "Children": []
+            },
+            {
+              "__guid": "6a488e17-68b0-40f2-b356-cf2a319ffae3",
+              "__version": 2,
+              "Flags": 0,
+              "Name": "Sugar Cube 4",
+              "Position": "-1.12876475,1.76506424,0.875",
+              "Rotation": "0,0,-0.0353922583,0.999373496",
+              "Scale": "0.0209999997,0.0209999997,0.0209999997",
+              "Tags": "",
+              "Enabled": true,
+              "NetworkMode": 2,
+              "NetworkFlags": 0,
+              "NetworkOrphaned": 0,
+              "NetworkTransmit": true,
+              "OwnerTransfer": 1,
+              "Components": [
+                {
+                  "__type": "Sandbox.ModelRenderer",
+                  "__guid": "57a16c56-629b-4bf9-923d-bfac37ec0c67",
+                  "__enabled": true,
+                  "Flags": 0,
+                  "BodyGroups": 18446744073709551615,
+                  "CreateAttachments": false,
+                  "LightmapOffset": null,
+                  "LodOverride": null,
+                  "MaterialGroup": null,
+                  "MaterialOverride": null,
+                  "Materials": null,
+                  "Model": {
+                    "Id": "8a84e5a0-01f8-0000-f0db-b088f8010000",
+                    "Path": "models/dev/box.vmdl"
+                  },
+                  "OnComponentDestroy": null,
+                  "OnComponentDisabled": null,
+                  "OnComponentEnabled": null,
+                  "OnComponentFixedUpdate": null,
+                  "OnComponentStart": null,
+                  "OnComponentUpdate": null,
+                  "RenderOptions": {
+                    "GameLayer": true,
+                    "OverlayLayer": false,
+                    "BloomLayer": false,
+                    "AfterUILayer": false
+                  },
+                  "RenderType": "On",
+                  "Tint": "0.97,0.97,0.95,1"
+                }
+              ],
+              "Children": []
+            },
+            {
+              "__guid": "99ca8ef2-1b61-43ac-95c2-0df9b6978d47",
+              "__version": 2,
+              "Flags": 0,
+              "Name": "Sugar Cube 5",
+              "Position": "-0.0465552434,-1.77281535,0.875",
+              "Rotation": "0,0,-0.0720287785,0.997402549",
+              "Scale": "0.0209999997,0.0209999997,0.0209999997",
+              "Tags": "",
+              "Enabled": true,
+              "NetworkMode": 2,
+              "NetworkFlags": 0,
+              "NetworkOrphaned": 0,
+              "NetworkTransmit": true,
+              "OwnerTransfer": 1,
+              "Components": [
+                {
+                  "__type": "Sandbox.ModelRenderer",
+                  "__guid": "9ec9f5a2-7cef-4696-aaeb-7923a1c565aa",
+                  "__enabled": true,
+                  "Flags": 0,
+                  "BodyGroups": 18446744073709551615,
+                  "CreateAttachments": false,
+                  "LightmapOffset": null,
+                  "LodOverride": null,
+                  "MaterialGroup": null,
+                  "MaterialOverride": null,
+                  "Materials": null,
+                  "Model": {
+                    "Id": "8a84e5a0-01f8-0000-f0db-b088f8010000",
+                    "Path": "models/dev/box.vmdl"
+                  },
+                  "OnComponentDestroy": null,
+                  "OnComponentDisabled": null,
+                  "OnComponentEnabled": null,
+                  "OnComponentFixedUpdate": null,
+                  "OnComponentStart": null,
+                  "OnComponentUpdate": null,
+                  "RenderOptions": {
+                    "GameLayer": true,
+                    "OverlayLayer": false,
+                    "BloomLayer": false,
+                    "AfterUILayer": false
+                  },
+                  "RenderType": "On",
+                  "Tint": "0.97,0.97,0.95,1"
+                }
+              ],
+              "Children": []
+            },
+            {
+              "__guid": "522f9064-218c-497d-8d9e-9774f6fe0ce1",
+              "__version": 2,
+              "Flags": 0,
+              "Name": "Sugar Cube 6",
+              "Position": "-0.0520404354,-0.538039267,0.875",
+              "Rotation": "0,0,-0.0607878864,0.998150706",
+              "Scale": "0.0209999997,0.0209999997,0.0209999997",
+              "Tags": "",
+              "Enabled": true,
+              "NetworkMode": 2,
+              "NetworkFlags": 0,
+              "NetworkOrphaned": 0,
+              "NetworkTransmit": true,
+              "OwnerTransfer": 1,
+              "Components": [
+                {
+                  "__type": "Sandbox.ModelRenderer",
+                  "__guid": "3c0e1c90-d05a-4ae1-826c-82a0094076a0",
+                  "__enabled": true,
+                  "Flags": 0,
+                  "BodyGroups": 18446744073709551615,
+                  "CreateAttachments": false,
+                  "LightmapOffset": null,
+                  "LodOverride": null,
+                  "MaterialGroup": null,
+                  "MaterialOverride": null,
+                  "Materials": null,
+                  "Model": {
+                    "Id": "8a84e5a0-01f8-0000-f0db-b088f8010000",
+                    "Path": "models/dev/box.vmdl"
+                  },
+                  "OnComponentDestroy": null,
+                  "OnComponentDisabled": null,
+                  "OnComponentEnabled": null,
+                  "OnComponentFixedUpdate": null,
+                  "OnComponentStart": null,
+                  "OnComponentUpdate": null,
+                  "RenderOptions": {
+                    "GameLayer": true,
+                    "OverlayLayer": false,
+                    "BloomLayer": false,
+                    "AfterUILayer": false
+                  },
+                  "RenderType": "On",
+                  "Tint": "0.97,0.97,0.95,1"
+                }
+              ],
+              "Children": []
+            },
+            {
+              "__guid": "412b7c0c-ed27-4216-bdd7-da522b1ff5cb",
+              "__version": 2,
+              "Flags": 0,
+              "Name": "Sugar Cube 7",
+              "Position": "0.00502862409,0.629349172,0.875",
+              "Rotation": "0,0,0.066099897,0.997812986",
+              "Scale": "0.0209999997,0.0209999997,0.0209999997",
+              "Tags": "",
+              "Enabled": true,
+              "NetworkMode": 2,
+              "NetworkFlags": 0,
+              "NetworkOrphaned": 0,
+              "NetworkTransmit": true,
+              "OwnerTransfer": 1,
+              "Components": [
+                {
+                  "__type": "Sandbox.ModelRenderer",
+                  "__guid": "b559e4fd-dc89-495e-accd-a6ddf78850fb",
+                  "__enabled": true,
+                  "Flags": 0,
+                  "BodyGroups": 18446744073709551615,
+                  "CreateAttachments": false,
+                  "LightmapOffset": null,
+                  "LodOverride": null,
+                  "MaterialGroup": null,
+                  "MaterialOverride": null,
+                  "Materials": null,
+                  "Model": {
+                    "Id": "8a84e5a0-01f8-0000-f0db-b088f8010000",
+                    "Path": "models/dev/box.vmdl"
+                  },
+                  "OnComponentDestroy": null,
+                  "OnComponentDisabled": null,
+                  "OnComponentEnabled": null,
+                  "OnComponentFixedUpdate": null,
+                  "OnComponentStart": null,
+                  "OnComponentUpdate": null,
+                  "RenderOptions": {
+                    "GameLayer": true,
+                    "OverlayLayer": false,
+                    "BloomLayer": false,
+                    "AfterUILayer": false
+                  },
+                  "RenderType": "On",
+                  "Tint": "0.97,0.97,0.95,1"
+                }
+              ],
+              "Children": []
+            },
+            {
+              "__guid": "4c424f15-e213-4efd-a1ff-b53a17d4976c",
+              "__version": 2,
+              "Flags": 0,
+              "Name": "Sugar Cube 8",
+              "Position": "0.0192887224,1.68737817,0.875",
+              "Rotation": "0,0,-0.0757445768,0.997127235",
+              "Scale": "0.0209999997,0.0209999997,0.0209999997",
+              "Tags": "",
+              "Enabled": true,
+              "NetworkMode": 2,
+              "NetworkFlags": 0,
+              "NetworkOrphaned": 0,
+              "NetworkTransmit": true,
+              "OwnerTransfer": 1,
+              "Components": [
+                {
+                  "__type": "Sandbox.ModelRenderer",
+                  "__guid": "e5900891-c28d-4be1-a573-316dfb12e556",
+                  "__enabled": true,
+                  "Flags": 0,
+                  "BodyGroups": 18446744073709551615,
+                  "CreateAttachments": false,
+                  "LightmapOffset": null,
+                  "LodOverride": null,
+                  "MaterialGroup": null,
+                  "MaterialOverride": null,
+                  "Materials": null,
+                  "Model": {
+                    "Id": "8a84e5a0-01f8-0000-f0db-b088f8010000",
+                    "Path": "models/dev/box.vmdl"
+                  },
+                  "OnComponentDestroy": null,
+                  "OnComponentDisabled": null,
+                  "OnComponentEnabled": null,
+                  "OnComponentFixedUpdate": null,
+                  "OnComponentStart": null,
+                  "OnComponentUpdate": null,
+                  "RenderOptions": {
+                    "GameLayer": true,
+                    "OverlayLayer": false,
+                    "BloomLayer": false,
+                    "AfterUILayer": false
+                  },
+                  "RenderType": "On",
+                  "Tint": "0.97,0.97,0.95,1"
+                }
+              ],
+              "Children": []
+            },
+            {
+              "__guid": "57a74f01-8ee7-4b09-8dc4-d45cf57b0efa",
+              "__version": 2,
+              "Flags": 0,
+              "Name": "Sugar Cube 9",
+              "Position": "1.16672993,-1.67739058,0.875",
+              "Rotation": "0,0,0.0381627753,0.999271512",
+              "Scale": "0.0209999997,0.0209999997,0.0209999997",
+              "Tags": "",
+              "Enabled": true,
+              "NetworkMode": 2,
+              "NetworkFlags": 0,
+              "NetworkOrphaned": 0,
+              "NetworkTransmit": true,
+              "OwnerTransfer": 1,
+              "Components": [
+                {
+                  "__type": "Sandbox.ModelRenderer",
+                  "__guid": "b70b1fe5-805a-4f27-93c7-2aa64edf6750",
+                  "__enabled": true,
+                  "Flags": 0,
+                  "BodyGroups": 18446744073709551615,
+                  "CreateAttachments": false,
+                  "LightmapOffset": null,
+                  "LodOverride": null,
+                  "MaterialGroup": null,
+                  "MaterialOverride": null,
+                  "Materials": null,
+                  "Model": {
+                    "Id": "8a84e5a0-01f8-0000-f0db-b088f8010000",
+                    "Path": "models/dev/box.vmdl"
+                  },
+                  "OnComponentDestroy": null,
+                  "OnComponentDisabled": null,
+                  "OnComponentEnabled": null,
+                  "OnComponentFixedUpdate": null,
+                  "OnComponentStart": null,
+                  "OnComponentUpdate": null,
+                  "RenderOptions": {
+                    "GameLayer": true,
+                    "OverlayLayer": false,
+                    "BloomLayer": false,
+                    "AfterUILayer": false
+                  },
+                  "RenderType": "On",
+                  "Tint": "0.97,0.97,0.95,1"
+                }
+              ],
+              "Children": []
+            },
+            {
+              "__guid": "d19dd815-592d-48f9-abca-23f7fb764ea3",
+              "__version": 2,
+              "Flags": 0,
+              "Name": "Sugar Cube 10",
+              "Position": "1.16302443,-0.537818253,0.875",
+              "Rotation": "0,0,-0.0616581924,0.998097301",
+              "Scale": "0.0209999997,0.0209999997,0.0209999997",
+              "Tags": "",
+              "Enabled": true,
+              "NetworkMode": 2,
+              "NetworkFlags": 0,
+              "NetworkOrphaned": 0,
+              "NetworkTransmit": true,
+              "OwnerTransfer": 1,
+              "Components": [
+                {
+                  "__type": "Sandbox.ModelRenderer",
+                  "__guid": "aaba52b5-33c8-4dd4-bc00-8876c6b7978f",
+                  "__enabled": true,
+                  "Flags": 0,
+                  "BodyGroups": 18446744073709551615,
+                  "CreateAttachments": false,
+                  "LightmapOffset": null,
+                  "LodOverride": null,
+                  "MaterialGroup": null,
+                  "MaterialOverride": null,
+                  "Materials": null,
+                  "Model": {
+                    "Id": "8a84e5a0-01f8-0000-f0db-b088f8010000",
+                    "Path": "models/dev/box.vmdl"
+                  },
+                  "OnComponentDestroy": null,
+                  "OnComponentDisabled": null,
+                  "OnComponentEnabled": null,
+                  "OnComponentFixedUpdate": null,
+                  "OnComponentStart": null,
+                  "OnComponentUpdate": null,
+                  "RenderOptions": {
+                    "GameLayer": true,
+                    "OverlayLayer": false,
+                    "BloomLayer": false,
+                    "AfterUILayer": false
+                  },
+                  "RenderType": "On",
+                  "Tint": "0.97,0.97,0.95,1"
+                }
+              ],
+              "Children": []
+            },
+            {
+              "__guid": "50bec271-0a6c-4bdc-be24-4330727d3148",
+              "__version": 2,
+              "Flags": 0,
+              "Name": "Sugar Cube 11",
+              "Position": "1.12179947,0.622335613,0.875",
+              "Rotation": "0,0,0.0361436531,0.999346614",
+              "Scale": "0.0209999997,0.0209999997,0.0209999997",
+              "Tags": "",
+              "Enabled": true,
+              "NetworkMode": 2,
+              "NetworkFlags": 0,
+              "NetworkOrphaned": 0,
+              "NetworkTransmit": true,
+              "OwnerTransfer": 1,
+              "Components": [
+                {
+                  "__type": "Sandbox.ModelRenderer",
+                  "__guid": "9b5ead25-7c37-4d23-aff5-684cbdad09ee",
+                  "__enabled": true,
+                  "Flags": 0,
+                  "BodyGroups": 18446744073709551615,
+                  "CreateAttachments": false,
+                  "LightmapOffset": null,
+                  "LodOverride": null,
+                  "MaterialGroup": null,
+                  "MaterialOverride": null,
+                  "Materials": null,
+                  "Model": {
+                    "Id": "8a84e5a0-01f8-0000-f0db-b088f8010000",
+                    "Path": "models/dev/box.vmdl"
+                  },
+                  "OnComponentDestroy": null,
+                  "OnComponentDisabled": null,
+                  "OnComponentEnabled": null,
+                  "OnComponentFixedUpdate": null,
+                  "OnComponentStart": null,
+                  "OnComponentUpdate": null,
+                  "RenderOptions": {
+                    "GameLayer": true,
+                    "OverlayLayer": false,
+                    "BloomLayer": false,
+                    "AfterUILayer": false
+                  },
+                  "RenderType": "On",
+                  "Tint": "0.97,0.97,0.95,1"
+                }
+              ],
+              "Children": []
+            },
+            {
+              "__guid": "f40b44a0-c766-4694-bf34-49958a710c28",
+              "__version": 2,
+              "Flags": 0,
+              "Name": "Sugar Cube 12",
+              "Position": "1.20468676,1.74408245,0.875",
+              "Rotation": "0,0,0.05544018,0.998462021",
+              "Scale": "0.0209999997,0.0209999997,0.0209999997",
+              "Tags": "",
+              "Enabled": true,
+              "NetworkMode": 2,
+              "NetworkFlags": 0,
+              "NetworkOrphaned": 0,
+              "NetworkTransmit": true,
+              "OwnerTransfer": 1,
+              "Components": [
+                {
+                  "__type": "Sandbox.ModelRenderer",
+                  "__guid": "d9421795-e9f0-4964-b726-bf8b9eb63016",
+                  "__enabled": true,
+                  "Flags": 0,
+                  "BodyGroups": 18446744073709551615,
+                  "CreateAttachments": false,
+                  "LightmapOffset": null,
+                  "LodOverride": null,
+                  "MaterialGroup": null,
+                  "MaterialOverride": null,
+                  "Materials": null,
+                  "Model": {
+                    "Id": "8a84e5a0-01f8-0000-f0db-b088f8010000",
+                    "Path": "models/dev/box.vmdl"
+                  },
+                  "OnComponentDestroy": null,
+                  "OnComponentDisabled": null,
+                  "OnComponentEnabled": null,
+                  "OnComponentFixedUpdate": null,
+                  "OnComponentStart": null,
+                  "OnComponentUpdate": null,
+                  "RenderOptions": {
+                    "GameLayer": true,
+                    "OverlayLayer": false,
+                    "BloomLayer": false,
+                    "AfterUILayer": false
+                  },
+                  "RenderType": "On",
+                  "Tint": "0.97,0.97,0.95,1"
+                }
+              ],
+              "Children": []
+            },
+            {
+              "__guid": "664d9f76-b45a-4d50-9ecb-04cb4ccddc0f",
+              "__version": 2,
+              "Flags": 0,
+              "Name": "Sugar Cube 13",
+              "Position": "-0.553941786,-1.77055287,1.92499995",
+              "Rotation": "0,0,0.0290172156,0.999578893",
+              "Scale": "0.0209999997,0.0209999997,0.0209999997",
+              "Tags": "",
+              "Enabled": true,
+              "NetworkMode": 2,
+              "NetworkFlags": 0,
+              "NetworkOrphaned": 0,
+              "NetworkTransmit": true,
+              "OwnerTransfer": 1,
+              "Components": [
+                {
+                  "__type": "Sandbox.ModelRenderer",
+                  "__guid": "3e9f85ab-8064-44a7-9a6c-29a3d3276f1b",
+                  "__enabled": true,
+                  "Flags": 0,
+                  "BodyGroups": 18446744073709551615,
+                  "CreateAttachments": false,
+                  "LightmapOffset": null,
+                  "LodOverride": null,
+                  "MaterialGroup": null,
+                  "MaterialOverride": null,
+                  "Materials": null,
+                  "Model": {
+                    "Id": "8a84e5a0-01f8-0000-f0db-b088f8010000",
+                    "Path": "models/dev/box.vmdl"
+                  },
+                  "OnComponentDestroy": null,
+                  "OnComponentDisabled": null,
+                  "OnComponentEnabled": null,
+                  "OnComponentFixedUpdate": null,
+                  "OnComponentStart": null,
+                  "OnComponentUpdate": null,
+                  "RenderOptions": {
+                    "GameLayer": true,
+                    "OverlayLayer": false,
+                    "BloomLayer": false,
+                    "AfterUILayer": false
+                  },
+                  "RenderType": "On",
+                  "Tint": "0.97,0.97,0.95,1"
+                }
+              ],
+              "Children": []
+            },
+            {
+              "__guid": "d5492b83-453d-4b37-ba7e-3af16893daa6",
+              "__version": 2,
+              "Flags": 0,
+              "Name": "Sugar Cube 14",
+              "Position": "-0.596955836,-0.550644457,1.92499995",
+              "Rotation": "0,0,-0.0841042921,0.996456981",
+              "Scale": "0.0209999997,0.0209999997,0.0209999997",
+              "Tags": "",
+              "Enabled": true,
+              "NetworkMode": 2,
+              "NetworkFlags": 0,
+              "NetworkOrphaned": 0,
+              "NetworkTransmit": true,
+              "OwnerTransfer": 1,
+              "Components": [
+                {
+                  "__type": "Sandbox.ModelRenderer",
+                  "__guid": "87e65ddb-1f9a-4ba1-9059-63ce3d8462e9",
+                  "__enabled": true,
+                  "Flags": 0,
+                  "BodyGroups": 18446744073709551615,
+                  "CreateAttachments": false,
+                  "LightmapOffset": null,
+                  "LodOverride": null,
+                  "MaterialGroup": null,
+                  "MaterialOverride": null,
+                  "Materials": null,
+                  "Model": {
+                    "Id": "8a84e5a0-01f8-0000-f0db-b088f8010000",
+                    "Path": "models/dev/box.vmdl"
+                  },
+                  "OnComponentDestroy": null,
+                  "OnComponentDisabled": null,
+                  "OnComponentEnabled": null,
+                  "OnComponentFixedUpdate": null,
+                  "OnComponentStart": null,
+                  "OnComponentUpdate": null,
+                  "RenderOptions": {
+                    "GameLayer": true,
+                    "OverlayLayer": false,
+                    "BloomLayer": false,
+                    "AfterUILayer": false
+                  },
+                  "RenderType": "On",
+                  "Tint": "0.97,0.97,0.95,1"
+                }
+              ],
+              "Children": []
+            },
+            {
+              "__guid": "3ec5a83e-15bc-4fa6-818c-a85254b872c0",
+              "__version": 2,
+              "Flags": 0,
+              "Name": "Sugar Cube 15",
+              "Position": "-0.580660522,0.532492757,1.92499995",
+              "Rotation": "0,0,-0.0726127028,0.997360229",
+              "Scale": "0.0209999997,0.0209999997,0.0209999997",
+              "Tags": "",
+              "Enabled": true,
+              "NetworkMode": 2,
+              "NetworkFlags": 0,
+              "NetworkOrphaned": 0,
+              "NetworkTransmit": true,
+              "OwnerTransfer": 1,
+              "Components": [
+                {
+                  "__type": "Sandbox.ModelRenderer",
+                  "__guid": "d8d68690-88e5-4ace-9a1f-038c9f708e46",
+                  "__enabled": true,
+                  "Flags": 0,
+                  "BodyGroups": 18446744073709551615,
+                  "CreateAttachments": false,
+                  "LightmapOffset": null,
+                  "LodOverride": null,
+                  "MaterialGroup": null,
+                  "MaterialOverride": null,
+                  "Materials": null,
+                  "Model": {
+                    "Id": "8a84e5a0-01f8-0000-f0db-b088f8010000",
+                    "Path": "models/dev/box.vmdl"
+                  },
+                  "OnComponentDestroy": null,
+                  "OnComponentDisabled": null,
+                  "OnComponentEnabled": null,
+                  "OnComponentFixedUpdate": null,
+                  "OnComponentStart": null,
+                  "OnComponentUpdate": null,
+                  "RenderOptions": {
+                    "GameLayer": true,
+                    "OverlayLayer": false,
+                    "BloomLayer": false,
+                    "AfterUILayer": false
+                  },
+                  "RenderType": "On",
+                  "Tint": "0.97,0.97,0.95,1"
+                }
+              ],
+              "Children": []
+            },
+            {
+              "__guid": "4f9dfbcb-36f8-4318-91b2-47ea04fbc1ca",
+              "__version": 2,
+              "Flags": 0,
+              "Name": "Sugar Cube 16",
+              "Position": "-0.61927855,1.77093315,1.92499995",
+              "Rotation": "0,0,-0.0382520594,0.999268115",
+              "Scale": "0.0209999997,0.0209999997,0.0209999997",
+              "Tags": "",
+              "Enabled": true,
+              "NetworkMode": 2,
+              "NetworkFlags": 0,
+              "NetworkOrphaned": 0,
+              "NetworkTransmit": true,
+              "OwnerTransfer": 1,
+              "Components": [
+                {
+                  "__type": "Sandbox.ModelRenderer",
+                  "__guid": "b31c5812-1c74-4502-a206-921fcbe877fb",
+                  "__enabled": true,
+                  "Flags": 0,
+                  "BodyGroups": 18446744073709551615,
+                  "CreateAttachments": false,
+                  "LightmapOffset": null,
+                  "LodOverride": null,
+                  "MaterialGroup": null,
+                  "MaterialOverride": null,
+                  "Materials": null,
+                  "Model": {
+                    "Id": "8a84e5a0-01f8-0000-f0db-b088f8010000",
+                    "Path": "models/dev/box.vmdl"
+                  },
+                  "OnComponentDestroy": null,
+                  "OnComponentDisabled": null,
+                  "OnComponentEnabled": null,
+                  "OnComponentFixedUpdate": null,
+                  "OnComponentStart": null,
+                  "OnComponentUpdate": null,
+                  "RenderOptions": {
+                    "GameLayer": true,
+                    "OverlayLayer": false,
+                    "BloomLayer": false,
+                    "AfterUILayer": false
+                  },
+                  "RenderType": "On",
+                  "Tint": "0.97,0.97,0.95,1"
+                }
+              ],
+              "Children": []
+            },
+            {
+              "__guid": "0a8735a8-f2ea-49f7-98b4-ba67c466bd5b",
+              "__version": 2,
+              "Flags": 0,
+              "Name": "Sugar Cube 17",
+              "Position": "0.520422101,-1.69462502,1.92499995",
+              "Rotation": "0,0,0.0127708912,0.999918461",
+              "Scale": "0.0209999997,0.0209999997,0.0209999997",
+              "Tags": "",
+              "Enabled": true,
+              "NetworkMode": 2,
+              "NetworkFlags": 0,
+              "NetworkOrphaned": 0,
+              "NetworkTransmit": true,
+              "OwnerTransfer": 1,
+              "Components": [
+                {
+                  "__type": "Sandbox.ModelRenderer",
+                  "__guid": "56afad89-1f87-4bc5-addf-513191cab7f0",
+                  "__enabled": true,
+                  "Flags": 0,
+                  "BodyGroups": 18446744073709551615,
+                  "CreateAttachments": false,
+                  "LightmapOffset": null,
+                  "LodOverride": null,
+                  "MaterialGroup": null,
+                  "MaterialOverride": null,
+                  "Materials": null,
+                  "Model": {
+                    "Id": "8a84e5a0-01f8-0000-f0db-b088f8010000",
+                    "Path": "models/dev/box.vmdl"
+                  },
+                  "OnComponentDestroy": null,
+                  "OnComponentDisabled": null,
+                  "OnComponentEnabled": null,
+                  "OnComponentFixedUpdate": null,
+                  "OnComponentStart": null,
+                  "OnComponentUpdate": null,
+                  "RenderOptions": {
+                    "GameLayer": true,
+                    "OverlayLayer": false,
+                    "BloomLayer": false,
+                    "AfterUILayer": false
+                  },
+                  "RenderType": "On",
+                  "Tint": "0.97,0.97,0.95,1"
+                }
+              ],
+              "Children": []
+            },
+            {
+              "__guid": "5579fd35-2ea7-40c8-85a9-8d64a78c33c4",
+              "__version": 2,
+              "Flags": 0,
+              "Name": "Sugar Cube 18",
+              "Position": "0.595906496,-0.542287529,1.92499995",
+              "Rotation": "0,0,0.0757787973,0.997124672",
+              "Scale": "0.0209999997,0.0209999997,0.0209999997",
+              "Tags": "",
+              "Enabled": true,
+              "NetworkMode": 2,
+              "NetworkFlags": 0,
+              "NetworkOrphaned": 0,
+              "NetworkTransmit": true,
+              "OwnerTransfer": 1,
+              "Components": [
+                {
+                  "__type": "Sandbox.ModelRenderer",
+                  "__guid": "6a09849c-b017-4274-8ff1-dbcc5440a131",
+                  "__enabled": true,
+                  "Flags": 0,
+                  "BodyGroups": 18446744073709551615,
+                  "CreateAttachments": false,
+                  "LightmapOffset": null,
+                  "LodOverride": null,
+                  "MaterialGroup": null,
+                  "MaterialOverride": null,
+                  "Materials": null,
+                  "Model": {
+                    "Id": "8a84e5a0-01f8-0000-f0db-b088f8010000",
+                    "Path": "models/dev/box.vmdl"
+                  },
+                  "OnComponentDestroy": null,
+                  "OnComponentDisabled": null,
+                  "OnComponentEnabled": null,
+                  "OnComponentFixedUpdate": null,
+                  "OnComponentStart": null,
+                  "OnComponentUpdate": null,
+                  "RenderOptions": {
+                    "GameLayer": true,
+                    "OverlayLayer": false,
+                    "BloomLayer": false,
+                    "AfterUILayer": false
+                  },
+                  "RenderType": "On",
+                  "Tint": "0.97,0.97,0.95,1"
+                }
+              ],
+              "Children": []
+            },
+            {
+              "__guid": "88ae3276-11f2-47f3-98c4-1660a7287568",
+              "__version": 2,
+              "Flags": 0,
+              "Name": "Sugar Cube 19",
+              "Position": "0.535022974,0.527851462,1.92499995",
+              "Rotation": "0,0,-0.0102232564,0.999947727",
+              "Scale": "0.0209999997,0.0209999997,0.0209999997",
+              "Tags": "",
+              "Enabled": true,
+              "NetworkMode": 2,
+              "NetworkFlags": 0,
+              "NetworkOrphaned": 0,
+              "NetworkTransmit": true,
+              "OwnerTransfer": 1,
+              "Components": [
+                {
+                  "__type": "Sandbox.ModelRenderer",
+                  "__guid": "7d65e266-54d5-483b-b5c1-1e81b59019e5",
+                  "__enabled": true,
+                  "Flags": 0,
+                  "BodyGroups": 18446744073709551615,
+                  "CreateAttachments": false,
+                  "LightmapOffset": null,
+                  "LodOverride": null,
+                  "MaterialGroup": null,
+                  "MaterialOverride": null,
+                  "Materials": null,
+                  "Model": {
+                    "Id": "8a84e5a0-01f8-0000-f0db-b088f8010000",
+                    "Path": "models/dev/box.vmdl"
+                  },
+                  "OnComponentDestroy": null,
+                  "OnComponentDisabled": null,
+                  "OnComponentEnabled": null,
+                  "OnComponentFixedUpdate": null,
+                  "OnComponentStart": null,
+                  "OnComponentUpdate": null,
+                  "RenderOptions": {
+                    "GameLayer": true,
+                    "OverlayLayer": false,
+                    "BloomLayer": false,
+                    "AfterUILayer": false
+                  },
+                  "RenderType": "On",
+                  "Tint": "0.97,0.97,0.95,1"
+                }
+              ],
+              "Children": []
+            },
+            {
+              "__guid": "d8359567-b302-484a-97c0-f5fe3eacbeb2",
+              "__version": 2,
+              "Flags": 0,
+              "Name": "Sugar Cube 20",
+              "Position": "0.530620515,1.77813554,1.92499995",
+              "Rotation": "0,0,-0.0127864871,0.999918222",
+              "Scale": "0.0209999997,0.0209999997,0.0209999997",
+              "Tags": "",
+              "Enabled": true,
+              "NetworkMode": 2,
+              "NetworkFlags": 0,
+              "NetworkOrphaned": 0,
+              "NetworkTransmit": true,
+              "OwnerTransfer": 1,
+              "Components": [
+                {
+                  "__type": "Sandbox.ModelRenderer",
+                  "__guid": "bb4cd16a-e799-4851-a1e6-2727d8a6157d",
+                  "__enabled": true,
+                  "Flags": 0,
+                  "BodyGroups": 18446744073709551615,
+                  "CreateAttachments": false,
+                  "LightmapOffset": null,
+                  "LodOverride": null,
+                  "MaterialGroup": null,
+                  "MaterialOverride": null,
+                  "Materials": null,
+                  "Model": {
+                    "Id": "8a84e5a0-01f8-0000-f0db-b088f8010000",
+                    "Path": "models/dev/box.vmdl"
+                  },
+                  "OnComponentDestroy": null,
+                  "OnComponentDisabled": null,
+                  "OnComponentEnabled": null,
+                  "OnComponentFixedUpdate": null,
+                  "OnComponentStart": null,
+                  "OnComponentUpdate": null,
+                  "RenderOptions": {
+                    "GameLayer": true,
+                    "OverlayLayer": false,
+                    "BloomLayer": false,
+                    "AfterUILayer": false
+                  },
+                  "RenderType": "On",
+                  "Tint": "0.97,0.97,0.95,1"
                 }
               ],
               "Children": []
@@ -2519,6 +4726,7 @@
               "Flags": 0,
               "Amount": 6,
               "Capacity": 6,
+              "FillItems": null,
               "FillVisual": null,
               "OnComponentDestroy": null,
               "OnComponentDisabled": null,
@@ -2533,7 +4741,7 @@
               "__guid": "316b8de0-a59e-4f42-9b42-1df49b3ac00a",
               "__enabled": true,
               "Flags": 0,
-              "Center": "0,0,3",
+              "Center": "0.600000024,0,2.16000009",
               "ColliderFlags": 0,
               "Elasticity": null,
               "Friction": null,
@@ -2549,7 +4757,7 @@
               "OnTriggerEnter": null,
               "OnTriggerExit": null,
               "RollingResistance": null,
-              "Scale": "3.5999999,3.5999999,6",
+              "Scale": "4.9000001,3.70000005,4.32000017",
               "Static": false,
               "Surface": null,
               "SurfaceVelocity": "0,0,0"
@@ -2566,7 +4774,7 @@
               "OnComponentStart": null,
               "OnComponentUpdate": null,
               "PourTime": 1.6,
-              "SpoutTip": "-2.5,0,5.9000001",
+              "SpoutTip": "-1.79999995,0,4.30000019",
               "Stream": null,
               "StreamWidth": 0.55,
               "TiltAngle": 70,
@@ -2583,7 +4791,7 @@
               "Rotation": "0,0,0,1",
               "Scale": "0.0719999969,0.0719999969,0.119999997",
               "Tags": "",
-              "Enabled": true,
+              "Enabled": false,
               "NetworkMode": 2,
               "NetworkFlags": 0,
               "NetworkOrphaned": 0,
@@ -2636,7 +4844,7 @@
               "Rotation": "0,0,0,1",
               "Scale": "0.0120000001,0.0199999996,0.0599999987",
               "Tags": "",
-              "Enabled": true,
+              "Enabled": false,
               "NetworkMode": 2,
               "NetworkFlags": 0,
               "NetworkOrphaned": 0,
@@ -2689,7 +4897,7 @@
               "Rotation": "0,0,0,1",
               "Scale": "0.0160000008,0.0240000002,0.0120000001",
               "Tags": "",
-              "Enabled": true,
+              "Enabled": false,
               "NetworkMode": 2,
               "NetworkFlags": 0,
               "NetworkOrphaned": 0,
@@ -2782,6 +4990,56 @@
                   },
                   "RenderType": "On",
                   "Tint": "0.95,0.9,0.8,1"
+                }
+              ],
+              "Children": []
+            },
+            {
+              "__guid": "0495427d-b3af-4e98-a40a-97b11bd99324",
+              "__version": 2,
+              "Flags": 0,
+              "Name": "Model",
+              "Position": "0,0,0",
+              "Rotation": "-0,0,1,-4.37113883E-08",
+              "Scale": "1,1,1",
+              "Tags": "",
+              "Enabled": true,
+              "NetworkMode": 2,
+              "NetworkFlags": 0,
+              "NetworkOrphaned": 0,
+              "NetworkTransmit": true,
+              "OwnerTransfer": 1,
+              "Components": [
+                {
+                  "__type": "Sandbox.ModelRenderer",
+                  "__guid": "0b200f3b-2672-4c07-9e3e-cf6b835002bf",
+                  "__enabled": true,
+                  "Flags": 0,
+                  "BodyGroups": 18446744073709551615,
+                  "CreateAttachments": false,
+                  "LightmapOffset": null,
+                  "LodOverride": null,
+                  "MaterialGroup": null,
+                  "MaterialOverride": null,
+                  "Materials": null,
+                  "Model": {
+                    "Id": "105eefe8-00fc-0000-ac00-000000000000",
+                    "Path": "models/props/mugs/mug_2.vmdl"
+                  },
+                  "OnComponentDestroy": null,
+                  "OnComponentDisabled": null,
+                  "OnComponentEnabled": null,
+                  "OnComponentFixedUpdate": null,
+                  "OnComponentStart": null,
+                  "OnComponentUpdate": null,
+                  "RenderOptions": {
+                    "GameLayer": true,
+                    "OverlayLayer": false,
+                    "BloomLayer": false,
+                    "AfterUILayer": false
+                  },
+                  "RenderType": "On",
+                  "Tint": "1,1,1,1"
                 }
               ],
               "Children": []
@@ -2894,6 +5152,7 @@
               "Flags": 0,
               "Amount": 10,
               "Capacity": 10,
+              "FillItems": null,
               "FillVisual": {
                 "_type": "gameobject",
                 "go": "dcc95f71-b221-478e-b032-d186a1082836"
@@ -3825,7 +6084,7 @@
           "Children": []
         },
         {
-          "__guid": "128cdd19-d5c0-45d5-8ae6-a26a4c2d54ca",
+          "__guid": "50adee22-dc69-40d5-ab39-121207736fca",
           "__version": 2,
           "Flags": 0,
           "Name": "Clothing - blue_shirt",
@@ -3842,7 +6101,7 @@
           "Components": [
             {
               "__type": "Sandbox.SkinnedModelRenderer",
-              "__guid": "c7047f56-6fff-47d3-a43e-be4faacc2e96",
+              "__guid": "7ca134f7-7289-46c6-9e27-a4b3a825825e",
               "__enabled": true,
               "Flags": 0,
               "Animation": {
@@ -3898,7 +6157,7 @@
           "Children": []
         },
         {
-          "__guid": "035bdcd6-2f07-4f13-a633-64c2ae9c44a1",
+          "__guid": "f521482f-6bfd-4956-9f4e-f50b0636bbe7",
           "__version": 2,
           "Flags": 0,
           "Name": "Clothing - trousers.smart",
@@ -3915,7 +6174,7 @@
           "Components": [
             {
               "__type": "Sandbox.SkinnedModelRenderer",
-              "__guid": "b70c1642-0eb4-4a87-8e13-b75e302d5c3b",
+              "__guid": "14b71a56-df1d-4cf1-94d6-ff823a532473",
               "__enabled": true,
               "Flags": 0,
               "Animation": {
@@ -3971,7 +6230,7 @@
           "Children": []
         },
         {
-          "__guid": "cea219f3-e704-4550-91c2-a52403bb5bdf",
+          "__guid": "cb4173e9-2c42-41b0-8020-c05dade47a54",
           "__version": 2,
           "Flags": 0,
           "Name": "Clothing - flat_shoes",
@@ -3988,7 +6247,7 @@
           "Components": [
             {
               "__type": "Sandbox.SkinnedModelRenderer",
-              "__guid": "e41f0418-668b-42ac-b0a6-abfb7332e49a",
+              "__guid": "7f6ead72-3080-4646-a5ce-48691243044e",
               "__enabled": true,
               "Flags": 0,
               "Animation": {
@@ -4044,7 +6303,7 @@
           "Children": []
         },
         {
-          "__guid": "5d551a04-a3fb-4e59-a7f6-255fa2179bb9",
+          "__guid": "4e321f75-485b-4be7-9bef-a40946189422",
           "__version": 2,
           "Flags": 0,
           "Name": "Clothing - hair_shortscruffy_brown",
@@ -4061,7 +6320,7 @@
           "Components": [
             {
               "__type": "Sandbox.SkinnedModelRenderer",
-              "__guid": "a65a88ad-730d-449c-b592-bf9988717067",
+              "__guid": "f7407c2b-6033-4ab9-a400-0b02d2951c2b",
               "__enabled": true,
               "Flags": 0,
               "Animation": {
@@ -4117,7 +6376,7 @@
           "Children": []
         },
         {
-          "__guid": "4723ba20-4f27-418f-a50f-f4c6075a19d2",
+          "__guid": "3a5ae02c-dcb5-4a8b-bc22-690fea5a29c9",
           "__version": 2,
           "Flags": 0,
           "Name": "Clothing - nerdy_glasses",
@@ -4134,7 +6393,7 @@
           "Components": [
             {
               "__type": "Sandbox.SkinnedModelRenderer",
-              "__guid": "651b4d57-a59c-4e36-8450-73d17485d0f4",
+              "__guid": "052369a4-d8f7-4f38-9c25-091c7a528f77",
               "__enabled": true,
               "Flags": 0,
               "Animation": {
@@ -5100,7 +7359,7 @@
           "Children": []
         },
         {
-          "__guid": "f2a48d4d-d6ec-4f2b-ba57-301dd90fef03",
+          "__guid": "e78affc3-b37d-4a83-a638-d5e5933ffbef",
           "__version": 2,
           "Flags": 0,
           "Name": "Clothing - polo_shirt_white",
@@ -5117,7 +7376,7 @@
           "Components": [
             {
               "__type": "Sandbox.SkinnedModelRenderer",
-              "__guid": "1aa9e35b-53c9-4591-a5b5-faaa6224bb8d",
+              "__guid": "6334aa54-e9f8-457e-a929-47f5ce87504b",
               "__enabled": true,
               "Flags": 0,
               "Animation": {
@@ -5173,7 +7432,7 @@
           "Children": []
         },
         {
-          "__guid": "e29e768c-24e1-43b2-8fb6-2304ff5eaee9",
+          "__guid": "98efdcb6-7d04-44ee-a556-41b28843069e",
           "__version": 2,
           "Flags": 0,
           "Name": "Clothing - cardigan_colored",
@@ -5190,7 +7449,7 @@
           "Components": [
             {
               "__type": "Sandbox.SkinnedModelRenderer",
-              "__guid": "aa763600-6f70-40c9-9db3-c35d7e99eb06",
+              "__guid": "ede4d016-58d6-4e9f-924a-d15e9d12a3f3",
               "__enabled": true,
               "Flags": 0,
               "Animation": {
@@ -5246,7 +7505,7 @@
           "Children": []
         },
         {
-          "__guid": "28c83394-4716-4a0a-bc73-aa666cc6895a",
+          "__guid": "27626049-125e-4a5f-9ba0-0e04394114d4",
           "__version": 2,
           "Flags": 0,
           "Name": "Clothing - trousers.smart",
@@ -5263,7 +7522,7 @@
           "Components": [
             {
               "__type": "Sandbox.SkinnedModelRenderer",
-              "__guid": "ae78ec2b-a4af-4fd0-b998-d90563ab037a",
+              "__guid": "1608d45d-d68e-42cc-8fb8-5922d8ee7ff2",
               "__enabled": true,
               "Flags": 0,
               "Animation": {
@@ -5319,7 +7578,7 @@
           "Children": []
         },
         {
-          "__guid": "7370a195-136d-460e-920f-37c5815135f6",
+          "__guid": "d123382c-fdb3-438d-9bfc-28da1fa60fb3",
           "__version": 2,
           "Flags": 0,
           "Name": "Clothing - flat_shoes",
@@ -5336,7 +7595,7 @@
           "Components": [
             {
               "__type": "Sandbox.SkinnedModelRenderer",
-              "__guid": "155aba90-366e-44c0-9c89-bc309065e5e1",
+              "__guid": "c19542de-77bd-4fc8-95d5-8d0b6d0e54de",
               "__enabled": true,
               "Flags": 0,
               "Animation": {
@@ -5392,7 +7651,7 @@
           "Children": []
         },
         {
-          "__guid": "6a514d45-28f0-4352-a3e3-a9e2b6cb48ee",
+          "__guid": "ec97b630-8595-4bd1-a5e1-0615c75b241a",
           "__version": 2,
           "Flags": 0,
           "Name": "Clothing - hair_bobcut",
@@ -5409,7 +7668,7 @@
           "Components": [
             {
               "__type": "Sandbox.SkinnedModelRenderer",
-              "__guid": "03399089-67ac-4c17-bd94-a6ea030353e6",
+              "__guid": "cf10f545-c8e9-4d8e-9c59-444dc4d9b9a7",
               "__enabled": true,
               "Flags": 0,
               "Animation": {
@@ -5465,7 +7724,7 @@
           "Children": []
         },
         {
-          "__guid": "98f08c11-182a-4ca8-8764-7b948c593b93",
+          "__guid": "18fc3777-ee0b-4745-abd1-79eb270c32cf",
           "__version": 2,
           "Flags": 0,
           "Name": "Clothing - pearl_necklace",
@@ -5482,7 +7741,7 @@
           "Components": [
             {
               "__type": "Sandbox.SkinnedModelRenderer",
-              "__guid": "2669a95b-df7e-4fd2-9d5b-93f3dd9c4ba2",
+              "__guid": "0d5271fd-05c4-4b8a-bbd7-e9730012a294",
               "__enabled": true,
               "Flags": 0,
               "Animation": {
@@ -6135,7 +8394,7 @@
           "Children": []
         },
         {
-          "__guid": "05298b67-8312-43e9-be0d-1653fecbf720",
+          "__guid": "3deff9d5-7134-4c6e-ac6f-7dbeaf595872",
           "__version": 2,
           "Flags": 0,
           "Name": "Clothing - loose_jumper",
@@ -6152,7 +8411,7 @@
           "Components": [
             {
               "__type": "Sandbox.SkinnedModelRenderer",
-              "__guid": "285fe4c8-9b78-4837-8a7f-fd95c5383ee2",
+              "__guid": "075f35ad-0028-45e3-a3d8-e0f361e44b0b",
               "__enabled": true,
               "Flags": 0,
               "Animation": {
@@ -6208,7 +8467,7 @@
           "Children": []
         },
         {
-          "__guid": "5d449607-9f06-4c45-b84d-1686844fae0e",
+          "__guid": "e1ab6053-73d0-4810-8107-1b5281ef3232",
           "__version": 2,
           "Flags": 0,
           "Name": "Clothing - trousers.smart",
@@ -6225,7 +8484,7 @@
           "Components": [
             {
               "__type": "Sandbox.SkinnedModelRenderer",
-              "__guid": "b66ca088-8e79-4dc1-bfd4-686fa5dbddb7",
+              "__guid": "ada5b646-61b3-4455-a8bc-ec6f64cf0347",
               "__enabled": true,
               "Flags": 0,
               "Animation": {
@@ -6281,7 +8540,7 @@
           "Children": []
         },
         {
-          "__guid": "bbcdf126-6b98-49fd-b53a-f1324803e84a",
+          "__guid": "e77dafbc-9bf4-4e38-8661-a2ee1746f66a",
           "__version": 2,
           "Flags": 0,
           "Name": "Clothing - flat_shoes",
@@ -6298,7 +8557,7 @@
           "Components": [
             {
               "__type": "Sandbox.SkinnedModelRenderer",
-              "__guid": "46079762-6a49-4438-a85f-b548c43d2236",
+              "__guid": "84ab3581-56e7-460b-b23d-260307898000",
               "__enabled": true,
               "Flags": 0,
               "Animation": {
@@ -6354,7 +8613,7 @@
           "Children": []
         },
         {
-          "__guid": "a432c41d-cec0-4da4-81dc-ec919edab72b",
+          "__guid": "1fa7f1c6-941e-4318-af0f-a20722cc3d96",
           "__version": 2,
           "Flags": 0,
           "Name": "Clothing - hair_tight_ponytail_brown",
@@ -6371,7 +8630,7 @@
           "Components": [
             {
               "__type": "Sandbox.SkinnedModelRenderer",
-              "__guid": "129a3bca-debf-4056-a544-5dc1f51a21b3",
+              "__guid": "089c5c12-d659-411e-bad4-121e613adde9",
               "__enabled": true,
               "Flags": 0,
               "Animation": {
@@ -6427,7 +8686,7 @@
           "Children": []
         },
         {
-          "__guid": "b0c4ac8d-d088-4433-ae37-3e870f55d1bd",
+          "__guid": "15f55e5a-8153-4302-83f0-604acc1f9dab",
           "__version": 2,
           "Flags": 0,
           "Name": "Clothing - vintage_necklace",
@@ -6444,7 +8703,7 @@
           "Components": [
             {
               "__type": "Sandbox.SkinnedModelRenderer",
-              "__guid": "d5af4e7b-2f03-4bc5-936f-76d341fc6dd6",
+              "__guid": "fcef53f3-8e09-4737-b8f1-a6d16171f281",
               "__enabled": true,
               "Flags": 0,
               "Animation": {
@@ -7412,7 +9671,7 @@
           "Children": []
         },
         {
-          "__guid": "55389432-984f-445f-b1b8-200f80ee5a2d",
+          "__guid": "a8339194-0247-4ad2-9402-e633c2c8d838",
           "__version": 2,
           "Flags": 0,
           "Name": "Clothing - polo_shirt_white",
@@ -7429,7 +9688,7 @@
           "Components": [
             {
               "__type": "Sandbox.SkinnedModelRenderer",
-              "__guid": "9ed83104-bc71-43bd-b256-1ec985bb7933",
+              "__guid": "c2128f7d-2ba8-42a3-80a1-fce4040dbb47",
               "__enabled": true,
               "Flags": 0,
               "Animation": {
@@ -7485,7 +9744,7 @@
           "Children": []
         },
         {
-          "__guid": "df062ae4-fbdd-4809-b255-d3de90609556",
+          "__guid": "b3428c6c-3d9a-41d9-a998-c711ad0f90b3",
           "__version": 2,
           "Flags": 0,
           "Name": "Clothing - jeans_black",
@@ -7502,7 +9761,7 @@
           "Components": [
             {
               "__type": "Sandbox.SkinnedModelRenderer",
-              "__guid": "6b12ae1d-0f4a-4aa8-9e14-6dc5d887bb43",
+              "__guid": "34cc8b24-ba20-4f45-b07c-41dea97228e2",
               "__enabled": true,
               "Flags": 0,
               "Animation": {
@@ -7558,7 +9817,7 @@
           "Children": []
         },
         {
-          "__guid": "a6d6c6da-23c7-4448-bd4e-e23f5b5ee1c1",
+          "__guid": "a6789d38-4a68-4860-a001-595fff3bf81f",
           "__version": 2,
           "Flags": 0,
           "Name": "Clothing - sneakers",
@@ -7575,7 +9834,7 @@
           "Components": [
             {
               "__type": "Sandbox.SkinnedModelRenderer",
-              "__guid": "e3c86f05-29de-41e3-b278-d0230f75f169",
+              "__guid": "9e361876-275d-4531-8259-589b469f26d8",
               "__enabled": true,
               "Flags": 0,
               "Animation": {
@@ -7631,7 +9890,7 @@
           "Children": []
         },
         {
-          "__guid": "56ba3075-1411-4cb2-9bc6-630ac7d3fa1a",
+          "__guid": "01288621-8325-4b6d-9226-8e92e7f1cea1",
           "__version": 2,
           "Flags": 0,
           "Name": "Clothing - short_dreadlocks",
@@ -7648,7 +9907,7 @@
           "Components": [
             {
               "__type": "Sandbox.SkinnedModelRenderer",
-              "__guid": "90f10f0e-0d50-4ec2-aa8e-e606947fd9ed",
+              "__guid": "0b304da6-92e6-4c67-b073-0e16588a00a1",
               "__enabled": true,
               "Flags": 0,
               "Animation": {
@@ -7704,7 +9963,7 @@
           "Children": []
         },
         {
-          "__guid": "f589627a-2049-42c0-bdbd-da5f0b029ebe",
+          "__guid": "61507242-03e2-4fae-9209-9254b4759826",
           "__version": 2,
           "Flags": 0,
           "Name": "Clothing - goatee",
@@ -7721,7 +9980,7 @@
           "Components": [
             {
               "__type": "Sandbox.SkinnedModelRenderer",
-              "__guid": "64232953-168e-4497-b997-67fcdac7fa5e",
+              "__guid": "056e90e1-e4fd-4c8f-9b57-1ad3048220ba",
               "__enabled": true,
               "Flags": 0,
               "Animation": {
@@ -7777,7 +10036,7 @@
           "Children": []
         },
         {
-          "__guid": "8c304e5b-6dab-45d6-a706-71089ff67860",
+          "__guid": "ee7f0afc-2f1a-4ce1-8157-de78bb0496b6",
           "__version": 2,
           "Flags": 0,
           "Name": "Clothing - modern_watch_black",
@@ -7794,7 +10053,7 @@
           "Components": [
             {
               "__type": "Sandbox.SkinnedModelRenderer",
-              "__guid": "d77fb623-2f8a-41cd-9eda-40fd6aa57810",
+              "__guid": "905d0b4b-5710-47ab-aa57-2ccaacfec7cd",
               "__enabled": true,
               "Flags": 0,
               "Animation": {
@@ -8441,7 +10700,7 @@
           "Children": []
         },
         {
-          "__guid": "c1ef3406-256a-4710-abcc-7e6d4aaca143",
+          "__guid": "32f2697c-b2fd-4a7d-867d-729f789c3412",
           "__version": 2,
           "Flags": 0,
           "Name": "Clothing - flannel_shirt",
@@ -8458,7 +10717,7 @@
           "Components": [
             {
               "__type": "Sandbox.SkinnedModelRenderer",
-              "__guid": "683bcff8-66bc-402d-bf68-67a95e1bf819",
+              "__guid": "9d78d61f-d599-4aa2-9c02-1b74d96648aa",
               "__enabled": true,
               "Flags": 0,
               "Animation": {
@@ -8514,7 +10773,7 @@
           "Children": []
         },
         {
-          "__guid": "36c3739f-8764-495f-b4b4-93f70137a1e1",
+          "__guid": "c91c8d20-12fa-4032-905f-88e4a0c723b0",
           "__version": 2,
           "Flags": 0,
           "Name": "Clothing - jeans",
@@ -8531,7 +10790,7 @@
           "Components": [
             {
               "__type": "Sandbox.SkinnedModelRenderer",
-              "__guid": "7eabb166-8739-4791-a837-ffb8b608ffe9",
+              "__guid": "ce933048-e076-41df-95b8-0de6e4d0628a",
               "__enabled": true,
               "Flags": 0,
               "Animation": {
@@ -8587,7 +10846,7 @@
           "Children": []
         },
         {
-          "__guid": "8c8973c3-63c9-4831-be78-485bb34cac28",
+          "__guid": "31013f62-3abb-49a7-9c32-ece252a075f0",
           "__version": 2,
           "Flags": 0,
           "Name": "Clothing - trainers",
@@ -8604,7 +10863,7 @@
           "Components": [
             {
               "__type": "Sandbox.SkinnedModelRenderer",
-              "__guid": "fec72e60-4fd4-435f-b18f-288ff67124ed",
+              "__guid": "2e81d6c9-d98a-4bfe-b4a4-f017b99a46aa",
               "__enabled": true,
               "Flags": 0,
               "Animation": {
@@ -8660,7 +10919,7 @@
           "Children": []
         },
         {
-          "__guid": "bee78043-8c56-455e-82c4-dde3090593b9",
+          "__guid": "fc9ba8c0-1958-4ba9-932f-915bb3b7a548",
           "__version": 2,
           "Flags": 0,
           "Name": "Clothing - hair_messy_bun",
@@ -8677,7 +10936,7 @@
           "Components": [
             {
               "__type": "Sandbox.SkinnedModelRenderer",
-              "__guid": "99d31409-a9d7-4e2b-9337-3e82d494644f",
+              "__guid": "ee115a52-3cf4-4abf-9a20-8b164b604752",
               "__enabled": true,
               "Flags": 0,
               "Animation": {
@@ -9643,7 +11902,7 @@
           "Children": []
         },
         {
-          "__guid": "fd4429cc-2cfa-4e4e-973a-fe7337395843",
+          "__guid": "5746b19e-ad68-4caf-9586-ee6c259603c2",
           "__version": 2,
           "Flags": 0,
           "Name": "Clothing - waistcoat_and_shirt",
@@ -9660,7 +11919,7 @@
           "Components": [
             {
               "__type": "Sandbox.SkinnedModelRenderer",
-              "__guid": "0b86fa4a-c948-4380-9b66-94417290c30d",
+              "__guid": "0efe7b75-0f14-4403-9e84-b07d8a85fef0",
               "__enabled": true,
               "Flags": 0,
               "Animation": {
@@ -9716,7 +11975,7 @@
           "Children": []
         },
         {
-          "__guid": "1cb558f6-3362-4c3e-aa1f-fdb88ae7f3e0",
+          "__guid": "ab2e8855-9839-4293-8fe3-787114fb0742",
           "__version": 2,
           "Flags": 0,
           "Name": "Clothing - trousers.smart",
@@ -9733,7 +11992,7 @@
           "Components": [
             {
               "__type": "Sandbox.SkinnedModelRenderer",
-              "__guid": "b502750d-0427-4381-9f89-36596a23b427",
+              "__guid": "aee28213-1471-48c7-8ce0-487fc76795a7",
               "__enabled": true,
               "Flags": 0,
               "Animation": {
@@ -9789,7 +12048,7 @@
           "Children": []
         },
         {
-          "__guid": "a99d56a0-a922-49c4-95d2-7eceb5a3e95c",
+          "__guid": "d18f767b-501e-4e9f-9ca5-ecce06a6ae56",
           "__version": 2,
           "Flags": 0,
           "Name": "Clothing - flat_shoes",
@@ -9806,7 +12065,7 @@
           "Components": [
             {
               "__type": "Sandbox.SkinnedModelRenderer",
-              "__guid": "1b8be681-d68a-4d8f-abdf-c3aef30ee76c",
+              "__guid": "ecc8ba1d-1777-4b96-b0a9-e75da751415d",
               "__enabled": true,
               "Flags": 0,
               "Animation": {
@@ -9862,7 +12121,7 @@
           "Children": []
         },
         {
-          "__guid": "c271e001-4f85-4207-b528-fd1e2b04298a",
+          "__guid": "a311cff4-3f96-4f62-91e6-a0bfcd02e322",
           "__version": 2,
           "Flags": 0,
           "Name": "Clothing - hair_slicked_back_balding",
@@ -9879,7 +12138,7 @@
           "Components": [
             {
               "__type": "Sandbox.SkinnedModelRenderer",
-              "__guid": "8bc22545-a6d3-4027-8fbf-4564b25be5b8",
+              "__guid": "0aec089a-8a81-43af-ae32-d4ba4915c50e",
               "__enabled": true,
               "Flags": 0,
               "Animation": {
@@ -9935,7 +12194,7 @@
           "Children": []
         },
         {
-          "__guid": "d69ccef4-45c3-430c-a3c8-48c38fdfc2a1",
+          "__guid": "21673b6e-2625-41a7-9e6e-bc468d63a085",
           "__version": 2,
           "Flags": 0,
           "Name": "Clothing - moustache",
@@ -9952,7 +12211,7 @@
           "Components": [
             {
               "__type": "Sandbox.SkinnedModelRenderer",
-              "__guid": "bbe7cf4a-5f41-4b1a-ac21-765f3340c69b",
+              "__guid": "56bd7b9e-70bb-4ec0-9619-f6d15cb8e0a5",
               "__enabled": true,
               "Flags": 0,
               "Animation": {
@@ -10008,7 +12267,7 @@
           "Children": []
         },
         {
-          "__guid": "70c475e3-f6d2-429a-96a2-a26532f7aee7",
+          "__guid": "1d249f00-ac86-4a37-bfc8-d3457219ddc4",
           "__version": 2,
           "Flags": 0,
           "Name": "Clothing - modern_watch",
@@ -10025,7 +12284,7 @@
           "Components": [
             {
               "__type": "Sandbox.SkinnedModelRenderer",
-              "__guid": "f9cf7eed-388e-4c75-a81a-6a15fc6e5580",
+              "__guid": "1ec3d616-661c-4398-95f9-d30c1262c1b8",
               "__enabled": true,
               "Flags": 0,
               "Animation": {
@@ -10506,7 +12765,7 @@
                   "MaterialOverride": null,
                   "Materials": null,
                   "Model": {
-                    "Id": "29b2221e-bb77-4d62-b4cd-587bee7b9eee",
+                    "Id": "2fb132df-76c0-4112-94bb-c042e442b51d",
                     "Path": "models/rust_props/black_bin/blackbin.vmdl"
                   },
                   "OnComponentDestroy": null,
@@ -10727,7 +12986,7 @@
                   "MaterialOverride": null,
                   "Materials": null,
                   "Model": {
-                    "Id": "76392454-45ed-4196-8cf9-fd249797c294",
+                    "Id": "f5dd888c-b4c2-4d4c-9a49-7f96d7eed61b",
                     "Path": "models/rust_props/office_furniture/water_cooler_a.vmdl"
                   },
                   "OnComponentDestroy": null,
@@ -36266,7 +38525,7 @@
                   "MaterialOverride": null,
                   "Materials": null,
                   "Model": {
-                    "Id": "f248498b-c33e-458e-8f23-5146c70c6f8e",
+                    "Id": "2d04c477-bf2c-46c2-a31b-e28ef3c5da03",
                     "Path": "models/rust_props/terminals/checkin_desk.vmdl"
                   },
                   "OnComponentDestroy": null,
@@ -36316,7 +38575,7 @@
                   "MaterialOverride": null,
                   "Materials": null,
                   "Model": {
-                    "Id": "f248498b-c33e-458e-8f23-5146c70c6f8e",
+                    "Id": "2d04c477-bf2c-46c2-a31b-e28ef3c5da03",
                     "Path": "models/rust_props/terminals/checkin_desk.vmdl"
                   },
                   "OnComponentDestroy": null,
@@ -42016,7 +44275,7 @@
                       "MaterialGroup": null,
                       "MaterialOverride": {
                         "Id": "b99ee45e-35d9-47cd-aa68-27339ecc7378",
-                        "Path": "materials/glass/glass_a.vmat"
+                        "Path": "materials/sbox/glass/glass_a.vmat"
                       },
                       "Materials": null,
                       "Model": {
@@ -42332,7 +44591,7 @@
                       "MaterialGroup": null,
                       "MaterialOverride": {
                         "Id": "b99ee45e-35d9-47cd-aa68-27339ecc7378",
-                        "Path": "materials/glass/glass_a.vmat"
+                        "Path": "materials/sbox/glass/glass_a.vmat"
                       },
                       "Materials": null,
                       "Model": {
@@ -42650,7 +44909,7 @@
                       "MaterialGroup": null,
                       "MaterialOverride": {
                         "Id": "b99ee45e-35d9-47cd-aa68-27339ecc7378",
-                        "Path": "materials/glass/glass_a.vmat"
+                        "Path": "materials/sbox/glass/glass_a.vmat"
                       },
                       "Materials": null,
                       "Model": {
@@ -42968,7 +45227,7 @@
                       "MaterialGroup": null,
                       "MaterialOverride": {
                         "Id": "b99ee45e-35d9-47cd-aa68-27339ecc7378",
-                        "Path": "materials/glass/glass_a.vmat"
+                        "Path": "materials/sbox/glass/glass_a.vmat"
                       },
                       "Materials": null,
                       "Model": {
@@ -43485,7 +45744,7 @@
                       "MaterialGroup": null,
                       "MaterialOverride": {
                         "Id": "b99ee45e-35d9-47cd-aa68-27339ecc7378",
-                        "Path": "materials/glass/glass_a.vmat"
+                        "Path": "materials/sbox/glass/glass_a.vmat"
                       },
                       "Materials": null,
                       "Model": {
@@ -43803,7 +46062,7 @@
                       "MaterialGroup": null,
                       "MaterialOverride": {
                         "Id": "b99ee45e-35d9-47cd-aa68-27339ecc7378",
-                        "Path": "materials/glass/glass_a.vmat"
+                        "Path": "materials/sbox/glass/glass_a.vmat"
                       },
                       "Materials": null,
                       "Model": {
@@ -44121,7 +46380,7 @@
                       "MaterialGroup": null,
                       "MaterialOverride": {
                         "Id": "b99ee45e-35d9-47cd-aa68-27339ecc7378",
-                        "Path": "materials/glass/glass_a.vmat"
+                        "Path": "materials/sbox/glass/glass_a.vmat"
                       },
                       "Materials": null,
                       "Model": {
@@ -44439,7 +46698,7 @@
                       "MaterialGroup": null,
                       "MaterialOverride": {
                         "Id": "b99ee45e-35d9-47cd-aa68-27339ecc7378",
-                        "Path": "materials/glass/glass_a.vmat"
+                        "Path": "materials/sbox/glass/glass_a.vmat"
                       },
                       "Materials": null,
                       "Model": {
@@ -44838,7 +47097,7 @@
                       "MaterialGroup": null,
                       "MaterialOverride": {
                         "Id": "b99ee45e-35d9-47cd-aa68-27339ecc7378",
-                        "Path": "materials/glass/glass_a.vmat"
+                        "Path": "materials/sbox/glass/glass_a.vmat"
                       },
                       "Materials": null,
                       "Model": {
@@ -45156,7 +47415,7 @@
                       "MaterialGroup": null,
                       "MaterialOverride": {
                         "Id": "b99ee45e-35d9-47cd-aa68-27339ecc7378",
-                        "Path": "materials/glass/glass_a.vmat"
+                        "Path": "materials/sbox/glass/glass_a.vmat"
                       },
                       "Materials": null,
                       "Model": {
@@ -45474,7 +47733,7 @@
                       "MaterialGroup": null,
                       "MaterialOverride": {
                         "Id": "b99ee45e-35d9-47cd-aa68-27339ecc7378",
-                        "Path": "materials/glass/glass_a.vmat"
+                        "Path": "materials/sbox/glass/glass_a.vmat"
                       },
                       "Materials": null,
                       "Model": {
@@ -45792,7 +48051,7 @@
                       "MaterialGroup": null,
                       "MaterialOverride": {
                         "Id": "b99ee45e-35d9-47cd-aa68-27339ecc7378",
-                        "Path": "materials/glass/glass_a.vmat"
+                        "Path": "materials/sbox/glass/glass_a.vmat"
                       },
                       "Materials": null,
                       "Model": {
@@ -46188,7 +48447,7 @@
                       "MaterialGroup": null,
                       "MaterialOverride": {
                         "Id": "b99ee45e-35d9-47cd-aa68-27339ecc7378",
-                        "Path": "materials/glass/glass_a.vmat"
+                        "Path": "materials/sbox/glass/glass_a.vmat"
                       },
                       "Materials": null,
                       "Model": {
@@ -46503,7 +48762,7 @@
                       "MaterialGroup": null,
                       "MaterialOverride": {
                         "Id": "b99ee45e-35d9-47cd-aa68-27339ecc7378",
-                        "Path": "materials/glass/glass_a.vmat"
+                        "Path": "materials/sbox/glass/glass_a.vmat"
                       },
                       "Materials": null,
                       "Model": {
@@ -46820,7 +49079,7 @@
                       "MaterialGroup": null,
                       "MaterialOverride": {
                         "Id": "b99ee45e-35d9-47cd-aa68-27339ecc7378",
-                        "Path": "materials/glass/glass_a.vmat"
+                        "Path": "materials/sbox/glass/glass_a.vmat"
                       },
                       "Materials": null,
                       "Model": {
@@ -47138,7 +49397,7 @@
                       "MaterialGroup": null,
                       "MaterialOverride": {
                         "Id": "b99ee45e-35d9-47cd-aa68-27339ecc7378",
-                        "Path": "materials/glass/glass_a.vmat"
+                        "Path": "materials/sbox/glass/glass_a.vmat"
                       },
                       "Materials": null,
                       "Model": {
@@ -47537,7 +49796,7 @@
                       "MaterialGroup": null,
                       "MaterialOverride": {
                         "Id": "b99ee45e-35d9-47cd-aa68-27339ecc7378",
-                        "Path": "materials/glass/glass_a.vmat"
+                        "Path": "materials/sbox/glass/glass_a.vmat"
                       },
                       "Materials": null,
                       "Model": {
@@ -47855,7 +50114,7 @@
                       "MaterialGroup": null,
                       "MaterialOverride": {
                         "Id": "b99ee45e-35d9-47cd-aa68-27339ecc7378",
-                        "Path": "materials/glass/glass_a.vmat"
+                        "Path": "materials/sbox/glass/glass_a.vmat"
                       },
                       "Materials": null,
                       "Model": {
@@ -48173,7 +50432,7 @@
                       "MaterialGroup": null,
                       "MaterialOverride": {
                         "Id": "b99ee45e-35d9-47cd-aa68-27339ecc7378",
-                        "Path": "materials/glass/glass_a.vmat"
+                        "Path": "materials/sbox/glass/glass_a.vmat"
                       },
                       "Materials": null,
                       "Model": {
@@ -48571,7 +50830,7 @@
                       "MaterialGroup": null,
                       "MaterialOverride": {
                         "Id": "b99ee45e-35d9-47cd-aa68-27339ecc7378",
-                        "Path": "materials/glass/glass_a.vmat"
+                        "Path": "materials/sbox/glass/glass_a.vmat"
                       },
                       "Materials": null,
                       "Model": {
@@ -48889,7 +51148,7 @@
                       "MaterialGroup": null,
                       "MaterialOverride": {
                         "Id": "b99ee45e-35d9-47cd-aa68-27339ecc7378",
-                        "Path": "materials/glass/glass_a.vmat"
+                        "Path": "materials/sbox/glass/glass_a.vmat"
                       },
                       "Materials": null,
                       "Model": {
@@ -49288,7 +51547,7 @@
                       "MaterialGroup": null,
                       "MaterialOverride": {
                         "Id": "b99ee45e-35d9-47cd-aa68-27339ecc7378",
-                        "Path": "materials/glass/glass_a.vmat"
+                        "Path": "materials/sbox/glass/glass_a.vmat"
                       },
                       "Materials": null,
                       "Model": {
@@ -49606,7 +51865,7 @@
                       "MaterialGroup": null,
                       "MaterialOverride": {
                         "Id": "b99ee45e-35d9-47cd-aa68-27339ecc7378",
-                        "Path": "materials/glass/glass_a.vmat"
+                        "Path": "materials/sbox/glass/glass_a.vmat"
                       },
                       "Materials": null,
                       "Model": {
@@ -50005,7 +52264,7 @@
                       "MaterialGroup": null,
                       "MaterialOverride": {
                         "Id": "b99ee45e-35d9-47cd-aa68-27339ecc7378",
-                        "Path": "materials/glass/glass_a.vmat"
+                        "Path": "materials/sbox/glass/glass_a.vmat"
                       },
                       "Materials": null,
                       "Model": {
@@ -50323,7 +52582,7 @@
                       "MaterialGroup": null,
                       "MaterialOverride": {
                         "Id": "b99ee45e-35d9-47cd-aa68-27339ecc7378",
-                        "Path": "materials/glass/glass_a.vmat"
+                        "Path": "materials/sbox/glass/glass_a.vmat"
                       },
                       "Materials": null,
                       "Model": {
@@ -50722,7 +52981,7 @@
                       "MaterialGroup": null,
                       "MaterialOverride": {
                         "Id": "b99ee45e-35d9-47cd-aa68-27339ecc7378",
-                        "Path": "materials/glass/glass_a.vmat"
+                        "Path": "materials/sbox/glass/glass_a.vmat"
                       },
                       "Materials": null,
                       "Model": {
@@ -51040,7 +53299,7 @@
                       "MaterialGroup": null,
                       "MaterialOverride": {
                         "Id": "b99ee45e-35d9-47cd-aa68-27339ecc7378",
-                        "Path": "materials/glass/glass_a.vmat"
+                        "Path": "materials/sbox/glass/glass_a.vmat"
                       },
                       "Materials": null,
                       "Model": {
@@ -51439,7 +53698,7 @@
                       "MaterialGroup": null,
                       "MaterialOverride": {
                         "Id": "b99ee45e-35d9-47cd-aa68-27339ecc7378",
-                        "Path": "materials/glass/glass_a.vmat"
+                        "Path": "materials/sbox/glass/glass_a.vmat"
                       },
                       "Materials": null,
                       "Model": {
@@ -51757,7 +54016,7 @@
                       "MaterialGroup": null,
                       "MaterialOverride": {
                         "Id": "b99ee45e-35d9-47cd-aa68-27339ecc7378",
-                        "Path": "materials/glass/glass_a.vmat"
+                        "Path": "materials/sbox/glass/glass_a.vmat"
                       },
                       "Materials": null,
                       "Model": {
@@ -52075,7 +54334,7 @@
                       "MaterialGroup": null,
                       "MaterialOverride": {
                         "Id": "b99ee45e-35d9-47cd-aa68-27339ecc7378",
-                        "Path": "materials/glass/glass_a.vmat"
+                        "Path": "materials/sbox/glass/glass_a.vmat"
                       },
                       "Materials": null,
                       "Model": {
@@ -52393,7 +54652,7 @@
                       "MaterialGroup": null,
                       "MaterialOverride": {
                         "Id": "b99ee45e-35d9-47cd-aa68-27339ecc7378",
-                        "Path": "materials/glass/glass_a.vmat"
+                        "Path": "materials/sbox/glass/glass_a.vmat"
                       },
                       "Materials": null,
                       "Model": {
@@ -52711,7 +54970,7 @@
                       "MaterialGroup": null,
                       "MaterialOverride": {
                         "Id": "b99ee45e-35d9-47cd-aa68-27339ecc7378",
-                        "Path": "materials/glass/glass_a.vmat"
+                        "Path": "materials/sbox/glass/glass_a.vmat"
                       },
                       "Materials": null,
                       "Model": {
@@ -53029,7 +55288,7 @@
                       "MaterialGroup": null,
                       "MaterialOverride": {
                         "Id": "b99ee45e-35d9-47cd-aa68-27339ecc7378",
-                        "Path": "materials/glass/glass_a.vmat"
+                        "Path": "materials/sbox/glass/glass_a.vmat"
                       },
                       "Materials": null,
                       "Model": {
@@ -53347,7 +55606,7 @@
                       "MaterialGroup": null,
                       "MaterialOverride": {
                         "Id": "b99ee45e-35d9-47cd-aa68-27339ecc7378",
-                        "Path": "materials/glass/glass_a.vmat"
+                        "Path": "materials/sbox/glass/glass_a.vmat"
                       },
                       "Materials": null,
                       "Model": {
@@ -53746,7 +56005,7 @@
                       "MaterialGroup": null,
                       "MaterialOverride": {
                         "Id": "b99ee45e-35d9-47cd-aa68-27339ecc7378",
-                        "Path": "materials/glass/glass_a.vmat"
+                        "Path": "materials/sbox/glass/glass_a.vmat"
                       },
                       "Materials": null,
                       "Model": {
@@ -54064,7 +56323,7 @@
                       "MaterialGroup": null,
                       "MaterialOverride": {
                         "Id": "b99ee45e-35d9-47cd-aa68-27339ecc7378",
-                        "Path": "materials/glass/glass_a.vmat"
+                        "Path": "materials/sbox/glass/glass_a.vmat"
                       },
                       "Materials": null,
                       "Model": {
@@ -54382,7 +56641,7 @@
                       "MaterialGroup": null,
                       "MaterialOverride": {
                         "Id": "b99ee45e-35d9-47cd-aa68-27339ecc7378",
-                        "Path": "materials/glass/glass_a.vmat"
+                        "Path": "materials/sbox/glass/glass_a.vmat"
                       },
                       "Materials": null,
                       "Model": {
@@ -54700,7 +56959,7 @@
                       "MaterialGroup": null,
                       "MaterialOverride": {
                         "Id": "b99ee45e-35d9-47cd-aa68-27339ecc7378",
-                        "Path": "materials/glass/glass_a.vmat"
+                        "Path": "materials/sbox/glass/glass_a.vmat"
                       },
                       "Materials": null,
                       "Model": {
@@ -55018,7 +57277,7 @@
                       "MaterialGroup": null,
                       "MaterialOverride": {
                         "Id": "b99ee45e-35d9-47cd-aa68-27339ecc7378",
-                        "Path": "materials/glass/glass_a.vmat"
+                        "Path": "materials/sbox/glass/glass_a.vmat"
                       },
                       "Materials": null,
                       "Model": {
@@ -55336,7 +57595,7 @@
                       "MaterialGroup": null,
                       "MaterialOverride": {
                         "Id": "b99ee45e-35d9-47cd-aa68-27339ecc7378",
-                        "Path": "materials/glass/glass_a.vmat"
+                        "Path": "materials/sbox/glass/glass_a.vmat"
                       },
                       "Materials": null,
                       "Model": {
@@ -55735,7 +57994,7 @@
                       "MaterialGroup": null,
                       "MaterialOverride": {
                         "Id": "b99ee45e-35d9-47cd-aa68-27339ecc7378",
-                        "Path": "materials/glass/glass_a.vmat"
+                        "Path": "materials/sbox/glass/glass_a.vmat"
                       },
                       "Materials": null,
                       "Model": {
@@ -56053,7 +58312,7 @@
                       "MaterialGroup": null,
                       "MaterialOverride": {
                         "Id": "b99ee45e-35d9-47cd-aa68-27339ecc7378",
-                        "Path": "materials/glass/glass_a.vmat"
+                        "Path": "materials/sbox/glass/glass_a.vmat"
                       },
                       "Materials": null,
                       "Model": {
@@ -56452,7 +58711,7 @@
                       "MaterialGroup": null,
                       "MaterialOverride": {
                         "Id": "b99ee45e-35d9-47cd-aa68-27339ecc7378",
-                        "Path": "materials/glass/glass_a.vmat"
+                        "Path": "materials/sbox/glass/glass_a.vmat"
                       },
                       "Materials": null,
                       "Model": {
@@ -56770,7 +59029,7 @@
                       "MaterialGroup": null,
                       "MaterialOverride": {
                         "Id": "b99ee45e-35d9-47cd-aa68-27339ecc7378",
-                        "Path": "materials/glass/glass_a.vmat"
+                        "Path": "materials/sbox/glass/glass_a.vmat"
                       },
                       "Materials": null,
                       "Model": {
@@ -62971,7 +65230,7 @@
                   "MaterialOverride": null,
                   "Materials": null,
                   "Model": {
-                    "Id": "dffb0116-9939-4b79-bc23-13c313511aa7",
+                    "Id": "9259fce2-6ed3-4bd0-a9ce-642f7b89f6bb",
                     "Path": "models/rust_props/decor/rug_straight_a.vmdl"
                   },
                   "OnComponentDestroy": null,
@@ -63021,7 +65280,7 @@
                   "MaterialOverride": null,
                   "Materials": null,
                   "Model": {
-                    "Id": "dffb0116-9939-4b79-bc23-13c313511aa7",
+                    "Id": "9259fce2-6ed3-4bd0-a9ce-642f7b89f6bb",
                     "Path": "models/rust_props/decor/rug_straight_a.vmdl"
                   },
                   "OnComponentDestroy": null,
@@ -63071,7 +65330,7 @@
                   "MaterialOverride": null,
                   "Materials": null,
                   "Model": {
-                    "Id": "dffb0116-9939-4b79-bc23-13c313511aa7",
+                    "Id": "9259fce2-6ed3-4bd0-a9ce-642f7b89f6bb",
                     "Path": "models/rust_props/decor/rug_straight_a.vmdl"
                   },
                   "OnComponentDestroy": null,
@@ -63121,7 +65380,7 @@
                   "MaterialOverride": null,
                   "Materials": null,
                   "Model": {
-                    "Id": "dffb0116-9939-4b79-bc23-13c313511aa7",
+                    "Id": "9259fce2-6ed3-4bd0-a9ce-642f7b89f6bb",
                     "Path": "models/rust_props/decor/rug_straight_a.vmdl"
                   },
                   "OnComponentDestroy": null,
@@ -63171,7 +65430,7 @@
                   "MaterialOverride": null,
                   "Materials": null,
                   "Model": {
-                    "Id": "dffb0116-9939-4b79-bc23-13c313511aa7",
+                    "Id": "9259fce2-6ed3-4bd0-a9ce-642f7b89f6bb",
                     "Path": "models/rust_props/decor/rug_straight_a.vmdl"
                   },
                   "OnComponentDestroy": null,
@@ -63221,7 +65480,7 @@
                   "MaterialOverride": null,
                   "Materials": null,
                   "Model": {
-                    "Id": "dffb0116-9939-4b79-bc23-13c313511aa7",
+                    "Id": "9259fce2-6ed3-4bd0-a9ce-642f7b89f6bb",
                     "Path": "models/rust_props/decor/rug_straight_a.vmdl"
                   },
                   "OnComponentDestroy": null,
@@ -63271,7 +65530,7 @@
                   "MaterialOverride": null,
                   "Materials": null,
                   "Model": {
-                    "Id": "dffb0116-9939-4b79-bc23-13c313511aa7",
+                    "Id": "9259fce2-6ed3-4bd0-a9ce-642f7b89f6bb",
                     "Path": "models/rust_props/decor/rug_straight_a.vmdl"
                   },
                   "OnComponentDestroy": null,
@@ -63321,7 +65580,7 @@
                   "MaterialOverride": null,
                   "Materials": null,
                   "Model": {
-                    "Id": "dffb0116-9939-4b79-bc23-13c313511aa7",
+                    "Id": "9259fce2-6ed3-4bd0-a9ce-642f7b89f6bb",
                     "Path": "models/rust_props/decor/rug_straight_a.vmdl"
                   },
                   "OnComponentDestroy": null,
@@ -63371,7 +65630,7 @@
                   "MaterialOverride": null,
                   "Materials": null,
                   "Model": {
-                    "Id": "dffb0116-9939-4b79-bc23-13c313511aa7",
+                    "Id": "9259fce2-6ed3-4bd0-a9ce-642f7b89f6bb",
                     "Path": "models/rust_props/decor/rug_straight_a.vmdl"
                   },
                   "OnComponentDestroy": null,
@@ -63440,7 +65699,7 @@
                   "MaterialOverride": null,
                   "Materials": null,
                   "Model": {
-                    "Id": "065221fd-7b27-46ff-84b5-8b0024a265c4",
+                    "Id": "728a7b3a-4c3c-41a5-9650-14005dd6abf4",
                     "Path": "models/rust_props/seating/sofa.vmdl"
                   },
                   "OnComponentDestroy": null,
@@ -63468,7 +65727,7 @@
                   "Friction": null,
                   "IsTrigger": false,
                   "Model": {
-                    "Id": "065221fd-7b27-46ff-84b5-8b0024a265c4",
+                    "Id": "728a7b3a-4c3c-41a5-9650-14005dd6abf4",
                     "Path": "models/rust_props/seating/sofa.vmdl"
                   },
                   "OnComponentDestroy": null,
@@ -63518,7 +65777,7 @@
                   "MaterialOverride": null,
                   "Materials": null,
                   "Model": {
-                    "Id": "065221fd-7b27-46ff-84b5-8b0024a265c4",
+                    "Id": "728a7b3a-4c3c-41a5-9650-14005dd6abf4",
                     "Path": "models/rust_props/seating/sofa.vmdl"
                   },
                   "OnComponentDestroy": null,
@@ -63546,7 +65805,7 @@
                   "Friction": null,
                   "IsTrigger": false,
                   "Model": {
-                    "Id": "065221fd-7b27-46ff-84b5-8b0024a265c4",
+                    "Id": "728a7b3a-4c3c-41a5-9650-14005dd6abf4",
                     "Path": "models/rust_props/seating/sofa.vmdl"
                   },
                   "OnComponentDestroy": null,
@@ -63674,7 +65933,7 @@
                   "MaterialOverride": null,
                   "Materials": null,
                   "Model": {
-                    "Id": "17e00db8-5043-49a0-a445-fc738177d10d",
+                    "Id": "17d840ed-21c2-4702-b6f6-c861d7229236",
                     "Path": "models/rust_props/office_furniture/potted_plant_a.vmdl"
                   },
                   "OnComponentDestroy": null,
@@ -63724,7 +65983,7 @@
                   "MaterialOverride": null,
                   "Materials": null,
                   "Model": {
-                    "Id": "17e00db8-5043-49a0-a445-fc738177d10d",
+                    "Id": "17d840ed-21c2-4702-b6f6-c861d7229236",
                     "Path": "models/rust_props/office_furniture/potted_plant_a.vmdl"
                   },
                   "OnComponentDestroy": null,
@@ -63774,7 +66033,7 @@
                   "MaterialOverride": null,
                   "Materials": null,
                   "Model": {
-                    "Id": "17e00db8-5043-49a0-a445-fc738177d10d",
+                    "Id": "17d840ed-21c2-4702-b6f6-c861d7229236",
                     "Path": "models/rust_props/office_furniture/potted_plant_a.vmdl"
                   },
                   "OnComponentDestroy": null,
@@ -63824,7 +66083,7 @@
                   "MaterialOverride": null,
                   "Materials": null,
                   "Model": {
-                    "Id": "76392454-45ed-4196-8cf9-fd249797c294",
+                    "Id": "f5dd888c-b4c2-4d4c-9a49-7f96d7eed61b",
                     "Path": "models/rust_props/office_furniture/water_cooler_a.vmdl"
                   },
                   "OnComponentDestroy": null,
@@ -64030,7 +66289,7 @@
                   "MaterialOverride": null,
                   "Materials": null,
                   "Model": {
-                    "Id": "43bef30f-af99-4265-94b9-975603ad31c8",
+                    "Id": "2bb45bf8-65ca-4282-b94d-9b871ab8c1d0",
                     "Path": "models/rust_props/wooden_furniture/chair_a.vmdl"
                   },
                   "OnComponentDestroy": null,
@@ -64080,7 +66339,7 @@
                   "MaterialOverride": null,
                   "Materials": null,
                   "Model": {
-                    "Id": "43bef30f-af99-4265-94b9-975603ad31c8",
+                    "Id": "2bb45bf8-65ca-4282-b94d-9b871ab8c1d0",
                     "Path": "models/rust_props/wooden_furniture/chair_a.vmdl"
                   },
                   "OnComponentDestroy": null,
@@ -64130,7 +66389,7 @@
                   "MaterialOverride": null,
                   "Materials": null,
                   "Model": {
-                    "Id": "43bef30f-af99-4265-94b9-975603ad31c8",
+                    "Id": "2bb45bf8-65ca-4282-b94d-9b871ab8c1d0",
                     "Path": "models/rust_props/wooden_furniture/chair_a.vmdl"
                   },
                   "OnComponentDestroy": null,
@@ -64464,7 +66723,7 @@
                   "MaterialOverride": null,
                   "Materials": null,
                   "Model": {
-                    "Id": "17e00db8-5043-49a0-a445-fc738177d10d",
+                    "Id": "17d840ed-21c2-4702-b6f6-c861d7229236",
                     "Path": "models/rust_props/office_furniture/potted_plant_a.vmdl"
                   },
                   "OnComponentDestroy": null,
@@ -64514,7 +66773,7 @@
                   "MaterialOverride": null,
                   "Materials": null,
                   "Model": {
-                    "Id": "17e00db8-5043-49a0-a445-fc738177d10d",
+                    "Id": "17d840ed-21c2-4702-b6f6-c861d7229236",
                     "Path": "models/rust_props/office_furniture/potted_plant_a.vmdl"
                   },
                   "OnComponentDestroy": null,
@@ -64564,7 +66823,7 @@
                   "MaterialOverride": null,
                   "Materials": null,
                   "Model": {
-                    "Id": "17e00db8-5043-49a0-a445-fc738177d10d",
+                    "Id": "17d840ed-21c2-4702-b6f6-c861d7229236",
                     "Path": "models/rust_props/office_furniture/potted_plant_a.vmdl"
                   },
                   "OnComponentDestroy": null,
@@ -64705,6 +66964,8 @@
     "facepunch.carpet_c#440932",
     "facepunch.ceiling_halogen#442321",
     "facepunch.ceiling_plaster_01#441244",
+    "facepunch.coffee_cup_lid#441714",
+    "facepunch.coffee_cup#441716",
     "facepunch.coffeetablea#444520",
     "facepunch.concrete_ceiling#440780",
     "facepunch.concrete_pol_01#440788",
@@ -64716,11 +66977,13 @@
     "facepunch.floortilec#440991",
     "facepunch.fridge#441833",
     "facepunch.microwave#441881",
+    "facepunch.mug_2#441924",
     "facepunch.office_ceiling_a#441007",
     "facepunch.office_ceiling_b#441004",
     "facepunch.office_desk#442485",
     "facepunch.pendant_light#441961",
     "facepunch.plasterd#441256",
+    "facepunch.plastic_tray_01#442177",
     "facepunch.railing_stairs_a_128#441613",
     "facepunch.railing#442503",
     "facepunch.tablerounda#444521",
