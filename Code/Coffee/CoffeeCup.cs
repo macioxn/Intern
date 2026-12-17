@@ -33,6 +33,19 @@ public sealed class CoffeeCup : Component, IItemDropTarget, Component.IPressable
 	/// </summary>
 	[Property] public float InnerHeight { get; set; } = 3.9f;
 
+	/// <summary>
+	/// Draw the drink as a flat round surface at its level instead of a stretched box,
+	/// for a round cup model that's narrower at the bottom. Only changes the look.
+	/// </summary>
+	[Property, Group( "Liquid Look" )] public bool LiquidAsSurface { get; set; }
+
+	/// <summary>
+	/// Radius of the drink's surface at the cup's floor and when the cup is full, when <see cref="LiquidAsSurface"/> is on.
+	/// </summary>
+	[Property, Group( "Liquid Look" )] public float SurfaceRadiusAtFloor { get; set; } = 1.25f;
+	[Property, Group( "Liquid Look" )] public float SurfaceRadiusWhenFull { get; set; } = 1.9f;
+	[Property, Group( "Liquid Look" )] public float SurfaceThickness { get; set; } = 0.2f;
+
 	public CoffeeType Coffee { get; private set; }
 	public int Sugar { get; private set; }
 	public bool HasLid { get; private set; }
@@ -290,6 +303,20 @@ public sealed class CoffeeCup : Component, IItemDropTarget, Component.IPressable
 		Liquid.Enabled = level > 0.01f;
 
 		var height = InnerHeight * level;
+
+		if ( LiquidAsSurface )
+		{
+			// a thin disc at the drink's level, as wide as the cup is there
+			// the liquid object starts disabled, so look its renderer up including disabled ones
+			if ( !_liquidRenderer.IsValid() ) _liquidRenderer = Liquid.Components.Get<ModelRenderer>( FindMode.EverythingInSelf );
+			var size = _liquidRenderer.IsValid() && _liquidRenderer.Model is not null ? _liquidRenderer.Model.Bounds.Size : new Vector3( 50f );
+			var radius = MathX.Lerp( SurfaceRadiusAtFloor, SurfaceRadiusWhenFull, level );
+			Liquid.LocalScale = new Vector3( radius * 2f / size.x, radius * 2f / size.y, SurfaceThickness / size.z );
+			Liquid.LocalPosition = Liquid.LocalPosition.WithZ( FloorHeight + height - SurfaceThickness * 0.5f );
+			if ( _liquidRenderer.IsValid() ) _liquidRenderer.Tint = DrinkColor;
+			return;
+		}
+
 		Liquid.LocalScale = _liquidScale.WithZ( height / 50f );
 		Liquid.LocalPosition = Liquid.LocalPosition.WithZ( FloorHeight + height * 0.5f );
 

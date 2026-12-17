@@ -16,9 +16,9 @@
       {
         "__type": "Sandbox.BoxCollider",
         "__guid": "1d3427d6-f581-436c-a19e-7520c2b39b73",
-        "Center": "0,0,0.25",
+        "Center": "0,0,0.45",
         "IsTrigger": false,
-        "Scale": "4.3,4.3,0.5",
+        "Scale": "4.2,4.2,0.9",
         "Static": false
       }
     ],
@@ -27,20 +27,19 @@
         "__guid": "57fc8c53-991c-4c42-b9dd-1d83a4e97d36",
         "Flags": 0,
         "Name": "Model",
-        "Position": "0,0,0.25",
+        "Position": "0,0,0",
         "Enabled": true,
         "Components": [
           {
             "__type": "Sandbox.ModelRenderer",
             "__guid": "ffd35e1e-a740-4543-a6aa-b635592b0d54",
             "BodyGroups": 18446744073709551615,
-            "MaterialOverride": "materials/default.vmat",
-            "Model": "models/dev/box.vmdl",
+            "Model": "models/props/coffee_cup/coffee_cup_lid.vmdl",
             "RenderType": "On",
-            "Tint": "0.3,0.3,0.33,1"
+            "Tint": "1,1,1,1"
           }
         ],
-        "Scale": "0.086,0.086,0.01"
+        "__version": 2
       }
     ],
     "__version": 2
@@ -50,6 +49,8 @@
   "MenuPath": null,
   "MenuIcon": null,
   "DontBreakAsTemplate": false,
-  "__references": [],
+  "__references": [
+    "facepunch.coffee_cup_lid#441714"
+  ],
   "__version": 2
 }
